@@ -2,6 +2,18 @@
 
 **[線上遊玩 ・ ブラウザで遊ぶ ・ Play](https://marvinsir.github.io/yohaku/)**　｜　[人物介紹書 ・ 七人の横顔](https://marvinsir.github.io/yohaku/people/)　｜　[Wiki](https://github.com/marvinsir/yohaku/wiki)　｜　[下載完整版 ZIP](https://github.com/marvinsir/yohaku/archive/refs/heads/main.zip)
 
+## 謹賀新年　2027
+
+今年も、あなたと。カメラを構えたとき、会いたい人がふと振り向いてくれますように。
+
+新年快樂。今年，也想和你一起。願你舉起相機的時候，想見的人剛好回頭。
+
+[<img src="press/Yohaku-Hatsumode-2027.png" width="360" alt="花園神社で初詣">](https://marvinsir.github.io/yohaku/?newyear=2027)
+
+[七人初詣賀卡 ・ 年賀状](https://marvinsir.github.io/yohaku/press/Yohaku-Hatsumode-2027.png)　／　[新年特別首頁](https://marvinsir.github.io/yohaku/?newyear=2027)
+
+---
+
 [![夜明けの余白　七人群像](press/Yohaku-Ensemble.png)](https://marvinsir.github.io/yohaku/)
 
 「往那邊挪一個。」
