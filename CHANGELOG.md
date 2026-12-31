@@ -1,5 +1,34 @@
 # 夜明けの余白　更新履歴
 
+## 1.0 RC19　心の声
+
+[開始遊戲 ・ プレイする](https://marvinsir.github.io/yohaku/?v=19)　／　[七卷底片 ・ 七本のフィルム](https://marvinsir.github.io/yohaku/book/Yohaku-RC19-Seven-Rolls.html)
+
+**小說與支線含劇透 ・ 小説と分岐案内にはネタバレがあります**
+
+[繁體中文 EPUB](https://marvinsir.github.io/yohaku/book/Yohaku-RC19-Seven-Rolls-ZH.epub)　／　[日本語 EPUB](https://marvinsir.github.io/yohaku/book/Yohaku-RC19-Seven-Rolls-JA.epub)
+
+### 繁體中文
+
+- 七條主線的 66 處分歧，在選項前多留了一點時間。有人等著你回答，你卻想起昨天留給她的那半截烤地瓜。手機訊息、電話和 27 段約會，也寫進了那些沒說出口的話。
+- 14 個關鍵時刻共有 39 個選項。點一下先讀心裡的話，選「就這麼做」才會往下走。選「再想一想」或按 Esc 可回到原處，進度不變。日常小事仍能直接選。
+- 律子失約後打來的那通電話，現在可以多沉默一會兒。後來她會記得那段安靜。部分主線和約會也會隨你剛才的回答，換一句心裡話。
+- 《七卷底片》繁中、日文七篇同步修訂，含遊戲內閱讀、網頁和 EPUB。沿用原存檔、42 個結局與原有解鎖條件。舊介紹頁的閱讀連結也已同步。
+
+### 日本語
+
+- 七人の物語で、選択肢が出る前の心の動きを全66か所に書き足しました。返事を待たせているのに、ふと浮かぶのは、昨日あの人に取っておいた焼き芋のこと。メッセージのやり取りや電話、27のデートにも、口に出せなかった言葉が残ります。
+- 大事な場面14か所、計39の選択肢では、選んだあとに一度だけ立ち止まれます。「こうしよう」で先へ。「考え直す」か Esc キーで、進行を変えずに選び直せます。普段のちょっとしたやり取りはこれまでどおりです。
+- 律子が約束の場所に来なかった翌日の電話で、もう少し黙っていられるようになりました。あの沈黙を、律子も覚えています。ほかにも、選んだ返事によって、あとから胸に浮かぶ言葉が変わる場面があります。
+- 『七本のフィルム』全七編を日本語と繁体字中国語で改稿。ゲーム内、ウェブ版、EPUB に反映しました。セーブデータは引き続き使えます。全42の結末とその条件に変更はありません。
+
+### English
+
+- All 66 decisions in the seven main stories now open with a thought from the photographer. His inner voice also comes through in messages, phone calls and 27 dates.
+- At 14 turning points, you can try out a response before committing. Choose **Go ahead** to act or **Think again** to reconsider. Esc also takes you back without changing your progress. Everyday choices still take a single tap.
+- On the phone with Ritsuko, you can let the silence linger. She'll remember it. Some scenes also carry a thought forward from the choice you just made.
+- All seven stories have been revised in Traditional Chinese and Japanese, in the game, on the web and in both EPUBs. Existing saves and all 42 ending conditions are unchanged.
+
 ## 1.0 RC18　街の気配
 
 [開始遊戲 ・ プレイする](https://marvinsir.github.io/yohaku/?v=18)　／　[七卷底片 ・ 七本のフィルム](https://marvinsir.github.io/yohaku/book/Yohaku-RC18-Seven-Rolls.html)
