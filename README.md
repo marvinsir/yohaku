@@ -1,6 +1,10 @@
 # 夜明けの余白　｜　Yohaku
 
-**[線上遊玩 ・ ブラウザで遊ぶ ・ Play](https://marvinsir.github.io/yohaku/)**　｜　[人物介紹書 ・ 七人の横顔](https://marvinsir.github.io/yohaku/people/)　｜　[Wiki](https://github.com/marvinsir/yohaku/wiki)　｜　[下載完整版 ZIP](https://github.com/marvinsir/yohaku/archive/refs/heads/main.zip)
+**[線上遊玩 ・ ブラウザで遊ぶ ・ Play](https://marvinsir.github.io/yohaku/?v=20)**　｜　[人物介紹書 ・ 七人の横顔](https://marvinsir.github.io/yohaku/people/)　｜　[Wiki](https://github.com/marvinsir/yohaku/wiki)　｜　[下載離線版 ・ オフライン版 ・ Offline ZIP](https://github.com/marvinsir/yohaku/archive/refs/heads/main.zip)
+
+[繁體中文](#zh-hant)　｜　[日本語](#ja)　｜　[English](#en)　｜　[小說・小説・Stories](#seven-rolls)
+
+**1.0 RC20「言いかけて」**　｜　[更新履歷 ・ 更新履歴 ・ Release notes](CHANGELOG.md)
 
 ## 日本語PV　七人、それぞれの十日間。
 
@@ -20,7 +24,11 @@ https://github.com/user-attachments/assets/1603d666-91f9-4dcb-9da4-975e4f709a30
 
 ---
 
-[![夜明けの余白　七人群像](press/Yohaku-Ensemble.png)](https://marvinsir.github.io/yohaku/)
+[![夜明けの余白　七人群像](press/Yohaku-Ensemble.png)](https://marvinsir.github.io/yohaku/?v=20)
+
+<a name="zh-hant"></a>
+
+## 繁體中文
 
 「往那邊挪一個。」
 
@@ -28,7 +36,17 @@ https://github.com/user-attachments/assets/1603d666-91f9-4dcb-9da4-975e4f709a30
 
 拿著相機在新宿散步。七個人，七段各自的十天。你可以錯過一班車、一通電話，或是她好不容易才說出口的一句玩笑。
 
-## 『夜明けの余白』について
+遊戲提供繁體中文、日文和英文，七條故事線共有 42 個結局。RC19 在 66 處分歧加入主角的心聲，14 個關鍵場面可先讀他的念頭，再選「就這麼做」或「再想一想」。按 Esc 也能回到選項，進度會停在原處。
+
+RC20 改寫七條線的部分內心獨白及 27 個選項，讓玩家有更多空間揣摩主角的用意。五處對話接回同一幕時，開場會記得你剛才問了什麼。英文遊戲加入 21 段可跳讀的手記。既有存檔可沿用。
+
+手機建議直接使用網頁版。離線遊玩時，請解壓完整 ZIP，再開啟 `index.html`。瀏覽器存檔與網站和裝置綁定，請用原來的瀏覽器和遊玩入口接續。
+
+本作為虛構故事，建議成年玩家閱讀。內容涉及夜間工作、借貸、親密關係、暴力與死亡。約會對象均為成年人。地圖是遊戲示意圖，實際地點所涉及的情節均為創作。
+
+<a name="ja"></a>
+
+## 日本語
 
 「ひとつ、そっちにずれてくれる？」
 
@@ -36,19 +54,52 @@ https://github.com/user-attachments/assets/1603d666-91f9-4dcb-9da4-975e4f709a30
 
 カメラを片手に新宿を歩く恋愛アドベンチャー。七人それぞれの十日間に、会えた日も、会えなかった日も残っていきます。
 
-## 1.0 RC17
+ゲーム本編は日本語・繁体字中国語・英語に対応。七人の物語に、全部で42の結末があります。RC19では、66か所の選択場面に主人公の心の動きを書き足しました。大事な場面14か所では、選んだあとの心の声を読んでから「こうしよう」か「考え直す」を選べます。Escキーでも進行を変えずに戻れます。
 
-- 本篇支援繁體中文、日本語、English。七條故事線，共 42 個結局。七篇小說與支線手冊支援繁中、日文。
-- [初次遊玩 ・ はじめに](wiki/Home.md)　／　[東京散步](https://marvinsir.github.io/yohaku/book/Yohaku-Tokyo-Map-RC17.html)　／　[音樂室](https://marvinsir.github.io/yohaku/book/Yohaku-RC17-Music.html)
-- **劇透 ・ ネタバレあり**　[七卷底片 ・ 七本のフィルム](https://marvinsir.github.io/yohaku/book/Yohaku-RC17-Seven-Rolls.html)　／　[繁中 EPUB](book/Yohaku-RC17-Seven-Rolls-ZH.epub)　／　[日本語 EPUB](book/Yohaku-RC17-Seven-Rolls-JA.epub)　／　[134 篇支線](wiki/Branches.md)
-- [七人群像與單人海報](press/)　／　[中日宣傳文案 ・ 紹介文](press/Social.md)
+RC20では、七人それぞれの物語で主人公の独白を見直し、27の選択肢を書き直しました。五つの会話では、同じ場面に行き着いても、直前に何を聞いたかで書き出しが変わります。英語版には、読み飛ばせる手記を21編収録。これまでのセーブデータで続きから遊べます。
 
-解壓下載的 ZIP，保留 index.html 與 art 資料夾的相對位置，開啟 index.html。手機建議直接用線上版。存檔留在使用的瀏覽器，切換網址、裝置或清除網站資料可能無法接續。
+スマートフォンではブラウザ版がおすすめです。オフラインで遊ぶ場合はZIPをすべて展開し、`index.html` を開いてください。セーブデータはお使いのブラウザに保存されます。続きから遊ぶときは、同じ端末・ブラウザで、前回と同じページを開いてください。
 
-ZIP を展開し、art フォルダを移動せずに index.html を開いてください。スマートフォンではブラウザ版がおすすめです。セーブデータはお使いのブラウザに保存されます。端末や URL を変えると引き継げない場合があります。
+本作はフィクションです。夜の仕事、借金、親密な場面、暴力や死を扱うため、成人の方を対象としています。恋愛の相手は全員成人です。実在の場所で起こる出来事も、物語上の創作です。
 
-For offline play, extract the entire archive and open index.html next to the art folder. Saves are local to your browser. The companion fiction and guide are in Traditional Chinese and Japanese.
+<a name="en"></a>
 
-本作為虛構故事，建議成年玩家閱讀。涉及夜間工作、借貸、親密關係、暴力與死亡。約會對象均為成年人。地圖為遊戲示意圖，店家與地點的情節均為創作。
+## English
 
-本作はフィクションです。夜の仕事、借金、親密な場面、暴力や死を扱うため、成人の方を対象としています。恋愛の相手は全員成人です。実在の場所での出来事も物語上の創作です。
+“Would you move over one seat?”
+
+The back row was almost empty. Ritsuko set her bag on the floor, and I put my camera down by my feet. The trailers ended. The seat between us was still empty.
+
+Take your camera for a walk through Shinjuku. Meet seven people, each with a story that unfolds over ten days. You might miss a train, a phone call, or a joke she finally worked up the nerve to tell.
+
+Play in Traditional Chinese, Japanese, or English. The seven routes lead to 42 endings. RC19 added the photographer’s thoughts at 66 decisions. At 14 turning points, you can read what’s on his mind before choosing **Go ahead** or **Think again**. Press Esc to return to the choices before you commit.
+
+RC20 revises the photographer’s inner monologue across all seven routes and rewrites 27 choices. Five conversations now carry your last question into the next scene. The English game includes 21 optional notebook entries. You can continue from an existing save.
+
+On a phone, open the browser version. To play offline, extract the full ZIP and open `index.html`. Your browser stores your saves. To resume, use the same device, browser, and game entry point.
+
+This is a work of fiction for adult readers. It depicts nightlife work, debt, intimacy, violence, and death. All romanceable characters are adults. Events involving real locations are fictional.
+
+<a name="seven-rolls"></a>
+
+## 《七卷底片》・『七本のフィルム』・Seven Rolls of Film
+
+**含劇透 ・ ネタバレあり ・ Spoilers**
+
+七篇短篇各寫一條故事線走向的其中一個結局。小說與支線手冊提供繁體中文和日文。
+
+七人の物語から、一人につき一つの結末を選んだ短編集です。小説と分岐ガイドは日本語・繁体字中国語で読めます。
+
+These seven companion stories follow one ending per route. The fiction and branch guide are available in Traditional Chinese and Japanese.
+
+| 版本 ・ 形式 ・ Format | RC20 |
+| --- | --- |
+| 網頁版 ・ ウェブ版 ・ Read online | [七卷底片 ・ 七本のフィルム](https://marvinsir.github.io/yohaku/book/Yohaku-RC20-Seven-Rolls.html) |
+| EPUB | [繁體中文 EPUB](https://marvinsir.github.io/yohaku/book/Yohaku-RC20-Seven-Rolls-ZH.epub) ・ [日本語 EPUB](https://marvinsir.github.io/yohaku/book/Yohaku-RC20-Seven-Rolls-JA.epub) |
+| 分歧 ・ 分岐 ・ Branch guide | [134 篇支線 ・ 寄り道ガイド](wiki/Branches.md) |
+
+## 手冊與附錄 ・ ガイドと資料 ・ Guides and extras
+
+- [初次遊玩 ・ はじめに ・ Getting started](wiki/Home.md)
+- [東京散步 ・ 東京散歩 ・ Tokyo map](https://marvinsir.github.io/yohaku/book/Yohaku-Tokyo-Map-RC17.html) ・ [音樂室 ・ 音楽室 ・ Music room](https://marvinsir.github.io/yohaku/book/Yohaku-RC17-Music.html)
+- [七人群像與單人海報 ・ ポスター ・ Posters](press/) ・ [三語介紹文案 ・ 三言語の紹介文 ・ Press copy](press/Social.md)
