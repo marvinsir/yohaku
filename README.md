@@ -38,7 +38,7 @@ https://github.com/user-attachments/assets/1603d666-91f9-4dcb-9da4-975e4f709a30
 
 遊戲提供繁體中文、日文和英文，七條故事線共有 42 個結局。RC19 在 66 處分歧加入主角的心聲，14 個關鍵場面可先讀他的念頭，再選「就這麼做」或「再想一想」。按 Esc 也能回到選項，進度會停在原處。
 
-RC20 改寫七條線的部分內心獨白及 27 個選項，讓玩家有更多空間揣摩主角的用意。五處對話接回同一幕時，開場會記得你剛才問了什麼。英文遊戲加入 21 段可跳讀的手記。既有存檔可沿用。
+RC20 改寫七條線的部分內心獨白及 27 個選項，讓玩家有更多空間揣摩主角的用意。五處對話接回同一幕時，開場會記得你剛才問了什麼。すみれ和律子各多了一個可以暫緩回答的選項。英文遊戲加入 21 段可跳讀的手記。既有存檔可沿用。
 
 手機建議直接使用網頁版。離線遊玩時，請解壓完整 ZIP，再開啟 `index.html`。瀏覽器存檔與網站和裝置綁定，請用原來的瀏覽器和遊玩入口接續。
 
@@ -56,7 +56,7 @@ RC20 改寫七條線的部分內心獨白及 27 個選項，讓玩家有更多�
 
 ゲーム本編は日本語・繁体字中国語・英語に対応。七人の物語に、全部で42の結末があります。RC19では、66か所の選択場面に主人公の心の動きを書き足しました。大事な場面14か所では、選んだあとの心の声を読んでから「こうしよう」か「考え直す」を選べます。Escキーでも進行を変えずに戻れます。
 
-RC20では、七人それぞれの物語で主人公の独白を見直し、27の選択肢を書き直しました。五つの会話では、同じ場面に行き着いても、直前に何を聞いたかで書き出しが変わります。英語版には、読み飛ばせる手記を21編収録。これまでのセーブデータで続きから遊べます。
+RC20では、七人それぞれの物語で主人公の独白を見直し、27の選択肢を書き直しました。五つの会話では、同じ場面に行き着いても、直前に何を聞いたかで書き出しが変わります。すみれと律子の物語には、すぐに答えを出せないときの返事を一つずつ加えました。英語版には、読み飛ばせる手記を21編収録。これまでのセーブデータで続きから遊べます。
 
 スマートフォンではブラウザ版がおすすめです。オフラインで遊ぶ場合はZIPをすべて展開し、`index.html` を開いてください。セーブデータはお使いのブラウザに保存されます。続きから遊ぶときは、同じ端末・ブラウザで、前回と同じページを開いてください。
 
@@ -74,7 +74,7 @@ Take your camera for a walk through Shinjuku. Meet seven people, each with a sto
 
 Play in Traditional Chinese, Japanese, or English. The seven routes lead to 42 endings. RC19 added the photographer’s thoughts at 66 decisions. At 14 turning points, you can read what’s on his mind before choosing **Go ahead** or **Think again**. Press Esc to return to the choices before you commit.
 
-RC20 revises the photographer’s inner monologue across all seven routes and rewrites 27 choices. Five conversations now carry your last question into the next scene. The English game includes 21 optional notebook entries. You can continue from an existing save.
+RC20 revises the photographer’s inner monologue across all seven routes and rewrites 27 choices. Five conversations now carry your last question into the next scene. You can ask for more time in one new choice with Sumire and one with Ritsuko. The English game includes 21 optional notebook entries. You can continue from an existing save.
 
 On a phone, open the browser version. To play offline, extract the full ZIP and open `index.html`. Your browser stores your saves. To resume, use the same device, browser, and game entry point.
 
