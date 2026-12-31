@@ -1,5 +1,23 @@
 # 夜明けの余白　更新履歴
 
+## 1.0 RC22　席、とっといたよ
+
+[線上遊玩 ・ プレイ ・ Play](https://marvinsir.github.io/yohaku/?v=22)　｜　[七卷底片 ・ 七本のフィルム](https://marvinsir.github.io/yohaku/book/Yohaku-RC22-Seven-Rolls.html)　｜　[繁中 EPUB](https://marvinsir.github.io/yohaku/book/Yohaku-RC22-Seven-Rolls-ZH.epub)　｜　[日本語 EPUB](https://marvinsir.github.io/yohaku/book/Yohaku-RC22-Seven-Rolls-JA.epub)
+
+### 繁體中文
+
+七人共用的小插曲。第四天約會收尾時，另約一晚去店裡。或是在愛宕 XEX 生日、紀念日晚餐之後，轉去 The BAR 時留下香檳的鐵絲罩。借她的小指彎個椅背，聽聽四隻腳落在桌上的聲音。先前送過的話，她會記得。朋友、戀人都能遇到，略過不影響原有 42 個結局。七篇小說的支線各加了一則小故事。
+
+### 日本語
+
+四日目の寄り道の終わりに、もう一晩。あるいは愛宕の XEX で誕生日や記念日を祝ったあと、The BAR へ。シャンパンの針金で、小指を借りて背もたれを丸める。二脚目なら、彼女は一脚目のことを覚えています。友達でも恋人でも。見送っても全42編の結末に影響はありません。短編集には七人それぞれの掌編を添えました。
+
+### English
+
+At the end of the day-four outing, meet again for a night in town. Or save the wire cage at The BAR after a birthday or anniversary dinner at XEX Atago. Borrow her little finger to shape the back of a tiny chair. Make a second one and she’ll remember the first. Available to friends and couples, with no effect on the 42 endings. Seven new vignettes in the Japanese and Traditional Chinese collections.
+
+[工作背景參考・取材メモ](https://kknews.cc/story/pr2o8bz.html)　文中為一家店的個人經驗。店舖、菜單與角色對話均按故事設定創作。
+
 ## 1.0 RC21　明日の席
 
 [線上遊玩 ・ プレイ ・ Play](https://marvinsir.github.io/yohaku/?v=21)　｜　[七卷底片 ・ 七本のフィルム](https://marvinsir.github.io/yohaku/book/Yohaku-RC21-Seven-Rolls.html)　｜　[繁中 EPUB](https://marvinsir.github.io/yohaku/book/Yohaku-RC21-Seven-Rolls-ZH.epub)　｜　[日本語 EPUB](https://marvinsir.github.io/yohaku/book/Yohaku-RC21-Seven-Rolls-JA.epub)

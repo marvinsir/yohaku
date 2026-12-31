@@ -1,10 +1,10 @@
 # 夜明けの余白　｜　Yohaku
 
-**[線上遊玩 ・ ブラウザで遊ぶ ・ Play](https://marvinsir.github.io/yohaku/?v=21)**　｜　[人物介紹書 ・ 七人の横顔](https://marvinsir.github.io/yohaku/people/)　｜　[Wiki](https://github.com/marvinsir/yohaku/wiki)　｜　[下載離線版 ・ オフライン版 ・ Offline ZIP](https://github.com/marvinsir/yohaku/archive/refs/heads/main.zip)
+**[線上遊玩 ・ ブラウザで遊ぶ ・ Play](https://marvinsir.github.io/yohaku/?v=22)**　｜　[人物介紹書 ・ 七人の横顔](https://marvinsir.github.io/yohaku/people/)　｜　[Wiki](https://github.com/marvinsir/yohaku/wiki)　｜　[下載離線版 ・ オフライン版 ・ Offline ZIP](https://github.com/marvinsir/yohaku/archive/refs/heads/main.zip)
 
 [繁體中文](#zh-hant)　｜　[日本語](#ja)　｜　[English](#en)　｜　[小說・小説・Stories](#seven-rolls)
 
-**1.0 RC21「明日の席」**　｜　[更新履歷 ・ 更新履歴 ・ Release notes](CHANGELOG.md)
+**1.0 RC22「席、とっといたよ」**　｜　[更新履歷 ・ 更新履歴 ・ Release notes](CHANGELOG.md)
 
 ## 日本語PV　七人、それぞれの十日間。
 
@@ -24,7 +24,7 @@ https://github.com/user-attachments/assets/1603d666-91f9-4dcb-9da4-975e4f709a30
 
 ---
 
-[![夜明けの余白　七人群像](press/Yohaku-Ensemble.png)](https://marvinsir.github.io/yohaku/?v=21)
+[![夜明けの余白　七人群像](press/Yohaku-Ensemble.png)](https://marvinsir.github.io/yohaku/?v=22)
 
 <a name="zh-hant"></a>
 
@@ -92,10 +92,10 @@ This is a work of fiction for adult readers. It depicts nightlife work, debt, in
 
 These seven companion stories follow one ending per route. The fiction and branch guide are available in Traditional Chinese and Japanese.
 
-| 版本 ・ 形式 ・ Format | RC21 |
+| 版本 ・ 形式 ・ Format | RC22 |
 | --- | --- |
-| 網頁版 ・ ウェブ版 ・ Read online | [七卷底片 ・ 七本のフィルム](https://marvinsir.github.io/yohaku/book/Yohaku-RC21-Seven-Rolls.html) |
-| EPUB | [繁體中文 EPUB](https://marvinsir.github.io/yohaku/book/Yohaku-RC21-Seven-Rolls-ZH.epub) ・ [日本語 EPUB](https://marvinsir.github.io/yohaku/book/Yohaku-RC21-Seven-Rolls-JA.epub) |
+| 網頁版 ・ ウェブ版 ・ Read online | [七卷底片 ・ 七本のフィルム](https://marvinsir.github.io/yohaku/book/Yohaku-RC22-Seven-Rolls.html) |
+| EPUB | [繁體中文 EPUB](https://marvinsir.github.io/yohaku/book/Yohaku-RC22-Seven-Rolls-ZH.epub) ・ [日本語 EPUB](https://marvinsir.github.io/yohaku/book/Yohaku-RC22-Seven-Rolls-JA.epub) |
 | 分歧 ・ 分岐 ・ Branch guide | [134 篇支線 ・ 寄り道ガイド](wiki/Branches.md) |
 
 ## 手冊與附錄 ・ ガイドと資料 ・ Guides and extras
