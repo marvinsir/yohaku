@@ -2,6 +2,12 @@
 
 **[線上遊玩 ・ ブラウザで遊ぶ ・ Play](https://marvinsir.github.io/yohaku/)**　｜　[人物介紹書 ・ 七人の横顔](https://marvinsir.github.io/yohaku/people/)　｜　[Wiki](https://github.com/marvinsir/yohaku/wiki)　｜　[下載完整版 ZIP](https://github.com/marvinsir/yohaku/archive/refs/heads/main.zip)
 
+## 日本語PV　七人、それぞれの十日間。
+
+https://github.com/user-attachments/assets/1603d666-91f9-4dcb-9da4-975e4f709a30
+
+**[七人の物語を一人ずつ見る ・ 觀看七支人物短片（各45秒）](https://github.com/marvinsir/yohaku/releases/tag/pv-ja-45s)**　／　[予告編をダウンロード ・ 下載群像版（1080p）](https://github.com/marvinsir/yohaku/releases/download/pv-ja-45s/Yohaku-PV-JA-45s.mp4)
+
 ## 謹賀新年　2027
 
 今年も、あなたと。カメラを構えたとき、会いたい人がふと振り向いてくれますように。
