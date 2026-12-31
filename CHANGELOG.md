@@ -1,5 +1,41 @@
 # 夜明けの余白　更新履歴
 
+## 1.0 RC21　明日の席
+
+[線上遊玩 ・ プレイ ・ Play](https://marvinsir.github.io/yohaku/?v=21)　｜　[七卷底片 ・ 七本のフィルム](https://marvinsir.github.io/yohaku/book/Yohaku-RC21-Seven-Rolls.html)　｜　[繁中 EPUB](https://marvinsir.github.io/yohaku/book/Yohaku-RC21-Seven-Rolls-ZH.epub)　｜　[日本語 EPUB](https://marvinsir.github.io/yohaku/book/Yohaku-RC21-Seven-Rolls-JA.epub)
+
+### 繁體中文
+
+- 七條故事線重寫 18 個結局。有人要一張留給自己的椅子，有人想聽見開店時有人回一聲早安。保留原有 42 個結局編號、存檔與後日談入口。已讀的結局可從手帳重看。
+- 18 幕分別安排了按鍵、分鏡、角色主題變奏與環境聲。部分段落刻意收起配樂，靜音仍可讀懂所有線索。律子的杯子依約會經歷出現。
+- 七篇中日文小說補寫正文和分歧。小說、路線手冊含劇透。
+
+### 日本語
+
+- 七人の物語のうち、18の結末を書き直しました。開店の朝に返ってくる「おはよう」、子どもが書いた夏休みの作文。全42編の結末の番号と後日談の条件はそのままです。以前のセーブデータが使えます。既読の結末は手帳からもう一度どうぞ。
+- それぞれの場面に合わせて、絵の切り替え、操作、テーマ曲のアレンジと生活音の入り方を変えました。音を消しても手がかりは文章で追えます。律子のグラスも、二人で歩いた道に合わせました。
+- 短編集は日本語版・繁体字版とも、本文と分岐に加筆。小説とルート別ガイドにはネタバレがあります。
+
+### English
+
+- We rewrote 18 endings across all seven stories. Listen to a shop opening in two cities or read a boy’s account of a summer afternoon. All 42 ending IDs and the conditions for later dates are unchanged. Existing saves work. Revisit unlocked endings in the journal.
+- Each revised scene has its own pacing, illustration sequence and mix of familiar character themes and everyday sounds. Every clue is available with sound off. Ritsuko’s glass now depends on your earlier dates.
+- The Japanese and Traditional Chinese stories include new passages and alternate endings. The stories and route guides contain spoilers.
+
+<details><summary>重寫範圍 ・ 改稿した結末 ・ Revised endings</summary>
+
+| 路線 | 結局 |
+| --- | --- |
+| 千景 | E3　E4 |
+| なつ | E1　E3 |
+| 美緒 | E2　E5 |
+| 沙紀 | E2　E3　E6 |
+| すみれ | E2　E3　E5 |
+| 律子 | E1　E5　E6 |
+| 真帆 | E1　E2　E6 |
+
+</details>
+
 ## 1.0 RC20　言いかけて
 
 [開始遊戲 ・ プレイする](https://marvinsir.github.io/yohaku/?v=20)　／　[七卷底片 ・ 七本のフィルム](https://marvinsir.github.io/yohaku/book/Yohaku-RC20-Seven-Rolls.html)

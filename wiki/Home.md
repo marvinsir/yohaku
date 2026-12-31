@@ -1,8 +1,8 @@
 # 夜明けの余白　｜　遊戲手冊
 
-[線上遊玩 ・ 本編を遊ぶ](https://marvinsir.github.io/yohaku/?v=20)　｜　[Play in your browser](https://marvinsir.github.io/yohaku/?v=20)　｜　[七人側寫 ・ 七人の横顔](https://marvinsir.github.io/yohaku/people/)　｜　[離線版 ZIP](https://github.com/marvinsir/yohaku/archive/refs/heads/main.zip)
+[線上遊玩 ・ 本編を遊ぶ](https://marvinsir.github.io/yohaku/?v=21)　｜　[Play in your browser](https://marvinsir.github.io/yohaku/?v=21)　｜　[七人側寫 ・ 七人の横顔](https://marvinsir.github.io/yohaku/people/)　｜　[離線版 ZIP](https://github.com/marvinsir/yohaku/archive/refs/heads/main.zip)
 
-**1.0 RC20「言いかけて」**　｜　[更新履歷 ・ 更新履歴 ・ Release notes](https://github.com/marvinsir/yohaku/blob/main/CHANGELOG.md)
+**1.0 RC21「明日の席」**　｜　[更新履歷 ・ 更新履歴 ・ Release notes](https://github.com/marvinsir/yohaku/blob/main/CHANGELOG.md)
 
 ## 第一次到新宿
 
@@ -30,9 +30,9 @@ At key moments, make a tentative choice to see what the photographer is thinking
 
 ## 以下含劇透 ・ ここから先はネタバレがあります ・ Spoilers below
 
-[《七卷底片》小說 ・ 短編集『七本のフィルム』](https://marvinsir.github.io/yohaku/book/Yohaku-RC20-Seven-Rolls.html)　｜　[134 篇支線速查 ・ 寄り道ガイド](https://github.com/marvinsir/yohaku/blob/main/wiki/Branches.md)
+[《七卷底片》小說 ・ 短編集『七本のフィルム』](https://marvinsir.github.io/yohaku/book/Yohaku-RC21-Seven-Rolls.html)　｜　[134 篇支線速查 ・ 寄り道ガイド](https://github.com/marvinsir/yohaku/blob/main/wiki/Branches.md)
 
-[繁體中文 EPUB](https://marvinsir.github.io/yohaku/book/Yohaku-RC20-Seven-Rolls-ZH.epub)　／　[日本語 EPUB](https://marvinsir.github.io/yohaku/book/Yohaku-RC20-Seven-Rolls-JA.epub)
+[繁體中文 EPUB](https://marvinsir.github.io/yohaku/book/Yohaku-RC21-Seven-Rolls-ZH.epub)　／　[日本語 EPUB](https://marvinsir.github.io/yohaku/book/Yohaku-RC21-Seven-Rolls-JA.epub)
 
 小說挑選了七人各自的一種人生。想找她走過的另一條路，從下表選一人，往下讀到「六個結局」。五組七人共用約會各有不同演出。初詣一次只能去一處，重讀時可以再選。
 
