@@ -1,5 +1,31 @@
 # 夜明けの余白　更新履歴
 
+## 1.0 RC20　言いかけて
+
+[開始遊戲 ・ プレイする](https://marvinsir.github.io/yohaku/?v=20)　／　[七卷底片 ・ 七本のフィルム](https://marvinsir.github.io/yohaku/book/Yohaku-RC20-Seven-Rolls.html)
+
+**小說與支線含劇透 ・ 小説と分岐案内にはネタバレがあります**
+
+[繁體中文 EPUB](https://marvinsir.github.io/yohaku/book/Yohaku-RC20-Seven-Rolls-ZH.epub)　／　[日本語 EPUB](https://marvinsir.github.io/yohaku/book/Yohaku-RC20-Seven-Rolls-JA.epub)
+
+### 繁體中文
+
+- 有些話，想到了，還沒說出口。重寫七條線的部分內心獨白，讓玩家自己決定那隻伸出去的手想做什麼。調整 27 個選項，收起過早透露的後果。
+- 美緒、沙紀、すみれ、律子和真帆各有一處分歧，即使接回同一幕，也會記得你剛才問的是哪件事。整理約會片段出現的先後，讓眼前的事先說完。
+- 英文遊戲補入 21 段可跳讀的手記。七篇中日文小說同步修訂。繁中、日文和英文沿用原有存檔及 42 個結局。舊存檔未記錄的回答不會自行補猜。
+
+### 日本語
+
+- 七人の物語で、主人公が返事をするまでの心の動きを書き直しました。選択肢も27か所で見直し、先の展開がわかりすぎる表現を抑えました。
+- 美緒、沙紀、すみれ、律子、真帆の物語で一場面ずつ、同じところにたどり着いても、直前のやり取りによって次の場面の書き出しが変わります。デートの記憶がよみがえるタイミングも調整しました。
+- 英語版のゲームに、読み飛ばせる挿話を21編追加。小説『七本のフィルム』は日本語・繁体字中国語ともに全七編を改稿しました。全42の結末に変更はありません。これまでのセーブデータも使えます。
+
+### English
+
+- The photographer has a little more room for doubt. We revised his inner monologue across all seven stories and rewrote 27 choices, including several that gave away what happened next.
+- Five conversations now remember which question you asked, even when both answers lead to the same scene. We also moved a few memories so they no longer interrupt a conversation in progress.
+- All 21 optional notebook scenes are now available in English. The seven companion stories have been revised in Japanese and Traditional Chinese. Existing saves still work, and all 42 endings are unchanged.
+
 ## 1.0 RC19　心の声
 
 [開始遊戲 ・ プレイする](https://marvinsir.github.io/yohaku/?v=19)　／　[七卷底片 ・ 七本のフィルム](https://marvinsir.github.io/yohaku/book/Yohaku-RC19-Seven-Rolls.html)
