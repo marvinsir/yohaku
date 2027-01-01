@@ -1,5 +1,13 @@
 # 夜明けの余白　更新履歴
 
+## 1.0 RC29　続きのしるし
+
+[Play](https://marvinsir.github.io/yohaku/?v=29)　｜　[攻略・遊び方・Walkthrough](https://marvinsir.github.io/yohaku/guide/?v=29)
+
+- 攻略的 42 條走法可以分開勾選、退回和接續，劇透仍預設收起。七人各有提示告訴你十日篇結束後要看哪一行。四枚書籤顯示天數、赴約或本幕頁碼，舊的遊戲存檔不必轉換。
+- 攻略に、七人それぞれの十日間から本編へ戻る目印を追加。四十二通りの道順に別々にチェックをつけられます。結末は開くまで伏せたまま。セーブ欄には日数や待ち合わせ、場面のページ数を表示します。
+- Mark, resume or reset any of 42 walkthroughs without changing game saves. Seven hints point past the ten days. Endings stay collapsed. Four save slots now show day, meeting or scene progress.
+
 ## 1.0 RC28　待ち合わせの十八分前
 
 [Play](https://marvinsir.github.io/yohaku/?v=28)　｜　[攻略・遊び方・Walkthrough](https://marvinsir.github.io/yohaku/guide/?v=28)

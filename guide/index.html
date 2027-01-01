@@ -16,8 +16,9 @@ p{margin:9px 0}b{color:#efd096}details{border-top:1px solid #54615c;padding:12px
 @media(max-width:720px){article{grid-template-columns:minmax(0,1fr);padding:14px;gap:12px}.portrait{aspect-ratio:3/2}header{font-size:15px}nav button{font-size:15px;padding:5px 8px}nav{gap:6px}ol{padding-left:21px}li{padding-left:3px}}
 @media(max-width:500px){.portrait{aspect-ratio:6/5}}
 @media print{body{background:white;color:black}summary,small,b,a,em{color:#444}.portrait,#fullArt,header,nav,footer{display:none}article{display:block;background:none}}
+#steps li{padding:0 0 0 3px;margin:6px 0;border-inline-start:2px solid transparent}#steps li label{display:flex;align-items:flex-start;gap:10px;padding:10px 6px;min-height:42px;cursor:pointer}#steps input{width:21px;height:21px;flex:none;accent-color:#e1c78b;margin:4px 0 0}#steps li[aria-current=step]{background:#efc47e10;border-color:#d7b57b}#steps .checked29{opacity:.77}#steps .checked29:focus-within{opacity:1}#steps label div{min-width:0;overflow-wrap:anywhere}#steps small.count29{display:inline-block;white-space:nowrap;color:#d6ba83;letter-spacing:.04em}#steps .ops29{display:flex;gap:6px;flex-wrap:wrap;margin-top:10px}#steps button{font-size:16px;min-height:44px;color:#dfcfb7;background:none;border:1px solid #745f45;border-radius:5px;padding:8px 12px;cursor:pointer}#steps button[hidden]{display:none}#steps label:focus-within{outline:2px solid #ddc487}#steps .note29{font-size:.91em;color:#c1c8bd}#steps button:hover{background:#e9bf6a13}.clue29{margin:18px 0 0}.clue29 summary{color:#e8d0a3}#spoil{margin-top:0}#steps .ops29:has(button[hidden]+button[hidden]){display:none}
 </style></head>
-<body><main><header><a href="../index.html?v=28">夜明けの余白</a><select aria-label="語言 / Language" id="lang"><option value="zh">繁體中文</option><option value="ja">日本語</option><option value="en">English</option></select></header><h1 id="title"></h1><small id="intro"></small><section id="help"></section><nav id="routes"></nav><div id="scene"></div><details id="spoil"><summary id="warn"></summary><div id="steps"></div></details><details id="slip24" hidden><summary></summary><div></div></details><footer id="links"></footer></main>
+<body><main><header><a href="../index.html?v=29">夜明けの余白</a><select aria-label="語言 / Language" id="lang"><option value="zh">繁體中文</option><option value="ja">日本語</option><option value="en">English</option></select></header><h1 id="title"></h1><small id="intro"></small><section id="help"></section><nav id="routes"></nav><div id="scene"></div><details id="spoil"><summary id="warn"></summary><div id="steps"></div></details><details id="slip24" hidden><summary></summary><div></div></details><footer id="links"></footer></main>
 <dialog id="fullArt" aria-labelledby="artName">
  <img alt="">
  <div><span id="artName"></span><button type="button" id="closeArt" autofocus></button></div>
@@ -61,6 +62,77 @@ function showArt(e){
  el('closeArt').textContent=tr('關閉','閉じる','Close')
  fullArt.showModal()
 }
+const hints29=[["西口的照相亭之後還要等一則訊息。等千景說「帶相機」，再接著看攻略裡的十一月十二日。","西口の証明写真機のあとも、もう少しやり取りが続きます。千景からカメラを持ってくるように言われたら、手引きの十一月十二日へ。","Keep going after the photo booth. When Chikage tells you to bring a camera, look for November 12 below."],["三丁目吃完烏龍麵，先把剩下幾天走完。收到洗衣籃和魚，才輪到二月十一日那一行。","三丁目でうどんを食べてからも、あと数日あります。洗濯かごと魚が届いたら、二月十一日の行に戻ってきてください。","There are a few more days after the udon shop. Pick up on February 11 when you see the laundry basket and the fish."],["先看清是八月二十日凌晨，還是八月三十日傍晚。生日和再翻帳單之間，隔著整段十日篇。","八月二十日の深夜と三十日の夕方を見分けて。誕生日から伝票を開くまでのあいだに、十日間のやり取りが入ります。","Check the time as well as the date. The ten days fit between the birthday just after midnight on August 20 and the slips on the evening of August 30."],["沙紀在球館等你赴約，和後來約你去中央公園是兩件事。等她說「別穿得太好看」，再看四月十三日。","ボウリング場での待ち合わせと、そのあとの中央公園は別の約束。おしゃれしてこないで、と言われたら四月十三日へ。","The bowling alley and the park are separate dates. Look for April 13 once Saki tells you not to dress up."],["すみれ說「後天」。十一月七日約好，九日見面，十一日再來訊息。中間的空白天不用找人。","すみれが言ったのは「あさって」。十一月七日に約束して九日が当日、次の連絡は十一日です。合間の日は探しに行かなくて大丈夫。","Sumire says “the day after tomorrow.” Agree on November 7, meet on the 9th and hear from her again on the 11th. The gaps are intentional."],["黃金街選了電影、書或聽她說話，先記住選的是哪一個。走完十天，四月十二日會接著那個約定。","ゴールデン街で映画、本、話を聞く、のどれを選んだか覚えておいてください。十日間のあと、四月十二日にその約束の続きへ進みます。","Remember your choice in Golden Gai. The film, the book or the conversation will pick up on April 12, after the ten days."],["唱歌時先跟她把歌唱完。等到十二月二十日，在西口的玻璃上看見真帆，再回到攻略。","カラオケではまず真帆と最後まで歌ってください。十二月二十日、西口のガラスに真帆が映ったら、手引きの続きへ。","Finish singing with Maho first. Come back to the list on December 20 when you spot her reflection at the West Exit."]]
+const guideKey29='yohaku.guide.29'
+let record29={},volatile29=false
+try{
+ const raw=JSON.parse(localStorage.getItem(guideKey29)||'{}')
+ if(raw&&typeof raw==='object'&&!Array.isArray(raw))record29=raw
+ if(!args.has('route')&&Number.isInteger(record29.k)&&data[0][record29.k])k=record29.k
+ if(!args.has('lang')&&Number.isInteger(record29.m)&&langs[record29.m])m=record29.m
+}catch(e){volatile29=true}
+function write29(){
+ record29.k=k;record29.m=m
+ try{localStorage.setItem(guideKey29,JSON.stringify(record29))}
+ catch(e){volatile29=true}
+ if(volatile29)el('storage29').textContent=tr('目前只能記到關閉這一頁為止。','このページを閉じるまでの記録です。','Progress will last only while this tab stays open.')
+}
+function track29(q){
+ const t=tr
+ let book=el('steps')
+ const note=document.createElement('p');note.className='note29'
+ note.textContent=t('走到哪一步就勾哪一步，前面會一起勾上。取消勾選，從那一步重走。只記在這個瀏覽器裡，遊戲存檔不會變。','進んだところにチェックを入れると、そこまでに印がつきます。外せばその手前に戻ります。記録はこのブラウザ内だけで、ゲームのセーブには影響しません。','Check the step you reached to mark everything up to it. Uncheck a step to resume there. This list is local to this browser and independent of game saves.')
+ let status=document.createElement('small');status.id='storage29';status.setAttribute('role','status');note.append(status)
+ book.firstElementChild.after(note)
+ const last=record29['last'+k],panels=[...book.querySelectorAll('details')]
+ const cache=j=>k+'-'+j, length=j=>q.ends[j].steps.length
+ const value=j=>Number.isInteger(record29[cache(j)])?Math.min(Math.max(record29[cache(j)],0),length(j)):0
+ panels.forEach((panel,j)=>{
+  const rows=[...panel.querySelectorAll('li')],show=document.createElement('small')
+  show.className='count29';show.setAttribute('aria-live','polite')
+  panel.querySelector('summary').append(show)
+  const update=()=>{
+   const n=value(j)
+   show.textContent='　'+n+' / '+rows.length
+   rows.forEach((li,u)=>{
+    li.classList.toggle('checked29',u<n);li.querySelector('input').checked=u<n
+    if(u===n)li.setAttribute('aria-current','step')
+    else li.removeAttribute('aria-current')
+   })
+   resume.hidden=n===0||n===rows.length;clear.hidden=!n
+   resume.textContent=t('接著看第 '+(n+1)+' 步','続きは '+(n+1)+' 手目','Go to step '+(n+1))
+  }
+  rows.forEach((li,u)=>{
+   const label=document.createElement('label'),box=document.createElement('input'),line=document.createElement('div')
+   box.type='checkbox'
+   while(li.firstChild)line.append(li.firstChild)
+   label.append(box,line);li.append(label)
+   box.onchange=()=>{record29[cache(j)]=u+Number(box.checked);record29['last'+k]=j;update();write29();updateLast()}
+  })
+  let nav=document.createElement('div');nav.className='ops29'
+  const resume=document.createElement('button'),clear=document.createElement('button')
+  nav.append(resume,clear);panel.querySelector('ol').before(nav)
+  resume.onclick=()=>{const item=rows[value(j)];if(item){item.scrollIntoView({block:'center'});item.querySelector('input').focus({preventScroll:true})}}
+  clear.textContent=t('清除這條走法的勾選','この道順の印を消す','Reset these checks')
+  clear.onclick=()=>{record29[cache(j)]=0;update();write29();updateLast();panel.querySelector('summary').focus({preventScroll:true})}
+  update()
+ })
+ const jump=document.createElement('button');jump.className='jump29'
+ const updateLast=()=>{
+  const j=record29['last'+k]
+  jump.hidden=!Number.isInteger(j)||!q.ends[j]||value(j)===0
+  if(!jump.hidden)jump.textContent=t('上次勾選的走法','前回の道順','Last marked path')+'　0'+(j+1)+'　·　'+value(j)+' / '+length(j)+'　↓'
+ }
+ jump.onclick=()=>{let panel=panels[record29['last'+k]];if(!panel)return;panel.open=true;let btn=panel.querySelector('button');if(!btn.hidden)btn.click();else panel.querySelector('summary').focus()}
+ note.after(jump);updateLast()
+ if(volatile29)write29()
+ let card=document.createElement('details')
+ card.className='clue29'
+ let head=document.createElement('summary');head.textContent=t('十日篇走到哪裡，才接回攻略？','十日間のあと、どこから再開する？','Where do I pick up after the ten days?')
+ let detail=document.createElement('p');detail.textContent=hints29[k][m]
+ card.append(head,detail);el('scene').append(card)
+}
+
 function render(){
  const q=data[m][k],t=tr
  document.documentElement.lang=['zh-Hant','ja','en'][m]
@@ -75,6 +147,7 @@ function render(){
  el('spoil').open=false
  el('warn').textContent=t('含劇透 · 展開六個結局的走法','ネタバレあり・六つの結末への道順','Spoilers · reveal six endings')
  el('steps').innerHTML='<p>'+t('每個結局列出一種走法。從本人的第一幕開始，按文字選。數字是畫面上的選項編號，鎖住的選項可能讓編號不連續。十日篇與約會途中，讀完再接下一步。','一例ずつ掲載。最初の場面から、選択肢の文言を目印に。未解放の選択肢があると番号が飛びます。十日間や寄り道を挟んだら、本編に戻ってから次へ。','One path per ending. Start at her first scene and match the words. The number is the original option number, which may skip hidden choices. Finish any interludes before the next step.')+'</p>'+q.ends.map((v,j)=>'<details><summary>0'+(j+1)+'　'+escapeText(v.title)+'</summary><b>'+(v.again?t('先看過她任一結局，再從頭重玩這一卷。','この人の結末を一つ見たあと、同じフィルムを最初から。','See any ending for her, then replay her roll from the start.'):t('首輪可達','初回から可','Available on a first run'))+'</b><ol>'+v.steps.map(([place,num,txt])=>'<li><small>'+escapeText(place)+'</small><span>0'+num+'</span>'+escapeText(txt)+'</li>').join('')+'</ol></details>').join('')+'<p><a href="https://github.com/marvinsir/yohaku/blob/main/wiki/Route-'+k+'.md">'+t('這一卷的約會與支線','この人の寄り道一覧','Her side stories')+' ↗</a></p>'
+ track29(q)
  const slip=el('slip24')
  slip.open=false
  slip.hidden=k!==0
@@ -82,9 +155,9 @@ function render(){
  slip.querySelector('div').innerHTML=k===0?[["千景線讀完任何一個結局，翻到照片背面，或從首頁打開「手帳與結局」，選「夾在裡面的送貨單」。舊存檔也能用。早一點遇見她的辦法是在十日篇麵店那一幕選「撥 110，把電話交給老闆，叫小優帶千景過來」，讀完這一夜。回到都廳前邀約，讀到最後一格，選項下方就有送貨單。","千景の結末を一つ見たら、写真を裏返すか、表紙の「手帳・結末」から「挟まっていた納品書」を開きます。以前の記録でも読めます。早く見つけるには、十日間のラーメン屋で、110番して店主に電話を渡し、優を呼ぶほうを選んで最後まで読むこと。都庁前の誘いの最後、選択肢の下に納品書があります。","Finish any Chikage ending, then turn the print over or open Journal & endings and look for a delivery slip. Existing saves count. For early access in the ten-day sequence, call 110 at the noodle shop, pass the phone to the owner and call Yū by name. Finish the scene. Look below the choices on the last frame of Chikage’s invitation to meet at Tochōmae."][m],["《小優的名片》共 18 頁。名片排法改變最後的邀約，簽收方式會留在新人的座位圖或排班單上。先算入住費用或先算末班車，會選到不同的房子。收銀時留給她們私下談，或陪新人試讀回信，隔天的六人訂位會有不同結果。可翻回前頁改選，讀過後首頁會有續讀入口。番外不計入 42 個結局、134 篇約會或終章。涉及嬰兒死亡的談話需自行點開。","『優ちゃんの名刺』全18ページ。名刺の組み方で最後の誘いが、受領欄の書き方で席割り表やシフトの話が変わります。初期費用と終電後の交通費、どちらを先に計算するかで住む部屋も変わります。二人きりで話してもらうか、返事を一緒に読むかで六名の予約の行方が分かれます。前のページから選び直せます。初読後は表紙から再開できます。本編の42の結末、寄り道134編、終章の条件には影響しません。乳児の死に触れる会話は任意です。","Yū’s business card has 18 pages. Card layout changes the closing invitation. The signature returns in a seating plan or shift record. Whether you count upfront costs or the ride home first changes her flat. Give the two women privacy or rehearse the reply together to see different outcomes for the party of six. Go back to revise choices. After opening the story, resume from the cover. It is separate from the 42 endings, 134 dates and epilogue. The conversation about an infant death is optional."][m]].map(v=>'<p>'+escapeText(v)+'</p>').join(''):''
  el('help').insertAdjacentHTML('afterbegin','<details class="arrive25"><summary>'+t('「聽聽看看」和街圖上的紅點','「あたりの様子」と地図の赤い印','Look & listen and the red dots on the map')+'</summary><p>'+escapeText(["第一次到場，地點介紹會自己展開。再訪時點「聽聽看看」。街圖上的紅點表示這次有沒讀過的內容。「新動靜」是街景變化，「新線索」與相遇有關。展開就算讀過，重回同一時段不會重複提醒。「那條街的事」可以選讀。「舉起相機」會直接取景。","初めての場所では、街の様子が開きます。次からは「あたりの様子」をタップ。地図の赤い印は未読のしるしです。「変化あり」は街の出来事、「新しい手がかり」は出会いのヒント。開くと印が消え、同じ時間帯に戻っても既読の話には印がつきません。「あの通りの話」はお好みで。「カメラを構える」ですぐ撮影に移れます。","On your first visit, the location notes open automatically. On a return visit, a red dot on the map marks an unread change. Open “Look & listen” to clear it. “Something new” is a change in the street. “New clue” points to a possible encounter. A time slot you have read stays read. “Street story” is optional. “Raise the camera” goes straight to the viewfinder."][m])+'</p></details>')
  el('help').insertAdjacentHTML('beforeend','<p><b>'+t('下班以後','仕事のあとで','After hours')+'</b> '+escapeText(["職業、住處、照護和海外工作的片段，借用了日本不同年代、不同地方的報導。手帳標出原始資料，遊戲內人物的對話、時間和金額是虛構的。","住まい、夜間保育、海外で働くこと。各地の報道をもとに、出来事の時期や場所を移して描いています。作中の会話、日時、金額は架空です。出典は手帳にまとめました。","Stories about housing, overnight childcare and working abroad draw on Japanese reporting from different places and years. Dates, dialogue and amounts in the fiction are invented. The scrapbook gives the original context."][m])+'</p>')
- el('links').innerHTML='<a href="../index.html?v=28">'+t('回遊戲','本編へ','Play')+'</a><a href="../novel/index.html">'+t('互動小說','長編小説','Novel')+'</a><a href="https://github.com/marvinsir/yohaku/blob/main/wiki/Branches.md">'+t('134 篇支線索引','寄り道全134編','134 side stories')+'</a>'
+ el('links').innerHTML='<a href="../index.html?v=29">'+t('回遊戲','本編へ','Play')+'</a><a href="../novel/index.html">'+t('互動小說','長編小説','Novel')+'</a><a href="https://github.com/marvinsir/yohaku/blob/main/wiki/Branches.md">'+t('134 篇支線索引','寄り道全134編','134 side stories')+'</a>'
 }
-function pick(j){k=j;render();el('routes').querySelectorAll('button')[j].focus({preventScroll:true})}
-el('lang').onchange=e=>{m=langs.indexOf(e.target.value);render()}
+function pick(j){k=j;render();write29();el('routes').querySelectorAll('button')[j].focus({preventScroll:true})}
+el('lang').onchange=e=>{m=langs.indexOf(e.target.value);render();write29()}
 render()
 </script></body></html>

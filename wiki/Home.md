@@ -1,18 +1,18 @@
 # 夜明けの余白　｜　遊戲手冊
 
-[線上遊玩 ・ 本編を遊ぶ](https://marvinsir.github.io/yohaku/?v=28)　｜　[Play in your browser](https://marvinsir.github.io/yohaku/?v=28)　｜　[七人側寫 ・ 七人の横顔](https://marvinsir.github.io/yohaku/people/)　｜　[離線版 ZIP](https://github.com/marvinsir/yohaku/archive/refs/heads/main.zip)
+[線上遊玩 ・ 本編を遊ぶ](https://marvinsir.github.io/yohaku/?v=29)　｜　[Play in your browser](https://marvinsir.github.io/yohaku/?v=29)　｜　[七人側寫 ・ 七人の横顔](https://marvinsir.github.io/yohaku/people/)　｜　[離線版 ZIP](https://github.com/marvinsir/yohaku/archive/refs/heads/main.zip)
 
-**1.0 RC28「待ち合わせの十八分前」**　｜　[更新履歷 ・ 更新履歴 ・ Release notes](https://github.com/marvinsir/yohaku/blob/main/CHANGELOG.md)
+**1.0 RC29「続きのしるし」**　｜　[更新履歷 ・ 更新履歴 ・ Release notes](https://github.com/marvinsir/yohaku/blob/main/CHANGELOG.md)
 
 <!-- release-summary -->
-十日篇的七次散步各有一段現場描寫。赴約前的沖印店改成七件不同的工作，遲到失約會看見事情怎麼收尾。訊息與赴約日分開標示，修正すみれ隔日誤差。第十天直接寫出下一幕要去哪裡。
+攻略的 42 條走法可以分開勾選、退回和接續，劇透仍預設收起。七人各有提示告訴你十日篇結束後要看哪一行。四枚書籤顯示天數、赴約或本幕頁碼，舊的遊戲存檔不必轉換。
 
-七人と歩く道にそれぞれの情景を加えました。待ち合わせ前に写真店で起きることも、約束に間に合わなかったときに手元に残るものも、七人で変わります。誘いと当日を区別し、すみれの日付と十日目の行き先表示を修正。
+攻略に、七人それぞれの十日間から本編へ戻る目印を追加。四十二通りの道順に別々にチェックをつけられます。結末は開くまで伏せたまま。セーブ欄には日数や待ち合わせ、場面のページ数を表示します。
 
-Seven walks now have their own surroundings. Seven print jobs and their aftermath replace one repeated delay. Invitations show their original date, Sumire’s two-day interval is explicit, and the last day points directly into the next scene.
+Mark, resume or reset any of 42 walkthroughs without changing game saves. Seven hints point past the ten days. Endings stay collapsed. Four save slots now show day, meeting or scene progress.
 <!-- /release-summary -->
 
-[攻略・遊び方・Walkthrough](https://marvinsir.github.io/yohaku/guide/?v=28)　｜　[互動長篇《九點以前》](https://marvinsir.github.io/yohaku/novel/zh/)　｜　[長編小説『九時になる前に』](https://marvinsir.github.io/yohaku/novel/ja/)
+[攻略・遊び方・Walkthrough](https://marvinsir.github.io/yohaku/guide/?v=29)　｜　[互動長篇《九點以前》](https://marvinsir.github.io/yohaku/novel/zh/)　｜　[長編小説『九時になる前に』](https://marvinsir.github.io/yohaku/novel/ja/)
 
 有一張送貨單，她的簽名一圈兜進了你的經手人欄。千景的故事裡藏著一篇獨立番外。七條主線也添了些下班後的談話。想查原來的報導，到「手帳與結局」打開「沖印店的剪報簿」。其中兩篇涉及死亡的短篇可以略過。
 
