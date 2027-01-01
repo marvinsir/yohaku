@@ -1,12 +1,20 @@
 # 夜明けの余白　｜　Yohaku
 
-**[線上遊玩 ・ ブラウザで遊ぶ ・ Play](https://marvinsir.github.io/yohaku/?v=25)**　｜　[人物介紹書 ・ 七人の横顔](https://marvinsir.github.io/yohaku/people/)　｜　[攻略手冊・遊び方](wiki/Home.md)　｜　[下載離線版 ・ オフライン版 ・ Offline ZIP](https://github.com/marvinsir/yohaku/archive/refs/heads/main.zip)
+**[線上遊玩 ・ ブラウザで遊ぶ ・ Play](https://marvinsir.github.io/yohaku/?v=26)**　｜　[人物介紹書 ・ 七人の横顔](https://marvinsir.github.io/yohaku/people/)　｜　[攻略手冊・遊び方](wiki/Home.md)　｜　[下載離線版 ・ オフライン版 ・ Offline ZIP](https://github.com/marvinsir/yohaku/archive/refs/heads/main.zip)
 
 [繁體中文](#zh-hant)　｜　[日本語](#ja)　｜　[English](#en)　｜　[小說・小説・Stories](#seven-rolls)
 
-**1.0 RC25「街の声」**　｜　[更新履歷 ・ 更新履歴 ・ Release notes](CHANGELOG.md)
+**1.0 RC26「ポケットの中身」**　｜　[更新履歷 ・ 更新履歴 ・ Release notes](CHANGELOG.md)
 
-[攻略・遊び方・Walkthrough](https://marvinsir.github.io/yohaku/guide/?v=25)　｜　[互動長篇《九點以前》](https://marvinsir.github.io/yohaku/novel/zh/)　｜　[長編小説『九時になる前に』](https://marvinsir.github.io/yohaku/novel/ja/)
+<!-- release-summary -->
+七條線的第一則訊息會接住上一場的選擇，共 21 種開頭。手記有獨立頁碼和返回本篇的入口。律子等的四十分鐘，留給一個當面邀她看電影的機會。
+
+七人から届く最初の一通に、直前の場面に応じた二十一通りの書き出しを用意しました。手帖にはページ数と本編への戻り口を追加。律子が四十分待った理由も、ふたりのそれまでに合わせて書き直しました。
+
+The first message now follows one of 21 moments from the previous scene. Notebook entries have their own page count and a way back to the story. Ritsuko’s forty-minute wait now follows the calls you already shared.
+<!-- /release-summary -->
+
+[攻略・遊び方・Walkthrough](https://marvinsir.github.io/yohaku/guide/?v=26)　｜　[互動長篇《九點以前》](https://marvinsir.github.io/yohaku/novel/zh/)　｜　[長編小説『九時になる前に』](https://marvinsir.github.io/yohaku/novel/ja/)
 
 **聽聽看看**　送去黃金街的那袋照片，收件人只寫了「星期三」。初次走到一個地方，先讀一段沖印店的往事。再來時，街圖上的紅點會告訴你哪裡有新動靜。
 
@@ -46,7 +54,7 @@ https://github.com/user-attachments/assets/1603d666-91f9-4dcb-9da4-975e4f709a30
 
 ---
 
-[![夜明けの余白　七人群像](press/Yohaku-Ensemble.png)](https://marvinsir.github.io/yohaku/?v=25)
+[![夜明けの余白　七人群像](press/Yohaku-Ensemble.png)](https://marvinsir.github.io/yohaku/?v=26)
 
 <a name="zh-hant"></a>
 

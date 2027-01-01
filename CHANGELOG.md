@@ -1,5 +1,13 @@
 # 夜明けの余白　更新履歴
 
+## 1.0 RC26　ポケットの中身
+
+[Play](https://marvinsir.github.io/yohaku/?v=26)　｜　[攻略・遊び方・Walkthrough](https://marvinsir.github.io/yohaku/guide/?v=26)
+
+- 七條線的第一則訊息會接住上一場的選擇，共 21 種開頭。手記有獨立頁碼和返回本篇的入口。律子等的四十分鐘，留給一個當面邀她看電影的機會。
+- 七人から届く最初の一通に、直前の場面に応じた二十一通りの書き出しを用意しました。手帖にはページ数と本編への戻り口を追加。律子が四十分待った理由も、ふたりのそれまでに合わせて書き直しました。
+- The first message now follows one of 21 moments from the previous scene. Notebook entries have their own page count and a way back to the story. Ritsuko’s forty-minute wait now follows the calls you already shared.
+
 ## 1.0 RC25　街の声
 
 [Play](https://marvinsir.github.io/yohaku/?v=25)　｜　[攻略・遊び方・Walkthrough](https://marvinsir.github.io/yohaku/guide/?v=25)
