@@ -1,12 +1,18 @@
 # 夜明けの余白　｜　Yohaku
 
-**[線上遊玩 ・ ブラウザで遊ぶ ・ Play](https://marvinsir.github.io/yohaku/?v=24)**　｜　[人物介紹書 ・ 七人の横顔](https://marvinsir.github.io/yohaku/people/)　｜　[攻略手冊・遊び方](wiki/Home.md)　｜　[下載離線版 ・ オフライン版 ・ Offline ZIP](https://github.com/marvinsir/yohaku/archive/refs/heads/main.zip)
+**[線上遊玩 ・ ブラウザで遊ぶ ・ Play](https://marvinsir.github.io/yohaku/?v=25)**　｜　[人物介紹書 ・ 七人の横顔](https://marvinsir.github.io/yohaku/people/)　｜　[攻略手冊・遊び方](wiki/Home.md)　｜　[下載離線版 ・ オフライン版 ・ Offline ZIP](https://github.com/marvinsir/yohaku/archive/refs/heads/main.zip)
 
 [繁體中文](#zh-hant)　｜　[日本語](#ja)　｜　[English](#en)　｜　[小說・小説・Stories](#seven-rolls)
 
-**1.0 RC24「三文字の名刺」**　｜　[更新履歷 ・ 更新履歴 ・ Release notes](CHANGELOG.md)
+**1.0 RC25「街の声」**　｜　[更新履歷 ・ 更新履歴 ・ Release notes](CHANGELOG.md)
 
-[攻略・遊び方・Walkthrough](https://marvinsir.github.io/yohaku/guide/)　｜　[互動長篇《九點以前》](https://marvinsir.github.io/yohaku/novel/zh/)　｜　[長編小説『九時になる前に』](https://marvinsir.github.io/yohaku/novel/ja/)
+[攻略・遊び方・Walkthrough](https://marvinsir.github.io/yohaku/guide/?v=25)　｜　[互動長篇《九點以前》](https://marvinsir.github.io/yohaku/novel/zh/)　｜　[長編小説『九時になる前に』](https://marvinsir.github.io/yohaku/novel/ja/)
+
+**聽聽看看**　送去黃金街的那袋照片，收件人只寫了「星期三」。初次走到一個地方，先讀一段沖印店的往事。再來時，街圖上的紅點會告訴你哪裡有新動靜。
+
+**あたりの様子**　ゴールデン街へ届ける写真の袋。宛名は「水曜日」。初めての場所では、写真屋で働いていた頃の話が開きます。一度歩いた街に変化があれば、地図に赤い印がつきます。
+
+**Look & listen**　An envelope of prints bound for Golden Gai is addressed to “Wednesday.” On your first visit, a memory from the lab opens with the street scene. A red dot marks a familiar place when something changes.
 
 有一張送貨單，她的簽名一圈兜進了你的經手人欄。千景的故事裡藏著一篇獨立番外。七條主線也添了些下班後的談話。想查原來的報導，到「手帳與結局」打開「沖印店的剪報簿」。其中兩篇涉及死亡的短篇可以略過。
 
@@ -40,7 +46,7 @@ https://github.com/user-attachments/assets/1603d666-91f9-4dcb-9da4-975e4f709a30
 
 ---
 
-[![夜明けの余白　七人群像](press/Yohaku-Ensemble.png)](https://marvinsir.github.io/yohaku/?v=24)
+[![夜明けの余白　七人群像](press/Yohaku-Ensemble.png)](https://marvinsir.github.io/yohaku/?v=25)
 
 <a name="zh-hant"></a>
 

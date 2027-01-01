@@ -1,10 +1,10 @@
 # 夜明けの余白　｜　遊戲手冊
 
-[線上遊玩 ・ 本編を遊ぶ](https://marvinsir.github.io/yohaku/?v=24)　｜　[Play in your browser](https://marvinsir.github.io/yohaku/?v=24)　｜　[七人側寫 ・ 七人の横顔](https://marvinsir.github.io/yohaku/people/)　｜　[離線版 ZIP](https://github.com/marvinsir/yohaku/archive/refs/heads/main.zip)
+[線上遊玩 ・ 本編を遊ぶ](https://marvinsir.github.io/yohaku/?v=25)　｜　[Play in your browser](https://marvinsir.github.io/yohaku/?v=25)　｜　[七人側寫 ・ 七人の横顔](https://marvinsir.github.io/yohaku/people/)　｜　[離線版 ZIP](https://github.com/marvinsir/yohaku/archive/refs/heads/main.zip)
 
-**1.0 RC24「三文字の名刺」**　｜　[更新履歷 ・ 更新履歴 ・ Release notes](https://github.com/marvinsir/yohaku/blob/main/CHANGELOG.md)
+**1.0 RC25「街の声」**　｜　[更新履歷 ・ 更新履歴 ・ Release notes](https://github.com/marvinsir/yohaku/blob/main/CHANGELOG.md)
 
-[攻略・遊び方・Walkthrough](https://marvinsir.github.io/yohaku/guide/)　｜　[互動長篇《九點以前》](https://marvinsir.github.io/yohaku/novel/zh/)　｜　[長編小説『九時になる前に』](https://marvinsir.github.io/yohaku/novel/ja/)
+[攻略・遊び方・Walkthrough](https://marvinsir.github.io/yohaku/guide/?v=25)　｜　[互動長篇《九點以前》](https://marvinsir.github.io/yohaku/novel/zh/)　｜　[長編小説『九時になる前に』](https://marvinsir.github.io/yohaku/novel/ja/)
 
 有一張送貨單，她的簽名一圈兜進了你的經手人欄。千景的故事裡藏著一篇獨立番外。七條主線也添了些下班後的談話。想查原來的報導，到「手帳與結局」打開「沖印店的剪報簿」。其中兩篇涉及死亡的短篇可以略過。
 
@@ -14,6 +14,8 @@ Stories about housing, overnight childcare and working abroad draw on Japanese r
 
 ## 第一次到新宿
 
+第一次到場，地點介紹會自己展開。再訪時點「聽聽看看」。街圖上的紅點表示這次有沒讀過的內容。「新動靜」是街景變化，「新線索」與相遇有關。展開就算讀過，重回同一時段不會重複提醒。「那條街的事」可以選讀。「舉起相機」會直接取景。
+
 第一張是街景。回街圖，選「想遇見誰？」。到現場再拍一張，選「放下相機，回頭看」。回答後「記住這一刻」，再「循著便箋去看看」，到場選「在人群裡找那個身影」。
 
 想看約會就別跳過十日篇。點 LINE 的「現在赴約」或「改天再約」。保留的邀約這一輪仍可再開。「這次婉拒」會先詢問，確認後這一輪便不再出現。
@@ -22,6 +24,8 @@ Stories about housing, overnight childcare and working abroad draw on Japanese r
 
 ## はじめての方へ
 
+初めての場所では、街の様子が開きます。次からは「あたりの様子」をタップ。地図の赤い印は未読のしるしです。「変化あり」は街の出来事、「新しい手がかり」は出会いのヒント。開くと印が消え、同じ時間帯に戻っても既読の話には印がつきません。「あの通りの話」はお好みで。「カメラを構える」ですぐ撮影に移れます。
+
 一枚目は街の写真です。地図に戻って「誰に会いたい？」を選び、もう一枚撮ります。「カメラを下ろして振り向く」から返事をして「この一瞬を覚えておく」へ。「メモを頼りに訪ねる」を選んだ先で「人波にあの人を探す」を押してください。
 
 寄り道を楽しむなら、十日間を飛ばさずに。LINEで「会いに行く」か「あとで返事する」を選べます。保留は今回のプレイ中だけ。「今回は見送る」は確認後に一覧から消えます。
@@ -29,6 +33,8 @@ Stories about housing, overnight childcare and working abroad draw on Japanese r
 大事な場面では、選択肢を選んだあとに主人公の心の声が表示されます。「こうしよう」で先へ。「考え直す」か Esc キーで選択肢に戻れます。
 
 ## Getting started
+
+On your first visit, the location notes open automatically. On a return visit, a red dot on the map marks an unread change. Open “Look & listen” to clear it. “Something new” is a change in the street. “New clue” points to a possible encounter. A time slot you have read stays read. “Street story” is optional. “Raise the camera” goes straight to the viewfinder.
 
 Take a street photo, return to the map and select “Find someone”. Take a second picture. Choose “Lower the camera and turn”, reply, then select “Remember this moment”, “Follow the note” and “Look for a familiar face”. For dates, play through the ten days. On LINE select “Go now” or “Save for later”. Declining asks for confirmation.
 

@@ -1,5 +1,13 @@
 # 夜明けの余白　更新履歴
 
+## 1.0 RC25　街の声
+
+[Play](https://marvinsir.github.io/yohaku/?v=25)　｜　[攻略・遊び方・Walkthrough](https://marvinsir.github.io/yohaku/guide/?v=25)
+
+- 八處散步地點都有位置、往事和四個時段的聲音。「聽聽看看」收起舊內容。再訪有變化時，街圖和現場會提醒。七人的初次回答各有兩種後續，街角故事也會留下痕跡。「舉起相機」直接取景。原有存檔可繼續，新寫的地點介紹會顯示一次。
+- 散歩先八か所に、街の記憶と四つの時間帯の描写を用意しました。再訪時は「あたりの様子」から。新しい話は地図の赤い印が目印です。七人にどう返事をしたかで、再会の場面とその先が変わります。街の話を読まずに撮影もできます。以前のセーブで続けられます。
+- Each of the eight walking locations has an introduction and four times of day. A red dot marks unread changes. Your first reply to each of the seven women returns when you meet again and enter her story. Street stories are optional, and the camera opens directly. Existing saves work, with a fresh first visit for the new location notes.
+
 ## 1.0 RC24　三文字の名刺
 
 [Play](https://marvinsir.github.io/yohaku/?v=24)　｜　[攻略・遊び方・Walkthrough](https://marvinsir.github.io/yohaku/guide/?v=24)　｜　[隱藏番外提示 ・ ヒント ・ Hint](wiki/Route-0.md)
