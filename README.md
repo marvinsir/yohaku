@@ -1,20 +1,20 @@
 # 夜明けの余白　｜　Yohaku
 
-**[線上遊玩 ・ ブラウザで遊ぶ ・ Play](https://marvinsir.github.io/yohaku/?v=27)**　｜　[人物介紹書 ・ 七人の横顔](https://marvinsir.github.io/yohaku/people/)　｜　[攻略手冊・遊び方](wiki/Home.md)　｜　[下載離線版 ・ オフライン版 ・ Offline ZIP](https://github.com/marvinsir/yohaku/archive/refs/heads/main.zip)
+**[線上遊玩 ・ ブラウザで遊ぶ ・ Play](https://marvinsir.github.io/yohaku/?v=28)**　｜　[人物介紹書 ・ 七人の横顔](https://marvinsir.github.io/yohaku/people/)　｜　[攻略手冊・遊び方](wiki/Home.md)　｜　[下載離線版 ・ オフライン版 ・ Offline ZIP](https://github.com/marvinsir/yohaku/archive/refs/heads/main.zip)
 
 [繁體中文](#zh-hant)　｜　[日本語](#ja)　｜　[English](#en)　｜　[小說・小説・Stories](#seven-rolls)
 
-**1.0 RC27「名前で呼んで」**　｜　[更新履歷 ・ 更新履歴 ・ Release notes](CHANGELOG.md)
+**1.0 RC28「待ち合わせの十八分前」**　｜　[更新履歷 ・ 更新履歴 ・ Release notes](CHANGELOG.md)
 
 <!-- release-summary -->
-《九點以前》中日互動小說各改寫八處正文，從沙紀提早下班到小優在兩道門後聽見自己的名字。選完可先回到原文，約好在後一章的哪裡讀回音，仍可提前翻看。保留原有章節、段落定位與選擇。
+十日篇的七次散步各有一段現場描寫。赴約前的沖印店改成七件不同的工作，遲到失約會看見事情怎麼收尾。訊息與赴約日分開標示，修正すみれ隔日誤差。第十天直接寫出下一幕要去哪裡。
 
-日中の小説で、七人と優ちゃんの場面を一か所ずつ改稿。返事を選ぶと、その続きが何章の終わりに届くかわかります。本編へ戻ることも、先に読むこともできます。しおりの位置はそのままです。
+七人と歩く道にそれぞれの情景を加えました。待ち合わせ前に写真店で起きることも、約束に間に合わなかったときに手元に残るものも、七人で変わります。誘いと当日を区別し、すみれの日付と十日目の行き先表示を修正。
 
-Eight passages revised in each of the Chinese and Japanese interactive novels, including Yū’s side story. Readers can stay in the chapter, see where a reply will arrive, or read ahead. Chapter and paragraph links are unchanged.
+Seven walks now have their own surroundings. Seven print jobs and their aftermath replace one repeated delay. Invitations show their original date, Sumire’s two-day interval is explicit, and the last day points directly into the next scene.
 <!-- /release-summary -->
 
-[攻略・遊び方・Walkthrough](https://marvinsir.github.io/yohaku/guide/?v=27)　｜　[互動長篇《九點以前》](https://marvinsir.github.io/yohaku/novel/zh/)　｜　[長編小説『九時になる前に』](https://marvinsir.github.io/yohaku/novel/ja/)
+[攻略・遊び方・Walkthrough](https://marvinsir.github.io/yohaku/guide/?v=28)　｜　[互動長篇《九點以前》](https://marvinsir.github.io/yohaku/novel/zh/)　｜　[長編小説『九時になる前に』](https://marvinsir.github.io/yohaku/novel/ja/)
 
 **聽聽看看**　送去黃金街的那袋照片，收件人只寫了「星期三」。初次走到一個地方，先讀一段沖印店的往事。再來時，街圖上的紅點會告訴你哪裡有新動靜。
 
@@ -54,7 +54,7 @@ https://github.com/user-attachments/assets/1603d666-91f9-4dcb-9da4-975e4f709a30
 
 ---
 
-[![夜明けの余白　七人群像](press/Yohaku-Ensemble.png)](https://marvinsir.github.io/yohaku/?v=27)
+[![夜明けの余白　七人群像](press/Yohaku-Ensemble.png)](https://marvinsir.github.io/yohaku/?v=28)
 
 <a name="zh-hant"></a>
 
