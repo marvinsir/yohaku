@@ -4,6 +4,23 @@
 
 [← Wiki](Home.md)　·　[全支線](Branches.md)
 
+<details>
+<summary>＋　另有一張紙　·　隱藏番外（劇透） ・ もう一枚の紙　・　隠し番外編（ネタバレ） ・ A loose slip · hidden story spoilers</summary>
+
+千景線讀完任何一個結局，翻到照片背面，或從首頁打開「手帳與結局」，選「夾在裡面的送貨單」。舊存檔也能用。早一點遇見她的辦法是在十日篇麵店那一幕選「撥 110，把電話交給老闆，叫小優帶千景過來」，讀完這一夜。回到都廳前邀約，讀到最後一格，選項下方就有送貨單。
+
+《小優的名片》共 18 頁。名片排法改變最後的邀約，簽收方式會留在新人的座位圖或排班單上。先算入住費用或先算末班車，會選到不同的房子。收銀時留給她們私下談，或陪新人試讀回信，隔天的六人訂位會有不同結果。可翻回前頁改選，讀過後首頁會有續讀入口。番外不計入 42 個結局、134 篇約會或終章。涉及嬰兒死亡的談話需自行點開。
+
+千景の結末を一つ見たら、写真を裏返すか、表紙の「手帳・結末」から「挟まっていた納品書」を開きます。以前の記録でも読めます。早く見つけるには、十日間のラーメン屋で、110番して店主に電話を渡し、優を呼ぶほうを選んで最後まで読むこと。都庁前の誘いの最後、選択肢の下に納品書があります。
+
+『優ちゃんの名刺』全18ページ。名刺の組み方で最後の誘いが、受領欄の書き方で席割り表やシフトの話が変わります。初期費用と終電後の交通費、どちらを先に計算するかで住む部屋も変わります。二人きりで話してもらうか、返事を一緒に読むかで六名の予約の行方が分かれます。前のページから選び直せます。初読後は表紙から再開できます。本編の42の結末、寄り道134編、終章の条件には影響しません。乳児の死に触れる会話は任意です。
+
+Finish any Chikage ending, then turn the print over or open Journal & endings and look for a delivery slip. Existing saves count. For early access in the ten-day sequence, call 110 at the noodle shop, pass the phone to the owner and call Yū by name. Finish the scene. Look below the choices on the last frame of Chikage’s invitation to meet at Tochōmae.
+
+Yū’s business card has 18 pages. Card layout changes the closing invitation. The signature returns in a seating plan or shift record. Whether you count upfront costs or the ride home first changes her flat. Give the two women privacy or rehearse the reply together to see different outcomes for the party of six. Go back to revise choices. After opening the story, resume from the cover. It is separate from the 42 endings, 134 dates and epilogue. The conversation about an infant death is optional.
+
+</details>
+
 **含劇透 ・ ネタバレあり**
 
 ## 繁體中文

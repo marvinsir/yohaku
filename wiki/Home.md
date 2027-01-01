@@ -1,10 +1,16 @@
 # 夜明けの余白　｜　遊戲手冊
 
-[線上遊玩 ・ 本編を遊ぶ](https://marvinsir.github.io/yohaku/?v=23)　｜　[Play in your browser](https://marvinsir.github.io/yohaku/?v=23)　｜　[七人側寫 ・ 七人の横顔](https://marvinsir.github.io/yohaku/people/)　｜　[離線版 ZIP](https://github.com/marvinsir/yohaku/archive/refs/heads/main.zip)
+[線上遊玩 ・ 本編を遊ぶ](https://marvinsir.github.io/yohaku/?v=24)　｜　[Play in your browser](https://marvinsir.github.io/yohaku/?v=24)　｜　[七人側寫 ・ 七人の横顔](https://marvinsir.github.io/yohaku/people/)　｜　[離線版 ZIP](https://github.com/marvinsir/yohaku/archive/refs/heads/main.zip)
 
-**1.0 RC23「九時になる前に」**　｜　[更新履歷 ・ 更新履歴 ・ Release notes](https://github.com/marvinsir/yohaku/blob/main/CHANGELOG.md)
+**1.0 RC24「三文字の名刺」**　｜　[更新履歷 ・ 更新履歴 ・ Release notes](https://github.com/marvinsir/yohaku/blob/main/CHANGELOG.md)
 
 [攻略・遊び方・Walkthrough](https://marvinsir.github.io/yohaku/guide/)　｜　[互動長篇《九點以前》](https://marvinsir.github.io/yohaku/novel/zh/)　｜　[長編小説『九時になる前に』](https://marvinsir.github.io/yohaku/novel/ja/)
+
+有一張送貨單，她的簽名一圈兜進了你的經手人欄。千景的故事裡藏著一篇獨立番外。七條主線也添了些下班後的談話。想查原來的報導，到「手帳與結局」打開「沖印店的剪報簿」。其中兩篇涉及死亡的短篇可以略過。
+
+住まい、夜間保育、海外で働くこと。各地の報道をもとに、出来事の時期や場所を移して描いています。作中の会話、日時、金額は架空です。出典は手帳にまとめました。
+
+Stories about housing, overnight childcare and working abroad draw on Japanese reporting from different places and years. Dates, dialogue and amounts in the fiction are invented. The scrapbook gives the original context.
 
 ## 第一次到新宿
 

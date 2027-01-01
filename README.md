@@ -1,12 +1,18 @@
 # 夜明けの余白　｜　Yohaku
 
-**[線上遊玩 ・ ブラウザで遊ぶ ・ Play](https://marvinsir.github.io/yohaku/?v=23)**　｜　[人物介紹書 ・ 七人の横顔](https://marvinsir.github.io/yohaku/people/)　｜　[攻略手冊・遊び方](wiki/Home.md)　｜　[下載離線版 ・ オフライン版 ・ Offline ZIP](https://github.com/marvinsir/yohaku/archive/refs/heads/main.zip)
+**[線上遊玩 ・ ブラウザで遊ぶ ・ Play](https://marvinsir.github.io/yohaku/?v=24)**　｜　[人物介紹書 ・ 七人の横顔](https://marvinsir.github.io/yohaku/people/)　｜　[攻略手冊・遊び方](wiki/Home.md)　｜　[下載離線版 ・ オフライン版 ・ Offline ZIP](https://github.com/marvinsir/yohaku/archive/refs/heads/main.zip)
 
 [繁體中文](#zh-hant)　｜　[日本語](#ja)　｜　[English](#en)　｜　[小說・小説・Stories](#seven-rolls)
 
-**1.0 RC23「九時になる前に」**　｜　[更新履歷 ・ 更新履歴 ・ Release notes](CHANGELOG.md)
+**1.0 RC24「三文字の名刺」**　｜　[更新履歷 ・ 更新履歴 ・ Release notes](CHANGELOG.md)
 
 [攻略・遊び方・Walkthrough](https://marvinsir.github.io/yohaku/guide/)　｜　[互動長篇《九點以前》](https://marvinsir.github.io/yohaku/novel/zh/)　｜　[長編小説『九時になる前に』](https://marvinsir.github.io/yohaku/novel/ja/)
+
+有一張送貨單，她的簽名一圈兜進了你的經手人欄。千景的故事裡藏著一篇獨立番外。七條主線也添了些下班後的談話。想查原來的報導，到「手帳與結局」打開「沖印店的剪報簿」。其中兩篇涉及死亡的短篇可以略過。
+
+納品書のサインが、俺の欄まではみ出した。千景の物語に、独立した番外編を一つ。七人の仕事帰りの会話も書き足しました。「手帳・結末」にある「写真屋の切り抜き帳」から、参考にした報道を読めます。死亡事件に触れる掌編二本は任意です。
+
+A signature runs right across the delivery slip, into the space for your name. An independent side story is tucked into Chikage’s route. New conversations run through all seven stories. Open the print shop scrapbook in Journal & endings for reporting and two optional short stories that mention deaths.
 
 想見誰，第一張照片拍完再決定。回到街圖，點「想遇見誰？」就能前往她會出現的地方。七條線補寫了工作中的細節，後來的一句玩笑，可能跟你幾天前做的事有關。攻略把結局折起來，第一次玩可以放心看。
 
@@ -34,7 +40,7 @@ https://github.com/user-attachments/assets/1603d666-91f9-4dcb-9da4-975e4f709a30
 
 ---
 
-[![夜明けの余白　七人群像](press/Yohaku-Ensemble.png)](https://marvinsir.github.io/yohaku/?v=23)
+[![夜明けの余白　七人群像](press/Yohaku-Ensemble.png)](https://marvinsir.github.io/yohaku/?v=24)
 
 <a name="zh-hant"></a>
 

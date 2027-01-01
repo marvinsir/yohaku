@@ -1,5 +1,15 @@
 # 夜明けの余白　更新履歴
 
+## 1.0 RC24　三文字の名刺
+
+[Play](https://marvinsir.github.io/yohaku/?v=24)　｜　[攻略・遊び方・Walkthrough](https://marvinsir.github.io/yohaku/guide/?v=24)　｜　[隱藏番外提示 ・ ヒント ・ Hint](wiki/Route-0.md)
+
+七條線增加工作、育兒、住房與出國的對話。千景線收進一篇獨立番外，18 頁、4 次分歧。手帳裡有 13 則剪報與短篇、21 個日文來源連結。支援原有進度。地圖、134 篇約會、42 個結局和終章條件不變。
+
+七人の仕事や子育て、住まい、海外での仕事をめぐる会話を加筆。千景の物語から、選択が四度ある全18ページの番外編へ。手帳には切り抜きと掌編を計13本収録。これまでのセーブ、地図、寄り道134編、42の結末、終章の条件はそのままです。
+
+New conversations across all seven routes and an 18-page hidden story with four branching decisions. The journal includes 13 entries and 21 source links. Existing saves, maps, 134 dates, 42 endings and the epilogue remain compatible.
+
 ## 1.0 RC23　九時になる前に
 
 [Play](https://marvinsir.github.io/yohaku/?v=23)　｜　[攻略・遊び方・Walkthrough](https://marvinsir.github.io/yohaku/guide/)　｜　[互動長篇《九點以前》](https://marvinsir.github.io/yohaku/novel/zh/)　｜　[長編小説『九時になる前に』](https://marvinsir.github.io/yohaku/novel/ja/)

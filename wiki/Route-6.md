@@ -4,6 +4,17 @@
 
 [← Wiki](Home.md)　·　[全支線](Branches.md)
 
+<details>
+<summary>兩條絲帶 ・ 二色のリボン ・ The ribbons (spoilers)</summary>
+
+真帆提到的兩位舊同事和她自己分屬三段經歷。紅絲帶未獲准入境，藍絲帶收到結清截圖，真帆的帳戶則收到不屬於她的款項。工作邀約與語言學校是兩個選項。先問過工資或暫時分開，會改變海外來電的第一句。
+
+入国できなかった人、精算の画像しか届かなかった人、口座を使われた真帆はそれぞれ別人です。海外の仕事と語学学校も別の選択肢です。給与について聞いたか、距離を置いたかで、海外からの電話の冒頭が変わります。
+
+Three women, three experiences. Red is denied entry, Blue gets only a settlement screenshot, and Maho receives funds that are not her wages. The job and language school are separate offers. The call opens differently if you asked about pay or spent time apart.
+
+</details>
+
 **含劇透 ・ ネタバレあり**
 
 ## 繁體中文
