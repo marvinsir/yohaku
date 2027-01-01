@@ -1,5 +1,13 @@
 # 夜明けの余白　更新履歴
 
+## 1.0 RC27　名前で呼んで
+
+[Play](https://marvinsir.github.io/yohaku/?v=27)　｜　[攻略・遊び方・Walkthrough](https://marvinsir.github.io/yohaku/guide/?v=27)
+
+- 《九點以前》中日互動小說各改寫八處正文，從沙紀提早下班到小優在兩道門後聽見自己的名字。選完可先回到原文，約好在後一章的哪裡讀回音，仍可提前翻看。保留原有章節、段落定位與選擇。
+- 日中の小説で、七人と優ちゃんの場面を一か所ずつ改稿。返事を選ぶと、その続きが何章の終わりに届くかわかります。本編へ戻ることも、先に読むこともできます。しおりの位置はそのままです。
+- Eight passages revised in each of the Chinese and Japanese interactive novels, including Yū’s side story. Readers can stay in the chapter, see where a reply will arrive, or read ahead. Chapter and paragraph links are unchanged.
+
 ## 1.0 RC26　ポケットの中身
 
 [Play](https://marvinsir.github.io/yohaku/?v=26)　｜　[攻略・遊び方・Walkthrough](https://marvinsir.github.io/yohaku/guide/?v=26)
