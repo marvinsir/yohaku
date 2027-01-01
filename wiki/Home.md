@@ -1,28 +1,30 @@
 # 夜明けの余白　｜　遊戲手冊
 
-[線上遊玩 ・ 本編を遊ぶ](https://marvinsir.github.io/yohaku/?v=22)　｜　[Play in your browser](https://marvinsir.github.io/yohaku/?v=22)　｜　[七人側寫 ・ 七人の横顔](https://marvinsir.github.io/yohaku/people/)　｜　[離線版 ZIP](https://github.com/marvinsir/yohaku/archive/refs/heads/main.zip)
+[線上遊玩 ・ 本編を遊ぶ](https://marvinsir.github.io/yohaku/?v=23)　｜　[Play in your browser](https://marvinsir.github.io/yohaku/?v=23)　｜　[七人側寫 ・ 七人の横顔](https://marvinsir.github.io/yohaku/people/)　｜　[離線版 ZIP](https://github.com/marvinsir/yohaku/archive/refs/heads/main.zip)
 
-**1.0 RC22「席、とっといたよ」**　｜　[更新履歷 ・ 更新履歴 ・ Release notes](https://github.com/marvinsir/yohaku/blob/main/CHANGELOG.md)
+**1.0 RC23「九時になる前に」**　｜　[更新履歷 ・ 更新履歴 ・ Release notes](https://github.com/marvinsir/yohaku/blob/main/CHANGELOG.md)
+
+[攻略・遊び方・Walkthrough](https://marvinsir.github.io/yohaku/guide/)　｜　[互動長篇《九點以前》](https://marvinsir.github.io/yohaku/novel/zh/)　｜　[長編小説『九時になる前に』](https://marvinsir.github.io/yohaku/novel/ja/)
 
 ## 第一次到新宿
 
-從沖印店走出去，先挑一個讓你想停下腳步的地方。拍下街景，留意相片上新出現的記號，再沿著提示走。遇見她以後，看看手機。她有時會先找你。
+第一張是街景。回街圖，選「想遇見誰？」。到現場再拍一張，選「放下相機，回頭看」。回答後「記住這一刻」，再「循著便箋去看看」，到場選「在人群裡找那個身影」。
 
-十日篇裡，同一天可能有不止一個邀約。想把日子過慢一點，就留在那裡把訊息讀完。選擇略過，這次邀約就會過去。少看了一段，先在「休假日的底片」找找已經收好的相片。
+想看約會就別跳過十日篇。點 LINE 的「現在赴約」或「改天再約」。保留的邀約這一輪仍可再開。「這次婉拒」會先詢問，確認後這一輪便不再出現。
 
 到了關鍵場面，可以先讀主角的心聲。選「就這麼做」會接著往下走。選「再想一想」或按 Esc，可以回到選項再決定。
 
 ## はじめての方へ
 
-写真屋を出たら、気になった景色を一枚。写真についた印をたどると、さっきまで通り過ぎていた場所で誰かに会えるかもしれません。出会ったあとは、ときどき携帯をのぞいてみてください。
+一枚目は街の写真です。地図に戻って「誰に会いたい？」を選び、もう一枚撮ります。「カメラを下ろして振り向く」から返事をして「この一瞬を覚えておく」へ。「メモを頼りに訪ねる」を選んだ先で「人波にあの人を探す」を押してください。
 
-十日間のうちに、一日に何度か誘われることがあります。今回は見送ると決めたら、そのまま次の場面へ。読み終えた寄り道は、アルバムからもう一度開けます。
+寄り道を楽しむなら、十日間を飛ばさずに。LINEで「会いに行く」か「あとで返事する」を選べます。保留は今回のプレイ中だけ。「今回は見送る」は確認後に一覧から消えます。
 
 大事な場面では、選択肢を選んだあとに主人公の心の声が表示されます。「こうしよう」で先へ。「考え直す」か Esc キーで選択肢に戻れます。
 
 ## Getting started
 
-Leave the photo shop and take a picture of whatever catches your eye. Follow the marks on your photos and check your phone after you meet someone. You may get more than one invitation that day. The album lets you revisit scenes you’ve already read.
+Take a street photo, return to the map and select “Find someone”. Take a second picture. Choose “Lower the camera and turn”, reply, then select “Remember this moment”, “Follow the note” and “Look for a familiar face”. For dates, play through the ten days. On LINE select “Go now” or “Save for later”. Declining asks for confirmation.
 
 At key moments, make a tentative choice to see what the photographer is thinking. Select **Go ahead** to continue or **Think again** to return to your options. Esc also takes you back. The game includes seven routes and 42 endings. RC20 adds 21 optional notebook entries to the English game.
 

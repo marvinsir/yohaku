@@ -809,7 +809,7 @@ home=function(){
  intro9=-1;index8=false;live8=null;test8=false
  let k=s.last9;if(!s.runs[k])k=R.findIndex((r,n)=>s.runs[n])
  let has=k>=0
- set9('<article class="cover9"><div class="hero"></div><div class="time9">12.31　 /　23:47　　 SHINJUKU</div><h1>夜明けの余白</h1><p>'+U('今晚是酒吧最後一晚營業。七卷底片，每卷的最後一張，拍的都是同一把空椅子。','今夜で店を閉める。七本のフィルムの最後に、同じ空っぽの椅子が写っていた。','The bar closes for good tonight. Seven rolls of film, each ending on the same empty chair.')+'</p><div class="start9"><button class="act8" onclick="'+(has?'begin('+k+',true)':'enter9(0)')+'">'+(has?U('繼續　','続きから　','Continue · ')+who7(k):U('開始故事','はじめる','Start story'))+'　▶</button>'+button(U('選擇七人故事','七人から選ぶ','Choose a story'),'rolls9()')+'</div><nav>'+button(U('重讀序幕','プロローグ','Prologue'),'enter9(0)')+button(U('分鏡回想','場面回想','Replay scenes'),'intro9=-1;reel8()')+button(U('手帳與結局','手帳・結末','Journal & endings'),'books9()')+'</nav>'+(done()===7?row(button(U('終章　／　第八把椅子','終章へ','Epilogue'),'mode?lend():last()')):'')+'<details><summary>'+U('玩法、顯示與聲音','遊び方・設定','Controls & settings')+'</summary>'+ps(U('點圖或台詞往下讀。「打量」可以留心她的神情和習慣，相處久了會多看出一些事。出現選項時，選一句想說的話。每卷各有十天可以相約，錯過可回到前一天。讀完七人的故事各一次，開啟終章。','絵か台詞をタップして進めます。「見つめる」で、少しずつ彼女の癖に気づきます。選択肢が出たら、言いたい言葉を選んでください。各人物の十日間は巻き戻せます。七人それぞれの結末を一つずつ読むと終章が開きます。','Choose Observe to notice new details as you grow closer. Tap the picture or dialogue to advance, then choose a reply. You can revisit days on each ten-day calendar. Reach one ending per person to unlock the epilogue.'))+'<nav><button id="tone8" onclick="s.color=!s.color;tone8()">'+(s.color?U('切換雙色','二色','Two inks'):U('切換原色','原色','Full color'))+'</button>'+button(U('調整與試聽','音量・試聴','Volume & sound check'),'audio9()')+button(U('關於作品','作品情報','About'),'info10()')+'</nav></details><small class="caption9">'+U('成年角色。涉及脅迫、失蹤與死亡。親密片段可跳過。','登場人物は全員成人。強要、失踪、死の描写あり。親密な場面は選択制。一部抄訳。','Adult cast. Coercion, disappearances and death. Optional intimacy. Some scenes are abridged.')+'</small><small class="caption9">'+(can?U('進度自動保存在此瀏覽器','このブラウザに自動保存','Auto-saves in this browser'):U('此視窗無法存檔，請保持頁面開啟','保存できません。画面を閉じないでください','Session only. Keep this tab open.'))+'　/　1.0 RC22</small></article>')
+ set9('<article class="cover9"><div class="hero"></div><div class="time9">12.31　 /　23:47　　 SHINJUKU</div><h1>夜明けの余白</h1><p>'+U('今晚是酒吧最後一晚營業。七卷底片，每卷的最後一張，拍的都是同一把空椅子。','今夜で店を閉める。七本のフィルムの最後に、同じ空っぽの椅子が写っていた。','The bar closes for good tonight. Seven rolls of film, each ending on the same empty chair.')+'</p><div class="start9"><button class="act8" onclick="'+(has?'begin('+k+',true)':'enter9(0)')+'">'+(has?U('繼續　','続きから　','Continue · ')+who7(k):U('開始故事','はじめる','Start story'))+'　▶</button>'+button(U('選擇七人故事','七人から選ぶ','Choose a story'),'rolls9()')+'</div><nav>'+button(U('重讀序幕','プロローグ','Prologue'),'enter9(0)')+button(U('分鏡回想','場面回想','Replay scenes'),'intro9=-1;reel8()')+button(U('手帳與結局','手帳・結末','Journal & endings'),'books9()')+'</nav>'+(done()===7?row(button(U('終章　／　第八把椅子','終章へ','Epilogue'),'mode?lend():last()')):'')+'<details><summary>'+U('玩法、顯示與聲音','遊び方・設定','Controls & settings')+'</summary>'+ps(U('點圖或台詞往下讀。「打量」可以留心她的神情和習慣，相處久了會多看出一些事。出現選項時，選一句想說的話。每卷各有十天可以相約，錯過可回到前一天。讀完七人的故事各一次，開啟終章。','絵か台詞をタップして進めます。「見つめる」で、少しずつ彼女の癖に気づきます。選択肢が出たら、言いたい言葉を選んでください。各人物の十日間は巻き戻せます。七人それぞれの結末を一つずつ読むと終章が開きます。','Choose Observe to notice new details as you grow closer. Tap the picture or dialogue to advance, then choose a reply. You can revisit days on each ten-day calendar. Reach one ending per person to unlock the epilogue.'))+'<nav><button id="tone8" onclick="s.color=!s.color;tone8()">'+(s.color?U('切換雙色','二色','Two inks'):U('切換原色','原色','Full color'))+'</button>'+button(U('調整與試聽','音量・試聴','Volume & sound check'),'audio9()')+button(U('關於作品','作品情報','About'),'info10()')+'</nav></details><small class="caption9">'+U('成年角色。涉及脅迫、失蹤與死亡。親密片段可跳過。','登場人物は全員成人。強要、失踪、死の描写あり。親密な場面は選択制。一部抄訳。','Adult cast. Coercion, disappearances and death. Optional intimacy. Some scenes are abridged.')+'</small><small class="caption9">'+(can?U('進度自動保存在此瀏覽器','このブラウザに自動保存','Auto-saves in this browser'):U('此視窗無法存檔，請保持頁面開啟','保存できません。画面を閉じないでください','Session only. Keep this tab open.'))+'　/　1.0 RC23</small></article>')
 }
 function audio9(){let b=document.getElementById('mix9');b.hidden=!b.hidden;document.getElementById('audition').open=true;window.scrollTo(0,0)}
 function books9(){intro9=-1;mode?lbook():journal();root.insertAdjacentHTML('beforeend',row(button(U('查看已收錄結局','結末を見る','Endings'),'mode?lbook():album()')))}
@@ -1086,7 +1086,7 @@ const basePaintQuiz=paint8,baseEndQuiz=finish8
 paint8=function(){if(!test8.preview){s.quiz10=structuredClone(test8);s.runs[6]=path.slice();save()}basePaintQuiz()}
 finish8=function(){if(!test8.preview)delete s.quiz10;baseEndQuiz()}
 function info10(){
- showDialog10('夜明けの余白　／　1.0 RC22',card10(19)+'<p><a style="color:inherit" href="https://github.com/marvinsir/yohaku/blob/main/CHANGELOG.md" target="_blank" rel="noopener">'+U('版本更新','更新履歴','Release notes')+'</a></p>'+ps(U('故事、美術與程式由 Marvin 與 AI 協作製作。新宿的地名沿用現實，人物、店家情節與通信內容均為虛構。\n每卷都有六種結局。讀完一種後再從初遇開始，有些選項才會出現。\n進度和信件保存在目前的瀏覽器。搬動檔案、清除網站資料或切換瀏覽器可能無法讀回。','企画・制作　Marvin / AI 共同制作。実在の地名を使用していますが、登場人物や店での出来事、メッセージは創作です。\n各話の結末は六つ。一度読み終えると、次の周回で選べる言葉が増えます。\n進行状況や手紙はこのブラウザに保存されます。ファイルの移動、サイトデータの削除、別のブラウザの使用で読み込めなくなる場合があります。','Created by Marvin with AI assistance. The place names are real. The characters, events and messages are fictional.\nEach story has six endings. Read one to unlock additional choices when you start that story again.\nProgress and letters stay in this browser. Moving the file, clearing site data or changing browsers can make saves unavailable.')))
+ showDialog10('夜明けの余白　／　1.0 RC23',card10(19)+'<p><a style="color:inherit" href="https://github.com/marvinsir/yohaku/blob/main/CHANGELOG.md" target="_blank" rel="noopener">'+U('版本更新','更新履歴','Release notes')+'</a></p>'+ps(U('故事、美術與程式由 Marvin 與 AI 協作製作。新宿的地名沿用現實，人物、店家情節與通信內容均為虛構。\n每卷都有六種結局。讀完一種後再從初遇開始，有些選項才會出現。\n進度和信件保存在目前的瀏覽器。搬動檔案、清除網站資料或切換瀏覽器可能無法讀回。','企画・制作　Marvin / AI 共同制作。実在の地名を使用していますが、登場人物や店での出来事、メッセージは創作です。\n各話の結末は六つ。一度読み終えると、次の周回で選べる言葉が増えます。\n進行状況や手紙はこのブラウザに保存されます。ファイルの移動、サイトデータの削除、別のブラウザの使用で読み込めなくなる場合があります。','Created by Marvin with AI assistance. The place names are real. The characters, events and messages are fictional.\nEach story has six endings. Read one to unlock additional choices when you start that story again.\nProgress and letters stay in this browser. Moving the file, clearing site data or changing browsers can make saves unavailable.')))
 }
 const oldRewind10=rewind7
 rewind7=function(j){if(j<=6)delete s.days10[i];oldRewind10(j)}
@@ -5446,7 +5446,7 @@ home=function(){
  c.querySelector('.start9').insertAdjacentHTML('afterend','<div class="access22"><button id="playRoom22" onclick="player22()">'+musicIcon22+playerName22()+'</button><button id="preferences22" onclick="setup22()">'+gear22+settingName22()+'</button></div>')
  const nav=root.querySelector('.top9')
  if(nav){
-   nav.firstElementChild.innerHTML='<span class="edition22">1.0　RC22</span>'
+   nav.firstElementChild.innerHTML='<span class="edition22">1.0　RC23</span>'
    nav.querySelector('#snd')?.setAttribute('title',U('切換遊戲聲音','ゲーム音声の切り替え','Toggle game sound'))
  }
  let old=c.querySelector('details:not(.treat15) summary')
@@ -6760,5 +6760,116 @@ item13=function(d,id,t=0){
 }
 })()
 
+// RC23 · keep the original route IDs, saves and ending conditions.
+;(()=>{
+function scene(k,id,pos,rows){
+ [R[k].nodes[id],L[0][k][id],L[1][k][id]].forEach(({body},m)=>{
+  body.splice(Array.isArray(pos)?pos[m]:pos,0,...rows.map(([flag,...txt])=>(flag?'@'+flag+' ':'')+txt[m]))
+ })
+}
+scene(0,'clear',1,[
+ ['','你把咖啡旁邊那一小盒奶精捏扁了。千景從紙巾盒抽了兩張，遞給你一張，另一張往桌底下伸。','コーヒーの脇にあったミルクの容器を、俺は指で潰していた。千景が紙ナプキンを二枚取った。一枚は俺に。もう一枚はテーブルの下へ。','You’ve crushed the little tub of cream between your fingers. Chikage takes two napkins. She hands you one and reaches under the table with the other.']
+])
+scene(0,'date',-4,[
+ ['clear','「大衣那一塊，洗掉了嗎？」她伸手翻開你的袖口。你這才發現，奶漬都在裡頭。','「コートの、取れた？」千景が俺の袖を折り返した。白くなっていたのは内側だった。','“Did it come out?” She turns back the cuff of your coat. The little white stains are all on the inside.'],
+ ['clear','「那天，你也怕了吧。」那個「也」字，讓你總算能點一下頭。','「あの日、そっちも怖かったんでしょ」。「も」と言ってくれたので、俺はやっとうなずけた。','“You were scared too, weren’t you?” It’s the “too” that lets you nod.'],
+ ['ask','「上回那份三明治，後來怎麼分的，你記得嗎？」','「この前のサンドイッチ、どうやって半分こしたか覚えてる？」','“Remember how we split that sandwich?”'],
+ ['ask','你記得。她拿走兩塊火腿，把麵包留給你了。「你一直沒吃。我想，總得讓你開口罵我一句。」','覚えてる。ハム二枚が千景で、パンが俺だ。「ちっとも食べないからさ。文句ぐらい言うかと思って」','Both slices of ham for her. Bread for you. “You hadn’t touched it. I figured that’d at least get a complaint out of you.”']
+])
+scene(1,'tell',0,[
+ ['!key','你摸到口袋裡的備用鑰匙。連明早去便利店買哪兩個飯糰都想好了。她只問了今晚。你倒替她把明天也排上了。','ポケットの中で合鍵に触れた。明日の朝、コンビニで買うおにぎりの具まで二つ決めていた。頼まれたのは今夜のことだけだ。','Your fingers find the spare key in your pocket. You’ve even picked out the fillings for two rice balls in the morning. She asked for one night. You’ve planned her morning too.']
+])
+scene(1,'help',-1,[
+ ['key','她指指你口袋。「還在吧？」你隔著布按了一下。她點點頭。「嗯。各人管好各人的。」','「ちゃんと持ってる？」ポケットの上から鍵を押さえてみせた。「よし。自分のは自分でね」','“Still got it?” You pat the key through your pocket. “Good. You look after yours.”'],
+ ['!key','なつ在餐巾上畫了輛送花的小貨車。駕駛座上坐著一隻兔子。你問自己坐哪兒。她在路邊添了個揮手的小人。','なつが紙ナプキンに花屋の軽トラを描いた。運転席にはウサギ。俺はどこ、と聞いたら、道端に手を振ってる棒人間を描き足した。','Natsu draws the flower shop’s little truck on a napkin, a rabbit at the wheel. When you ask where you are, she adds a stick figure waving from the curb.']
+])
+scene(2,'check',2,[
+ ['repeat','她在手機上把每月的還款日設成重複提醒。下回一起吃飯的日子也跳了出來。你的名字，兩次，挨得那麼近。','毎月の返済日を繰り返しに設定したら、次の食事の約束まで画面に出た。俺の名前が、こんなに近くに二つ。','She sets a monthly reminder for the payments. Your dinner plans pop up as well. There’s your name twice, barely a line apart.'],
+ ['!repeat','她在手機上設好還款提醒。你正要看日子，她把手機翻過去。「你只要記得跟我吃飯那天就好。」','返済日を登録する手元をのぞいたら、画面を伏せられた。「あんたが覚えとくんは、うちとごはん食べる日だけでええの」','You lean over to see the due date. She turns the screen down. “The only date you need to remember is lunch with me.”']
+])
+scene(2,'invite',[1,2,1],[
+ ['sat','十月中旬，你們一起去買便當。你先付了兩人的錢。美緒摸遍口袋，湊齊了她那一份。','十月の半ば、二人で弁当を買いに行った。俺がまとめて払うと、美緒はポケットというポケットから小銭をかき集めた。','In mid-October you go out for boxed lunches. You pay for both. Mio fishes through every pocket for her share.'],
+ ['repeat','她把零錢放在你手裡，你下意識掏出手機。「喂，吃個飯也要給我銷帳啊？」你把手機收回去，這次換她笑。','小銭を受け取って、つい携帯を出した。「ちょっと。弁当代まで返済に入れんの？」俺が携帯をしまうと、美緒が噴き出した。','You reach for your phone as she counts out the change. “What, does lunch go toward the loan too?” You put it away. Mio snorts.']
+])
+scene(3,'book',[1,2,2],[
+ ['','封底貼了張沙紀自己畫的班表。學童保育到晚上七點。店裡晚班，七點起。兩個七字中間，她用鉛筆補了四十分鐘的車程。','裏表紙に沙紀の手書きの表が貼ってある。学童は十九時まで。店の遅番は十九時から。二つの十九時の間に、鉛筆で「電車四十分」。','There’s a chart in Saki’s handwriting inside the back cover. After-school care ends at seven. Her late shift starts at seven. In pencil, between the two sevens, “40 minutes by train.”']
+])
+scene(3,'go',[1,2,2],[
+ ['wrong','接孩子那晚，你替她拿著袋子。沙紀騰出來的那隻手，從大門的鐵欄杆間穿過去，讓兒子握著，直到門打開。','あの晩、俺が鞄を持った。門の柵の間から沙紀が空いた手を差し入れると、息子は門が開くまで離さなかった。','That night you took her bag. With her free hand Saki reached through the bars of the gate. Her boy held on until it opened.'],
+ ['!wrong','新班表傳來，沙紀先在兩個時間中間寫上車程。還剩十一分鐘。她在旁邊畫了根冰棒。','新しいシフト表に、まず電車の時間を書き込んだ。十一分余った。その横に沙紀はアイスの棒を一本描いた。','She writes the train ride into the new schedule first. Eleven minutes to spare. Next to that she draws an ice pop.']
+])
+scene(4,'mail',-1,[
+ ['','你替店裡訂印酒單也常回這幾個字。印刷廠哪怕只改一個價錢，也會再寄一份校樣來，等你重新點頭。','俺も店のメニューを刷るたびに、こう返す。印刷屋は値段を一か所直しただけでも、もう一度校正紙を送ってくる。俺が返事をするまで刷らない。','You send those same words to the printer whenever you order menus for the bar. Change even one price and another proof comes back. They wait for you to sign off again.']
+])
+scene(4,'safe',[1,18,2],[
+ ['proof','後來她問，能不能錄你翻酒單的聲音。你說好。第三遍你忍不住問：「這張要翻到幾歲？」','後日、メニューをめくる音を録ってもいいかと聞かれた。いいよ。三度目で俺は音を上げた。「俺、いくつまでこれめくるの」','Later she asks to record you turning a menu page. You agree. On take three you ask, “How old will I be when I get to the end of this thing?”'],
+ ['proof','她笑得蹲了下去。回放到你那句話，卻按了暫停。「這裡有你的聲音。要剪掉嗎？」','しゃがみ込んで笑ったくせに、再生してそこまで来ると一時停止を押した。「ここ、声入っちゃった。切っとく？」','She doubles up laughing. On playback she stops at your question. “That’s your voice there. Want me to cut it?”'],
+ ['!proof','後來她來店裡錄翻酒單的聲音。你翻了三遍，她都搖頭，最後自己把紙角捏皺了一點。','後日、メニューをめくる音を録りに来た。三度やっても首を振る。しまいに紙の角をちょっとだけ丸めた。','Later she comes to record the sound of a menu page turning. Three tries, three shakes of the head. She crumples one corner a little.'],
+ ['!proof','「剛才那個人看完就走了。這個人還拿不定主意。聽得出來吧？」','「さっきの人はもう帰った。今の人、まだ迷ってる。ね、聞こえるでしょ？」','“The first person’s already left. This one’s still making up their mind. Hear it?”']
+])
+scene(5,'call',-1,[
+ ['','你把拇指按在「給椿小姐」幾個字上，再看一次那句話。少了這幾個字，才是你剛才以為自己讀到的意思。','親指で「椿さんからは」を隠した。そうやって読めば、さっき俺が読んだつもりの返事になった。','You cover the last three words with your thumb. Only now does the message say what you thought it said.']
+])
+scene(5,'both',[2,3,3],[
+ ['one','電話裡又響起小遙的聲音。「剛才接電話那個人，麻煩你也記一下。通知了，跟有人接了，是兩回事。」你在手心寫了接起電話的時間。','また遥の声がした。「さっき電話に出た人も、メモしといてください。かけたのと、つながったの、別だから」。俺は手のひらに電話を取った時刻を書いた。','Haru’s voice comes back. “Whoever picked up just now, write it down too. Making the call and getting through are two different things.” You jot the time you answered on your palm.'],
+ ['!one','小遙說交班簿最後還得加一欄。「接班的人做了什麼。」律子把她的原話抄在收據背面。','遥が、引き継ぎノートの最後にもう一つ欄が要ると言った。「次の人がしたこと」。律子はレシートの裏にそのまま書き取った。','Haru wants one more column in the handover book. “What the next person did.” Ritsuko copies it word for word onto the back of a receipt.'],
+ ['!one','「多寬？」「比寫我們名字那欄寬一點。名字兩三個字就夠了。」','「幅は？」「うちらの名前んとこより広く。名前なんて二、三文字で済むから」','“How wide?” “Wider than the bit for our names. They don’t take much room.”']
+])
+scene(6,'ring',-3,[
+ ['guard','「後來那天，你為什麼打來跟我講了二十分鐘的烤麵包機？」','「あのあとさ、なんで電話で二十分もトースターの話したの？」','“Why did you call me after that and spend twenty minutes talking about your toaster?”'],
+ ['guard','「怕妳想不出開場白。」她用吸管戳著杯底。「你知不知道，我那天都穿好鞋，要去你家修了。」','「話のきっかけ、困るかなと思って」。真帆がストローでグラスの底をつついた。「私、直しに行こうと思って、靴まで履いたんだよ」','“I thought you could use an opening line.” She pokes at the bottom of her glass. “I had my shoes on. I was coming over to fix it.”'],
+ ['!guard','「我媽打來，有時候十分鐘都在講廚房漏水。電話費可比墊圈貴多了。」','「母から電話が来てさ。十分も台所の水漏れの話。パッキンより電話代のほうが高いよね」','“Mum rang and spent ten whole minutes on a leaky tap. The call cost more than a new washer.”'],
+ ['!guard','「修好了嗎？」「上個月就修好了。我沒告訴她。」','「直った？」「先月ね。まだ言ってない」','“Did you fix it?” “Last month. I haven’t told her.”']
+])
+
+scene(0,'start',1,[['','歌舞伎町這家酒吧歸她管。上回來送酒單，千景剛替人頂完班，正蹲在地上跟修啤酒機的師傅比膠圈的大小。','歌舞伎町のこのバーは千景が店長だ。前にメニューを届けに来たら、欠勤の子の代わりに一晩出て、その足で業者としゃがみ込んでいた。ビールサーバーのパッキンを見比べていた。','Chikage runs this bar in Kabukicho. Last time you brought the menus, she’d just covered a whole shift and was down on the floor comparing rubber seals with the man fixing the beer tap.']])
+scene(1,'start',1,[['','花店的車下午來送開張的花，天亮前再來收架子。這條街的店門窄，客人沒走完，花架抬不出去。','開店祝いの花を午後に届けて、明け方、台を引き取りに来る花屋の車だ。この辺の店は間口が狭い。客がはけないと台が出せない。','You know that florist’s van. It brings flowers for openings in the afternoon and collects the stands before dawn. Around here the doorways are too narrow to get the stands out until the customers have gone.']])
+scene(2,'start',[5,3,5],[['','這幾個月替人往大久保公園一帶送傳單，你見過她幾回。到今天才知道，她等在這兒，是跟過路的男人談價錢。','この何か月か、大久保公園のそばへチラシを届けるたびに何度も見かけた。ここに立って、通りすがりの男と値段の話をしていたのか。','For months you’ve seen her here when you deliver flyers near Okubo Park. Only now do you realize she’s been waiting here to negotiate a price with men walking past.']])
+scene(3,'start',1,[['','那是歌舞伎町的一家 Girls Bar。沙紀隔著吧檯替客人調酒、陪聊。只要你去送東西，她準能一邊聽人訴苦，一邊騰出一隻手給你簽收。','歌舞伎町のガールズバーだ。沙紀はカウンター越しに酒を作り、客の話に相槌を打つ。納品に行くと、ひとしきり愚痴を聞きながらでも、片手で器用に受領印を押してくれる。','It’s a girls bar in Kabukicho. Saki mixes drinks and keeps people company across the counter. You’ve watched her stamp a delivery slip with one hand without missing a beat in a regular’s tale of woe.']])
+scene(4,'start',2,[['','她把手收回來，又看了看自己光禿禿的指尖。「夜裡在按摩店上班。隔著毛巾按肩膀，指甲長一點都硌人。」','引っ込めた指の爪が、ずいぶん短かった。「夜、マッサージの店に出てるんです。タオル越しに肩を押しても、ちょっと爪が伸びると当たるんで」','When she draws her hand back, you notice how short she keeps her nails. “I work nights at a massage shop. Even through a towel, they can feel it on their shoulders if I let my nails grow.”']])
+scene(5,'start',[4,5,5],[['','「泡泡浴店。」律子見你沒接話，又補了一句。「我跟她在不同房間接客。真要講完一部片子，得等兩個人的預約都空下來。」','「ソープよ」と、黙っている俺に律子が付け足した。「別々の部屋でお客さん取ってるから。映画一本、最後まで話すには、二人そろって空きが出ないとね」','“A soapland,” Ritsuko adds when you say nothing. “We see clients in separate rooms. You’d be surprised how long it takes to tell a whole movie when you need gaps in two appointment books at once.”']])
+scene(6,'start',1,[['','銀座八丁目的這家會員俱樂部，真帆做了五年女公關。替她們重印座位表的時候，你問過，桌號旁邊那格「係」填誰。','銀座八丁目の会員制クラブで、真帆はホステスをして五年になる。卓割り表を刷り直したとき、卓番の横の「係」って、誰の名前を書くの、と聞いたことがある。','Maho has been a hostess at this members’ club in Ginza for five years. Reprinting their seating charts once, you asked whose name went in the little box marked “in charge.”'],['','「坐在旁邊的不一定是我。明天要打電話道謝的那個，就是我。」','「隣に座るのは私じゃないかもしれない。明日、お礼の電話をかけるのは私」','“I might not be the one sitting beside him. I’m the one who calls tomorrow to thank him.”']])
+
+const style=document.createElement('style')
+style.textContent='.links95{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}.links95 a,.links95 button{flex:1 1 auto;min-height:44px;display:flex;align-items:center;justify-content:center;text-align:center;color:inherit!important;text-decoration:none;border:1px solid #91826996!important;border-radius:5px;font:inherit;font-size:15px!important;letter-spacing:.04em;padding:7px!important}.links95 a:hover,.links95 button:hover,.route95 button:hover{background:#b2966529!important}.route95{display:grid;gap:7px}.route95 button{display:flex;align-items:center;justify-content:space-between;gap:10px;width:100%;padding:12px 6px;border-bottom:1px solid #95846480!important}.route95 span{text-align:right;font-size:14px}.links95 summary{cursor:pointer;padding:10px}.links95 a:focus-visible{outline:2px solid currentColor}'
+document.head.append(style)
+const lang=()=>['zh','ja','en'][mode],guide=(k='')=>'<a target="_blank" rel="noopener" href="guide/index.html?lang='+lang()+(k!==''?'&amp;route='+k:'')+'">'+U('散步與攻略','散歩の手引き','Walkthrough')+'　↗</a>'
+const prevHome=home
+home=function(...args){
+ const r=prevHome(...args),b=root.querySelector('.cover9 .readNovel23')
+ if(b&&!root.querySelector('.links95'))b.insertAdjacentHTML('beforebegin','<div class="links95">'+guide()+'<a href="novel/'+(mode===2?'':lang()+'/')+'index.html" target="_blank" rel="noopener">'+U('長篇小說 · 九點以前','長編小説・九時になる前に','Novel · 日本語 / 繁中')+'　↗</a></div>')
+ return r
+}
+const oldMap=renderMap15,findLabel=()=>U('想遇見誰？','誰に会いたい？','Find someone')
+renderMap15=function(){return oldMap()+'<div class="links95">'+(walk15.shots.length?button(findLabel(),'find95()'):'')+guide()+'</div>'}
+const close=()=>document.getElementById('modal10').close()
+const spot=k=>visits15[k].find(([p,b])=>{const [n,r]=next15(p,b);return n===k&&!r})
+window.find95=function(){
+ const a=walk15
+ if(!a.shots.length)return
+ const entries=R.map((r,k)=>{
+  const c=a.contacts[k],n=a.notes[k],place=c?returnSpots15[k]:n||spot(k)
+  const tag=c?.entered?U('繼續故事','続きから','Continue'):n?U('重看照片','写真に戻る','Revisit print'):place?loc15(place[0])+' · '+w(light15[place[1]]):U('便箋','メモ','Notes')
+  return '<button type="button" onclick="walk95('+k+')"><b>'+esc(who7(k))+'</b><span>'+esc(tag)+' ›</span></button>'
+ }).join('')
+ showDialog10(findLabel(),'<p>'+U('初見時請舉起相機。已留便箋，就回到約好的地方去找她。','初めてなら、そこでカメラを構えて。メモがあれば、約束の場所へ。','On a first visit, raise your camera. If you have a note, follow it back to meet her.')+'</p><div class="route95">'+entries+'</div>')
+}
+window.walk95=function(k){
+ const a=walk15,c=a.contacts[k];close()
+ if(c?.entered)return openRoll15(k)
+ if(c)return follow15(k)
+ if(a.notes[k])return follow15(k,true)
+ const v=spot(k);if(!v)return street15('notes')
+ a.band=v[1];visit15(v[0])
+}
+const respond=replyInvite22
+replyInvite22=function(n,answer){
+ if(answer!=='pass')return respond(n,answer)
+ const t=invitations22(s.phone[i]).find(v=>v.n===n)
+ if(!t||!document.getElementById('modal10').open)return
+ showDialog10(esc(w(t.title)),'<p>'+U('婉拒後，這一輪就不會再收到這封邀約。','見送ると、今回のプレイではこのお誘いは届きません。','Declining removes this invitation for this run.')+'</p><div class="links95">'+button(U('留在手機','保留にする','Save for later'),"replyInvite22("+n+",'later')")+button(U('確認婉拒','今回は見送る','Decline'),"decline95("+n+")")+button(U('回到邀約','誘いに戻る','Back to invitations'),'openMessages10(true)')+'</div>')
+}
+window.decline95=n=>respond(n,'pass')
+})()
 home()
 </script></html>

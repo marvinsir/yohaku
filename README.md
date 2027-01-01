@@ -1,10 +1,20 @@
 # 夜明けの余白　｜　Yohaku
 
-**[線上遊玩 ・ ブラウザで遊ぶ ・ Play](https://marvinsir.github.io/yohaku/?v=22)**　｜　[人物介紹書 ・ 七人の横顔](https://marvinsir.github.io/yohaku/people/)　｜　[Wiki](https://github.com/marvinsir/yohaku/wiki)　｜　[下載離線版 ・ オフライン版 ・ Offline ZIP](https://github.com/marvinsir/yohaku/archive/refs/heads/main.zip)
+**[線上遊玩 ・ ブラウザで遊ぶ ・ Play](https://marvinsir.github.io/yohaku/?v=23)**　｜　[人物介紹書 ・ 七人の横顔](https://marvinsir.github.io/yohaku/people/)　｜　[攻略手冊・遊び方](wiki/Home.md)　｜　[下載離線版 ・ オフライン版 ・ Offline ZIP](https://github.com/marvinsir/yohaku/archive/refs/heads/main.zip)
 
 [繁體中文](#zh-hant)　｜　[日本語](#ja)　｜　[English](#en)　｜　[小說・小説・Stories](#seven-rolls)
 
-**1.0 RC22「席、とっといたよ」**　｜　[更新履歷 ・ 更新履歴 ・ Release notes](CHANGELOG.md)
+**1.0 RC23「九時になる前に」**　｜　[更新履歷 ・ 更新履歴 ・ Release notes](CHANGELOG.md)
+
+[攻略・遊び方・Walkthrough](https://marvinsir.github.io/yohaku/guide/)　｜　[互動長篇《九點以前》](https://marvinsir.github.io/yohaku/novel/zh/)　｜　[長編小説『九時になる前に』](https://marvinsir.github.io/yohaku/novel/ja/)
+
+想見誰，第一張照片拍完再決定。回到街圖，點「想遇見誰？」就能前往她會出現的地方。七條線補寫了工作中的細節，後來的一句玩笑，可能跟你幾天前做的事有關。攻略把結局折起來，第一次玩可以放心看。
+
+一枚目を撮ったら、地図の「誰に会いたい？」から気になる人のいる場所へ。七人の仕事ぶりや、何日か前の返事を覚えていたからこそ交わせる冗談を書き足しました。手引きでは結末までの道順を折り畳んであります。
+
+After the first photo, use “Find someone” on the map. New scenes follow the seven women at work and bring back an earlier choice in a later conversation. The guide keeps all 42 endings behind spoiler controls.
+
+**夜明けの余白**　／　長篇 34 章、插圖 8 幅、8 次選擇。回應會在後面的章節出現。　全34章。八つの選択の続きは、後の章で読めます。　The interactive novel is available in Japanese and Traditional Chinese.
 
 ## 日本語PV　七人、それぞれの十日間。
 
@@ -24,7 +34,7 @@ https://github.com/user-attachments/assets/1603d666-91f9-4dcb-9da4-975e4f709a30
 
 ---
 
-[![夜明けの余白　七人群像](press/Yohaku-Ensemble.png)](https://marvinsir.github.io/yohaku/?v=22)
+[![夜明けの余白　七人群像](press/Yohaku-Ensemble.png)](https://marvinsir.github.io/yohaku/?v=23)
 
 <a name="zh-hant"></a>
 

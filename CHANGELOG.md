@@ -1,5 +1,19 @@
 # 夜明けの余白　更新履歴
 
+## 1.0 RC23　九時になる前に
+
+[Play](https://marvinsir.github.io/yohaku/?v=23)　｜　[攻略・遊び方・Walkthrough](https://marvinsir.github.io/yohaku/guide/)　｜　[互動長篇《九點以前》](https://marvinsir.github.io/yohaku/novel/zh/)　｜　[長編小説『九時になる前に』](https://marvinsir.github.io/yohaku/novel/ja/)
+
+想見誰，第一張照片拍完再決定。回到街圖，點「想遇見誰？」就能前往她會出現的地方。七條線補寫了工作中的細節，後來的一句玩笑，可能跟你幾天前做的事有關。攻略把結局折起來，第一次玩可以放心看。
+
+一枚目を撮ったら、地図の「誰に会いたい？」から気になる人のいる場所へ。七人の仕事ぶりや、何日か前の返事を覚えていたからこそ交わせる冗談を書き足しました。手引きでは結末までの道順を折り畳んであります。
+
+After the first photo, use “Find someone” on the map. New scenes follow the seven women at work and bring back an earlier choice in a later conversation. The guide keeps all 42 endings behind spoiler controls.
+
+- 七人的初遇與後續對話同步繁中、日文、英文。原有 42 個結局與分歧條件沿用。
+- 同じプレイ中に保留したお誘いは、LINEで読み直せます。見送る前に確認する画面を追加しました。
+- The bilingual 34-chapter novel now has its own reader. The two editions share chapter and paragraph links. The RC22 short story collection, videos and New Year card remain available.
+
 ## 1.0 RC22　席、とっといたよ
 
 [線上遊玩 ・ プレイ ・ Play](https://marvinsir.github.io/yohaku/?v=22)　｜　[七卷底片 ・ 七本のフィルム](https://marvinsir.github.io/yohaku/book/Yohaku-RC22-Seven-Rolls.html)　｜　[繁中 EPUB](https://marvinsir.github.io/yohaku/book/Yohaku-RC22-Seven-Rolls-ZH.epub)　｜　[日本語 EPUB](https://marvinsir.github.io/yohaku/book/Yohaku-RC22-Seven-Rolls-JA.epub)
