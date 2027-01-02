@@ -1,5 +1,11 @@
 # 夜明けの余白　更新履歴
 
+## 1.0 RC88　手元に残す
+
+- 四枚書籤保留最近一次被覆蓋的內容，可交換回來。無法解析的舊檔停止寫入，首頁與存檔面板提示本頁進度未保存。
+- 直前に上書きしたしおりを一枚戻せます。読めない旧データは上書きせず、表紙とセーブ画面にお知らせを表示します。
+- Swap back the last overwritten slot. Unreadable old saves are left untouched, with warnings on the cover and save screen.
+
 ## 1.0 RC87　同じ道順
 
 - 手帳與網頁攻略統一 21 條走法，保留全部 42 個結局和其他路線。新增第三人回音配對表、工作短訊時機和手記入口。

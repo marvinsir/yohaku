@@ -712,6 +712,9 @@ cases['86']=async()=>run(async({p,e,click})=>{console.log(await e(()=>{const ok=
 cases['87']=async()=>run(async({p,e,click})=>{console.log(await e(()=>{const ok=(v,t)=>{if(!v)throw Error(t)};mode=0;let n=0;for(mode=0;mode<3;mode++)for(i=0;i<7;i++)for(let [j,route]of D.guides[i].entries()){path=['start'];s.seen[i]=['E1'];for(let id of route.slice(1)){let edge=R[i].nodes[path.at(-1)].opts.find(o=>o[0]===id);ok(edge&&eligible(edge[2]),'path');path.push(id);n++}ok(path.at(-1)==='E'+(j+1),'end')}return n
 }))})
 
+cases['88']=async()=>run(async({p,e,click})=>{console.log(await e(()=>{const ok=(v,t)=>{if(!v)throw Error(t)};mode=0;ok(valid88({seen:R.map(()=>[])})&&!valid88({seen:Array(7).fill(4)})&&!slot88({i:8,path:['bad']}),'schema');for(let k=0;k<7;k++){i=k;path=['start'];s.phone[k]=null;store10(0,true);ok(slot88(s.slot10[0]),'save');if(k)ok(s.before88.i===k-1&&backup88().includes('copy88(0)'),'swap')}let initial=localStorage.getItem(key);protect88=true;can=false;save();ok(warning88().includes('status')&&localStorage.getItem(key)===initial,'protect');return 7
+}))})
+
 ;(async()=>{
  const args=process.argv.slice(2)
  const selected=args.length?args:Object.keys(cases)
