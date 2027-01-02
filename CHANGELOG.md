@@ -1,5 +1,11 @@
 # 夜明けの余白　更新履歴
 
+## 1.0 RC87　同じ道順
+
+- 手帳與網頁攻略統一 21 條走法，保留全部 42 個結局和其他路線。新增第三人回音配對表、工作短訊時機和手記入口。
+- 手帳と攻略で異なっていた21通りの道順を統一。全42の結末はそのまま。三人目に会う手順は折り畳みました。
+- Aligned 21 recommended routes without removing alternatives. Added spoiler-folded pair hints, work timing and notebook links.
+
 ## 1.0 RC86　本から街へ
 
 - 人物頁和手記後可直接回到她的相遇入口。先看進度，再決定繼續或赴約。小優維持隱藏番外。
