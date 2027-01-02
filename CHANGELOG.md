@@ -1,5 +1,11 @@
 # 夜明けの余白　更新履歴
 
+## 1.0 RC89　指先でめくる
+
+- 鍵盤操作連結、摘要、表單時，遊戲和小說不再搶走翻頁鍵。加強焦點框、小螢幕點擊範圍與減少動態顯示。
+- リンクや入力欄の操作中はページ送りを休止。フォーカス表示とタップ範囲を調整し、動きを減らす設定に対応。
+- Focused controls keep their keystrokes. Enlarged touch targets, clearer focus and reduced motion across the game and readers.
+
 ## 1.0 RC88　手元に残す
 
 - 四枚書籤保留最近一次被覆蓋的內容，可交換回來。無法解析的舊檔停止寫入，首頁與存檔面板提示本頁進度未保存。

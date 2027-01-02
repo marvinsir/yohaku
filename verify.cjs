@@ -715,6 +715,9 @@ cases['87']=async()=>run(async({p,e,click})=>{console.log(await e(()=>{const ok=
 cases['88']=async()=>run(async({p,e,click})=>{console.log(await e(()=>{const ok=(v,t)=>{if(!v)throw Error(t)};mode=0;ok(valid88({seen:R.map(()=>[])})&&!valid88({seen:Array(7).fill(4)})&&!slot88({i:8,path:['bad']}),'schema');for(let k=0;k<7;k++){i=k;path=['start'];s.phone[k]=null;store10(0,true);ok(slot88(s.slot10[0]),'save');if(k)ok(s.before88.i===k-1&&backup88().includes('copy88(0)'),'swap')}let initial=localStorage.getItem(key);protect88=true;can=false;save();ok(warning88().includes('status')&&localStorage.getItem(key)===initial,'protect');return 7
 }))})
 
+cases['89']=async()=>run(async({p,e,click})=>{console.log(await e(()=>{const ok=(v,t)=>{if(!v)throw Error(t)};mode=0;for(let tag of ['a','select','summary','button','textarea','input'])ok(hold89({target:{closest:q=>q.split(',').includes(tag)}}),tag);ok(!hold89({target:{closest:()=>null}})&&hold89({isComposing:true}),'body');return 8
+}))})
+
 ;(async()=>{
  const args=process.argv.slice(2)
  const selected=args.length?args:Object.keys(cases)
