@@ -1,5 +1,11 @@
 # 夜明けの余白　更新履歴
 
+## 1.0 RC84　シザーケース
+
+- 第十章加入父親的剪刀套，四個位置，三把剪刀。中日讀本現有 34 幅章首圖和 24 幅章中插圖。
+- 第十章に父のシザーケースを追加。四つのポケットに、はさみは三丁。扉絵34点、挿絵24点になりました。
+- Chapter ten adds the barber’s case. Four pockets, three pairs of shears. Both readers now have 34 openers and 24 interior prints.
+
 ## 1.0 RC83　最後の一脚
 
 - 第一章增加最後一把椅子的原畫。相簿舊編號不動，修正環境音換場時文字過早清空。

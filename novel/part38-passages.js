@@ -22,7 +22,8 @@ const inserts38=[
  [30,29,'ill35/3/0','沒拍好的那一格','撮りそこねた一枚'],
  [31,25,'manga4/2/3','八月那一卷','八月のフィルム'],
  [34,69,'ill35/3/5','替誰留著的座位','誰かのための一席'],
- [1,4,'last-chair.png','剩下的第七把椅子','最後に残った七脚目']
+ [1,4,'last-chair.png','剩下的第七把椅子','最後に残った七脚目'],
+ [10,4,'barber-case.png','父親的剪刀套','父のシザーケース']
 ]
 const first38=plates31.length
 for(const [h,p,...t] of inserts38){entries33.push([h-1,p]);plates31.push(t)}

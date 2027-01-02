@@ -700,6 +700,9 @@ cases['82']=async()=>run(async({p,e,click})=>{console.log(await e(()=>{const ok=
 cases['83']=async()=>run(async({p,e,click})=>{console.log(await e(()=>{const ok=(v,t)=>{if(!v)throw Error(t)};mode=0;s.seen=R.map(()=>[]);ok(!ready70()&&bookmarks73()==='','new');return 1
 }))})
 
+cases['84']=async()=>run(async({p,e,click})=>{console.log(await e(()=>{const ok=(v,t)=>{if(!v)throw Error(t)};mode=0;for(mode=0;mode<3;mode++){let p=related30(4);ok(p.includes('novel/')&&p.includes('guide/'),'links')}return 3
+}))})
+
 ;(async()=>{
  const args=process.argv.slice(2)
  const selected=args.length?args:Object.keys(cases)
