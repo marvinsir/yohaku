@@ -4,17 +4,17 @@
 
 [繁體中文](#zh-hant)　｜　[日本語](#ja)　｜　[English](#en)　｜　[小說・小説・Stories](#seven-rolls)
 
-**遊戲 1.0 RC30　／　互動小說 RC35「朝までの話」**　｜　[更新履歷 ・ 更新履歴 ・ Release notes](CHANGELOG.md)
+**遊戲 1.0 RC30　／　互動小說 RC36「紙の音」**　｜　[更新履歷 ・ 更新履歴 ・ Release notes](CHANGELOG.md)
 
 <!-- release-summary -->
-補寫美緒、千景和なつ的三夜。選讀段落各自收起，跳過仍可接續原文，私人畫面不進公開相簿。
+加入翻頁、快門、收起相片等輕聲音效。讀者可隨時開關和調整音量。
 
-美緒、千景、なつとの夜を加筆。閉じたままでも話がつながります。ふたりきりの場面はアルバムの一覧には出ません。
+紙をめくる音やシャッター音を加えました。効果音はいつでも切り替えられます。
 
-Three more intimate vignettes. Each stays optional, outside the general gallery.
+Optional page, shutter and print sounds with volume controls.
 <!-- /release-summary -->
 
-[攻略・遊び方・Walkthrough](https://marvinsir.github.io/yohaku/guide/?v=30)　｜　[互動長篇《九點以前》](https://marvinsir.github.io/yohaku/novel/zh/?v=35)　｜　[長編小説『九時になる前に』](https://marvinsir.github.io/yohaku/novel/ja/?v=35)
+[攻略・遊び方・Walkthrough](https://marvinsir.github.io/yohaku/guide/?v=30)　｜　[互動長篇《九點以前》](https://marvinsir.github.io/yohaku/novel/zh/?v=36)　｜　[長編小説『九時になる前に』](https://marvinsir.github.io/yohaku/novel/ja/?v=36)
 
 **聽聽看看**　送去黃金街的那袋照片，收件人只寫了「星期三」。初次走到一個地方，先讀一段沖印店的往事。再來時，街圖上的紅點會告訴你哪裡有新動靜。
 
