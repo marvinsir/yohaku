@@ -348,6 +348,23 @@ cases['53']=async()=>run(async({p,e,click})=>{console.log(await e(()=>{const ok=
 }return n
 }))})
 
+cases['54']=async()=>run(async({p,e,click})=>{console.log(await e(()=>{const ok=(v,t)=>{if(!v)throw Error(t)};mode=0;let n=0
+for(let k=0;k<7;k++)for(let j=1;j<=6;j++){
+ let id='E'+j
+ for(mode=0;mode<3;mode++){
+ s.history16={};s.letters54={};s.seen[k]=[id]
+ let eligible=trips16.filter(t=>t.k===k&&available16(t,id)&&!(t.n>=80&&t.n<=86)),seen=new Set()
+ for(let turn=0;turn<25;turn++){
+ let a=letters54(k,id,-1)[0],html=letter54(k,id,-1)
+ if(!a){ok(!html,'empty');break}
+ ok((html.match(/open54\(/g)||[]).length===1&&!html.includes(w(a.list[0].title)),'one letter')
+ let t=a.list[0];ok(!seen.has(t.n)&&!read54(t,id),'hidden');seen.add(t.n);s.letters54[t.n+'_'+id]=1;n++
+ }
+ ok(eligible.length===seen.size,'reachable')
+ }
+}return n
+}))})
+
 ;(async()=>{
  const args=process.argv.slice(2)
  const selected=args.length?args:Object.keys(cases)
