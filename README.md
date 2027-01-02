@@ -1,29 +1,29 @@
 # 夜明けの余白　｜　Yohaku
 
-**[線上遊玩 ・ ブラウザで遊ぶ ・ Play](https://marvinsir.github.io/yohaku/?v=40)**　｜　[人物介紹書 ・ 七人の横顔](https://marvinsir.github.io/yohaku/people/)　｜　[攻略手冊・遊び方](wiki/Home.md)　｜　[下載離線版 ・ オフライン版 ・ Offline ZIP](https://github.com/marvinsir/yohaku/archive/refs/heads/main.zip)
+**[線上遊玩 ・ ブラウザで遊ぶ ・ Play](https://marvinsir.github.io/yohaku/?v=41)**　｜　[人物介紹書 ・ 七人の横顔](https://marvinsir.github.io/yohaku/people/)　｜　[攻略手冊・遊び方](wiki/Home.md)　｜　[下載離線版 ・ オフライン版 ・ Offline ZIP](https://github.com/marvinsir/yohaku/archive/refs/heads/main.zip)
 
 [繁體中文](#zh-hant)　｜　[日本語](#ja)　｜　[English](#en)　｜　[小說・小説・Stories](#seven-rolls)
 
-**1.0 RC40「九時になる前に」**　｜　[更新履歷 ・ 更新履歴 ・ Release notes](CHANGELOG.md)
+**1.0 RC41「四十二階の窓」**　｜　[更新履歷 ・ 更新履歴 ・ Release notes](CHANGELOG.md)
 
 <!-- release-summary -->
-遊戲、攻略和中日互動長篇同步至 RC40。全 34 章有插圖，點章首肖像可換表情。七段親密場景預設收起，Aa 可隱藏入口或切換語言。修訂三處倒敘標記，保留舊書籤。聲音預設關閉。
+點「聽現場聲音」可聽約 12 秒的街景，播放時可隨時停止。愛宕四十二樓另有原創曲〈第四十二層的窗〉，晚餐席聽遠處的鋼琴，走進 The BAR 聽鋼琴三重奏。遊戲靜音時可單次試聽，音量為零時會提示調整。七人的約會場景已校正。公園裡，真帆摘下眼鏡。你是要逗她一句，還是把眼鏡布遞過去？兩個選擇各有一段新分鏡。
 
-ゲーム・攻略・日中の長編をRC40に更新。全34章に挿絵が入り、七人の表情が変わります。「ふたりの夜」は閉じた状態で始まります。Aa から見出しを隠したり、同じ段落を別の言語で読んだりできます。三か所に年月を補いました。音は初期設定でオフです。
+「音を聴く」で約12秒間、街の音に耳を澄ませられます。愛宕ではオリジナル曲「四十二階の窓」を二つのアレンジで。食事中は遠くから聞こえるピアノ、The BAR ではピアノトリオ。ゲームの音をオフにしたままでも一度だけ試聴できます。音量がゼロのときは設定をご案内します。7人のデートの絵と音も見直しました。公園で眼鏡を外した真帆がどんな顔を見せるかは、あなたのひと言で変わります。
 
-RC40 connects the game, guide and illustrated novels. All 34 chapters have art. Seven portraits respond to touch and seven private scenes are optional. Aa hides optional scenes or opens the same passage in the other language. Clarified three time shifts. Sound starts off.
+Play a 12-second scene or hear two arrangements of our original “Corner glass” in Atago. Hear a distant piano from your table, then a trio up close at The BAR. Preview once while muted, tap again to stop, or adjust a zero level in Settings. We also matched the art and sound to all seven dates. At the park, what you say changes the look on Maho’s face when she takes off her glasses.
 <!-- /release-summary -->
 
 ### 九點以前　／　九時になる前に
 
-[繁體中文・第 5 章](https://marvinsir.github.io/yohaku/novel/zh/?v=40&ch=5)　｜　[日本語・第五章](https://marvinsir.github.io/yohaku/novel/ja/?v=40&ch=5)　｜　[攻略から選ぶ・依人物選讀](https://marvinsir.github.io/yohaku/guide/?v=40)
+[繁體中文・第 5 章](https://marvinsir.github.io/yohaku/novel/zh/?v=40&ch=5)　｜　[日本語・第五章](https://marvinsir.github.io/yohaku/novel/ja/?v=40&ch=5)　｜　[攻略から選ぶ・依人物選讀](https://marvinsir.github.io/yohaku/guide/?v=41)
 
 - 從沖印店的「我」回望這些年。點七人的章首肖像看她換個表情，點右上角放大。回顧相簿會留下讀過的 34 幅章首圖和 22 幅章中插圖。翻到背面，能讀當時的那句話。
 - 七段「兩個人的夜晚」預設收起，跳過也能完整閱讀。私密插圖不收進相簿。Aa 可選純文字，分開調整音效與環境聲。中日文各自記住進度，遊戲存檔維持獨立。
 - 七人の扉絵に触れると表情が変わります。思い出のアルバムには扉絵34点と挿絵22点。裏返せば、その場面の一節を読み返せます。「ふたりの夜」は、開いたときだけ挿絵と文章が現れます。アルバムには残りません。Aa で本文のみの表示や音量の調整ができます。
 - Tap a portrait or turn over a print. The two editions track reading progress separately. All seven private vignettes are optional and stay out of the album. Game saves and endings are independent. For offline reading, extract the full repository and keep the folders together.
 
-[攻略・遊び方・Walkthrough](https://marvinsir.github.io/yohaku/guide/?v=40)　｜　[互動長篇《九點以前》](https://marvinsir.github.io/yohaku/novel/zh/?v=40)　｜　[長編小説『九時になる前に』](https://marvinsir.github.io/yohaku/novel/ja/?v=40)
+[攻略・遊び方・Walkthrough](https://marvinsir.github.io/yohaku/guide/?v=41)　｜　[互動長篇《九點以前》](https://marvinsir.github.io/yohaku/novel/zh/?v=40)　｜　[長編小説『九時になる前に』](https://marvinsir.github.io/yohaku/novel/ja/?v=40)
 
 **聽聽看看**　送去黃金街的那袋照片，收件人只寫了「星期三」。初次走到一個地方，先讀一段沖印店的往事。再來時，街圖上的紅點會告訴你哪裡有新動靜。
 
@@ -63,7 +63,7 @@ https://github.com/user-attachments/assets/1603d666-91f9-4dcb-9da4-975e4f709a30
 
 ---
 
-[![夜明けの余白　七人群像](press/Yohaku-Ensemble.png)](https://marvinsir.github.io/yohaku/?v=40)
+[![夜明けの余白　七人群像](press/Yohaku-Ensemble.png)](https://marvinsir.github.io/yohaku/?v=41)
 
 <a name="zh-hant"></a>
 
