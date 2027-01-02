@@ -679,6 +679,9 @@ cases['75']=async()=>run(async({p,e,click})=>{console.log(await e(()=>{const ok=
 cases['76']=async()=>run(async({p,e,click})=>{console.log(await e(()=>{const ok=(v,t)=>{if(!v)throw Error(t)};mode=0;let n=0;for(mode=0;mode<3;mode++)for(let k=0;k<7;k++){let t=trips16.find(x=>x.k===k&&/^d/.test(x.trigger)),id=t.n,b={at:1,source:'main',id},q={paused45:{[id]:b}};ok(resume76(q,t).includes('02 /'),'at');b.at=999;ok(!resume76(q,t),'corrupt');b.at=1;b.source='preview';ok(!resume76(q,t),'preview');n++}return n
 }))})
 
+cases['77']=async()=>run(async({p,e,click})=>{console.log(await e(()=>{const ok=(v,t)=>{if(!v)throw Error(t)};mode=0;let n=0;for(mode=0;mode<3;mode++)for(let k=0;k<7;k++)for(let v of [0,1]){let q={p:Array(9).fill(0),shift46:v},a=echo77(k,q);ok(a&&model(k,q).x.includes(a),'home');ok(!echo77(k,{...q,skip:true})&&!echo77(k,{...q,shift46:null}),'skip');q.p.pop();ok(!model(k,q).x.includes(a),'undo');n++}return n
+}))})
+
 ;(async()=>{
  const args=process.argv.slice(2)
  const selected=args.length?args:Object.keys(cases)

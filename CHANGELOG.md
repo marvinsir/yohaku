@@ -1,5 +1,11 @@
 # 夜明けの余白　更新履歴
 
+## 1.0 RC77　八日目の帰り
+
+- 第二至四天回過工作短訊，第八天收到各自的生活回音。七人十四段，略過與倒帶都照顧到。
+- 仕事の話に返事をした人へ、八日目に届く暮らしのひとこま。七人に二通りずつ。
+- An early work reply changes a day-eight detail at home or after closing. Fourteen possible echoes.
+
 ## 1.0 RC76　言いかけたこと
 
 - 暫停的約會在 LINE 顯示實際頁數與繼續提示。婉拒已讀到一半的邀請時，可先取消，保住書籤。
