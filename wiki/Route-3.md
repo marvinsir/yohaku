@@ -1,8 +1,30 @@
 # 藤井沙紀　｜　請把腳往裡收一點
 
-[繁中逐步攻略](https://marvinsir.github.io/yohaku/guide/?v=91&lang=zh&route=3)　・　[結末までの道順](https://marvinsir.github.io/yohaku/guide/?v=91&lang=ja&route=3)　・　[Walkthrough](https://marvinsir.github.io/yohaku/guide/?v=91&lang=en&route=3)
+[繁中逐步攻略](https://marvinsir.github.io/yohaku/guide/?v=95&lang=zh&route=3)　・　[結末までの道順](https://marvinsir.github.io/yohaku/guide/?v=95&lang=ja&route=3)　・　[Walkthrough](https://marvinsir.github.io/yohaku/guide/?v=95&lang=en&route=3)
 
 [← Wiki](Home.md)　·　[全支線](Branches.md)
+
+<details>
+<summary>16:12　·　沖印店（劇透）／ 写真店（ネタバレ）／ Photo lab spoilers</summary>
+
+| 第 2–4 天 · LINE | 第 9 天 · 16:12 | 第 10 天 |
+|---|---|---|
+| 那一杯，妳喝了什麼？ | 拿兩個茶杯壓住已付和已取的名單，跟孩子一起數 | 我爸媽要是來看我打球，妳坐哪邊？ |
+| 字都泡掉了吧？ | 拿紅藍兩枝筆，請孩子勾人名，小林勾張數 | 成績單上那一欄，紅筆簽還是藍筆簽？ |
+
+| 二〜四日目・LINE | 九日目・16:12 | 十日目 |
+|---|---|---|
+| その一杯、何飲んだの？ | 湯のみ二つで入金と受け取りの表を押さえ、子どもと数える | うちの親が応援に来たら、どっちに座る？ |
+| 字、にじんでなかった？ | 赤で名前、青で枚数。子どもと小林に一本ずつ渡す | スコアのあの欄、赤と青、どっちで署名する？ |
+
+| Days 2–4 · LINE | Day 9 · 16:12 | Day 10 |
+|---|---|---|
+| What was in that glass? | Pin the payment and pickup lists under two teacups. Count with the boy | If my folks come to watch me bowl, where will you sit? |
+| Could you still read it? | Hand out two pens. Red for the boy to tick names, blue for Kobayashi to count prints | That box on the score sheet. Shall I sign in red or blue? |
+
+[第 6 章・十五張](../novel/zh/index.html?v=95&ch=6) · [第6章・十五枚](../novel/ja/index.html?v=95&ch=6)
+
+</details>
 
 **含劇透 ・ ネタバレあり**
 
