@@ -1,0 +1,324 @@
+// Run with Node and Playwright from the project checkout. Each case gets isolated storage.
+const { chromium } = require('playwright')
+const assert = require('node:assert/strict')
+const url = require('node:url').pathToFileURL(require('node:path').join(__dirname, 'index.html')).href
+let browser
+async function run(fn,width=390,height=844) {
+ const context=await browser.newContext({viewport:{width,height},hasTouch:true,isMobile:true})
+ try {
+  const p=await context.newPage(),failures=[]
+  p.setDefaultTimeout(8000)
+  p.on('pageerror',err=>failures.push(err.message))
+  await p.goto(url)
+  await fn({p,e:(f,arg)=>p.evaluate(f,arg),click:selector=>p.locator(selector).first().tap()})
+  assert.deepEqual(failures,[])
+ } finally {await context.close()}
+}
+const cases={}
+cases['43']=async()=>run(async({p,e,click,shot})=>{
+ const errors=[];p.on('pageerror',err=>errors.push(err.message))
+ const out=await e(()=>{const ok=(v,t)=>{if(!v)throw Error(t+' '+root.innerText.slice(-108))};const tap=cmd=>{const b=document.querySelector('[onclick="'+cmd+'"]');ok(b,cmd);b.click()}
+ let count=0;walk15.started=true
+ for(mode=0;mode<3;mode++)for(let k=0;k<7;k++){
+  begin(k,false);live8?next8():turn10(1);const was=root.querySelector(".speech")?.textContent;street15('map');home()
+  ok(root.querySelectorAll('[onclick*="street15(\'notes\')"]').length===1,'notes');tap('begin('+k+',true)')
+  ok(i===k&&root.querySelector(".speech")?.textContent===was,'position');count++
+ }
+ mode=s.lang8=0;walk15.contacts={1:{id:3},5:{id:null,order42:3},2:{id:null,order42:2}};street15('map');home();ok(+pending43()===5&&walkLead23().k===5&&root.innerText.includes(who7(5)),'newest');return count
+ })
+ console.log(43,out)
+ await p.reload();await click('.start9 button:nth-child(2)');assert.equal(await e(()=>i),6)
+ assert.deepEqual(errors,[])
+})
+
+cases['44']=async()=>run(async({p,e,click,shot})=>{
+ const errors=[];p.on('pageerror',err=>errors.push(err.message))
+ const out=await e(()=>{const ok=(v,t)=>{if(!v)throw Error(t+' '+root.innerText.slice(-108))};const tap=cmd=>{const b=document.querySelector('[onclick="'+cmd+'"]');ok(b,cmd);b.click()}
+ let a=walk15,n=0,nq=0;a.started=true
+for(mode=0;mode<3;mode++)for(const help of [false,true])for(let b=0;b<4;b++)for(let p=0;p<8;p++){
+ s.guide23=help;hour15(b);visit15(p);street15('map')
+ let f=focus44();ok(root.querySelector('.here15').textContent===loc15(f.p)&&root.querySelector('.way15 .go15').textContent.includes(loc15(f.p)),'map')
+ visit15(p)
+ if(next15(p,b)[0]<0){let L=walkLead23(),btn=root.querySelector('.buttons15 .go15');ok(btn.textContent.includes(time15[L.b]),'label');btn.click();ok(a.p===L.p&&a.band===L.b&&a.shots.length===0&&next15(a.p,a.band)[0]>=0,'next');nq++}n++
+}
+mode=0;a.contacts={};a.notes={0:[0,0]};a.contacts[4]={id:null,entered:true,ans:0};hour15(0);root.querySelector('.way15 .go15').click();ok(a.stage==='meet'&&a.k===0,'miss')
+for(let k=0;k<7;k++)a.contacts[k]={entered:true,id:null,ans:0};visit15(0);tap('point23()');ok(a.stage==='notes','done');return [n,nq]
+ })
+ console.log(44,out)
+ 
+ assert.deepEqual(errors,[])
+})
+
+cases['45']=async()=>run(async({p,e,click,shot})=>{
+ const errors=[];p.on('pageerror',err=>errors.push(err.message))
+ const out=await e(()=>{const ok=(v,t)=>{if(!v)throw Error(t+' '+root.innerText.slice(-108))};const tap=cmd=>{const b=document.querySelector('[onclick="'+cmd+'"]');ok(b,cmd);b.click()}
+ let count=0
+for(mode=0;mode<3;mode++)for(let k=0;k<7;k++){
+ begin(k,false)
+ let t=trips16.find(t=>t.k===k&&/^d\d+$/.test(t.trigger)),id=t.n,z=+t.trigger.slice(1)
+ let q=s.phone[i]={p:Array(z).fill(0),base:[...path],t:k===2?'bill':k===5?'film':'invite',j:0}
+ daily();openMessages10(true);replyInvite22(id,'go');ok(live16?.id===id,'open '+id);step16(0)
+ let at=live16.at,x=detail16().text,dlg=document.getElementById("modal10");ok(at===1,'step')
+ tap('skip45()');ok(dlg.open,'confirm');dlg.close();tap('slots10()');store10(1,true);ok(dlg.innerText.includes(w(t.title)),'info');dlg.close()
+ tap('pause45()');ok(q.paused45[id]&&q.p.length===z&&!q.trip16,'pause');openMessages10(true);ok(dlg.innerText.includes('02/'),'paused mark');replyInvite22(id,'go');ok(live16.at===at&&detail16().text===x,'resume')
+ home();ok(root.innerText.includes(w(t.title)),'home');begin(k,true);slots10();restore10(1);ok(live16.at===at&&detail16().text===x,'restore');exit16(false)
+ ok(s.phone[k].done16[id]===2&&!s.phone[k].paused45?.[id]&&!s.phone[k].trip16,'pass');count++
+}
+return count
+ })
+ console.log(45,out)
+ 
+ assert.deepEqual(errors,[])
+})
+
+cases['46']=async()=>run(async({p,e,click,shot})=>{
+ const errors=[];p.on('pageerror',err=>errors.push(err.message))
+ const out=await e(()=>{const ok=(v,t)=>{if(!v)throw Error(t+' '+root.innerText.slice(-108))};const tap=cmd=>{const b=document.querySelector('[onclick="'+cmd+'"]');ok(b,cmd);b.click()}
+ let n=0,dlg=document.getElementById('modal10')
+for(mode=0;mode<3;mode++)for(let k=0;k<7;k++)for(let j=0;j<2;j++){
+ begin(k,false);let q=s.phone[i]={p:[0,0],t:k===2?'bill':k===5?'film':'invite',base:[...path],j:0};daily();let initial=JSON.stringify(model(k,q).opts)
+ ok(root.querySelector('.work46'),'no note '+k);tap('showWork46()');tap('answer46('+j+')');ok(dlg.innerText.includes(work46(k,5+j)),'reply');dlg.close()
+ ok(!root.querySelector('.work46')&&q.p.length===2&&initial===JSON.stringify(model(k,q).opts),'changed')
+ q.p.push(0,0,0);daily();ok(!root.querySelector('.work46'),'too early')
+ q.p.push(0);daily();tap('showWork46()');ok(dlg.innerText.includes(work46(k,7+j)),'later');dlg.close();ok(!root.querySelector('.work46'),'repeat')
+ openMessages10();ok(dlg.innerText.includes(work46(k,7+j))&&model(k,q).r.filter(x=>x[2]===work46(k,7+j)).length===1,'missing in phone');dlg.close()
+ rewind7(1);ok(q.p.length===2&&q.shift46==null&&root.querySelector('.work46'),'rewind');n++
+}
+return n
+ })
+ console.log(46,out)
+ 
+ assert.deepEqual(errors,[])
+})
+
+cases['47']=async()=>run(async({p,e,click,shot})=>{
+ const errors=[];p.on('pageerror',err=>errors.push(err.message))
+ const out=await e(()=>{const ok=(v,t)=>{if(!v)throw Error(t+' '+root.innerText.slice(-108))};const tap=cmd=>{const b=document.querySelector('[onclick="'+cmd+'"]');ok(b,cmd);b.click()}
+ let a=0,links=new Set
+for(mode=0;mode<3;mode++){
+ books9();document.querySelector('.press24').click();let d=document.getElementById('paper24');ok(d.open,'scrapbook');ok(d.querySelectorAll('ol li').length===22&&d.querySelector('ol:last-of-type').children.length===2,'order')
+ for(let j=11;j<=19;j++){
+  d.querySelector('[data-paper="open'+j+'"]').click()
+  ok(d.querySelector('.read24 p')?.innerText.length>45,'empty')
+  for(let x of d.querySelectorAll('a')){ok(x.href.startsWith('https:')&&x.rel.includes('noopener'),'link');links.add(x.href)}
+  d.querySelector('[data-paper="index"]').click();a++
+ }
+ d.close()
+ for(let k=0;k<7;k++){begin(k,false);s.phone[k]={p:[0,0],base:[...path],t:'invite',j:0};daily();tap('showWork46()');let m=document.getElementById('modal10');m.querySelector('.ref47 summary').click();ok(m.querySelector('.ref47[open] p')?.innerText.length>45,'job');m.close()}
+}
+return [a,links.size]
+ })
+ console.log(47,out)
+ 
+ assert.deepEqual(errors,[])
+})
+
+cases['48']=async()=>run(async({p,e,click})=>{
+const errors=[];p.on("pageerror",x=>errors.push(x.message));const url=p.url()
+await p.goto(new URL('guide/index.html',url).href)
+const links=await e(()=>{
+ let a=[];for(m=0;m<3;m++)for(k=0;k<7;k++){
+  render();const d=el('scene').querySelectorAll('article details');if(d.length!==2||el('spoil').open||[...d].some(x=>x.open))throw Error('spoiler')
+  for(let x of d)x.open=true
+  if(document.documentElement.scrollWidth>innerWidth+1)throw Error('overflow')
+  a.push([m,k,el('scene').querySelector('.go48').href])
+ }return a
+})
+for(let [m,k,link] of links){
+ await p.goto(link)
+ assert.equal(await e(()=>document.getElementById('modal10').open&&!location.search.includes('meet')),true)
+ await e(k=>start48(k),k)
+ assert.deepEqual(await e(()=>[mode,walk15.stage,next15(walk15.p,walk15.band)[0]]),[m,'site',k])
+}
+await e(()=>{begin(3,false);turn10(1);street15('map')})
+await p.goto(links[3][2]);await click('[onclick="start48(3)"]');assert.deepEqual(await e(()=>[i,s.cursor10[i].at]),[3,1])
+await p.goto(links[1][2]);await e(()=>{start48(1);walkIn42(1);encounter15(1)})
+await p.goto(links[1][2]);await e(()=>start48(1));assert.deepEqual(await e(()=>[walk15.stage,walk15.k,walk15.line]),['meet',1,1])
+assert.deepEqual(errors,[]);console.log(links.length,'guide links, resume story, interrupted meeting')
+})
+
+cases['49']=async()=>run(async({p,e,click})=>{
+const url=p.url(),errs=[];p.on('pageerror',x=>errs.push(x.message))
+for(let lang of ['zh','ja']){
+ await p.goto(new URL('novel/'+lang+'/index.html',url).href)
+ console.log(lang,await e(()=>{
+ let total=0,words=0
+ for(let [i,h] of [1,7,12,16,19,23,26,29].entries()){
+ const saved=JSON.stringify([st.sel,st.marks])
+ for(let cut of [true,false]){
+ st.cut=cut;go(h,B[h].p.length-1)
+ let d=paper.querySelector('.extra49');if(!d||d.open)throw Error('scene '+h)
+ d.querySelector('summary').click()
+ if(!d.open||!d.innerText.includes(pieces49[i][1])||c!==h||document.documentElement.scrollWidth>innerWidth+1)throw Error('wrong chapter '+h)
+ d.querySelector('button').click();if(d.open)throw Error('close')
+ profile(i);let x=modal.querySelector('.extra49');x.querySelector('summary').click()
+ if(!x.innerText.includes(pieces49[i].at(-1)))throw Error('profile');dismiss();total+=2
+ }
+ if(saved!==JSON.stringify([st.sel,st.marks]))throw Error('changed progress')
+ words+=pieces49[i].join('').length
+ }
+ return [total,words,B.length]
+ }))
+}
+if(errs.length)throw Error(errs.slice(0,3))
+},360,740)
+
+cases['50']=async()=>run(async({p,e,click,shot})=>{
+ const errors=[];p.on('pageerror',err=>errors.push(err.message))
+ const out=await e(()=>{const ok=(v,t)=>{if(!v)throw Error(t+' '+root.innerText.slice(-108))};const tap=cmd=>{const b=document.querySelector('[onclick="'+cmd+'"]');ok(b,cmd);b.click()}
+ let n=0,help=()=>{root.querySelector('[onclick="size()"],[onclick="setup22()"]')?.click();let el=dlg22.querySelector('.now50 p');ok(el?.textContent.length>10&&!/NaN|undefined/.test(el.textContent),'help');ok(dlg22.querySelector('.coachSetting23'),'guide');dlg22.close();n++}
+for(mode=0;mode<3;mode++){
+ home();help();size();dlg22.querySelector('[onclick="quick23()"]').click();ok(dlg22.querySelectorAll('.manual23 b').length===8,'manual');dlg22.close()
+ walk15.started=true;street15('map');help();visit15(1);help();raise15();help();street15('site');walkIn42(3);help()
+ for(let k=0;k<7;k++){
+  begin(k,false);help();let q=s.phone[k]={base:[...path],p:[0,0],j:0,t:k===2?'bill':k===5?'film':'invite'}
+  daily();help();tap('showWork46()');tap('later50()');daily();ok(!root.querySelector('.work46')&&!q.shift46,'hide')
+  openMessages10();tap('showWork46(true)');tap('answer46(1)');tap('openMessages10()')
+  let d=document.getElementById('modal10');ok(d.innerText.includes(work46(k,6)),'phone');d.close();q.p.push(0,0,0,0);daily();tap('showWork46()');ok(d.innerText.includes(work46(k,8)),'echo');d.close()
+  rewind7(1);ok(!q.later50&&q.shift46==null,'rewind')
+  const id=trips16.find(t=>t.k===k&&/^d\d+$/.test(t.trigger)).n;jump16(id,'main');help();exit16(false)
+ }
+}
+return n
+ })
+ console.log(50,out)
+ 
+ assert.deepEqual(errors,[])
+})
+
+cases['branches']=async()=>run(async({p,e,click})=>{
+ let errors=[];p.on('pageerror',e=>errors.push(e.message))
+ await click('#snd')
+ const out=await e(async()=>{
+ let frames=0,counts=[],skips=[],backs=0,bad=[]
+ if(onAir)soundToggle()
+ for(mode=0;mode<3;mode++){
+ let count=0
+ i=0;path=['start'];s.sample16={};s.tryNight17={}
+ for(let t of [...trips16].sort((a,b)=>a.n-b.n)){
+ let id=t.n;jump16(id,'preview')
+ if(!live16){skips.push([mode,id]);continue}
+ for(let j=0;live16&&j<65;j++){
+  if(live16.at===1&&!live16.peek&&j===1){back16();if(live16.at===0)backs++;else throw Error('rewind '+id)}
+  let r=detail16();frames++
+  if(!root.querySelector('.trip16')||!r.text||String(r.text).includes('undefined'))bad.push([mode,id,j])
+  if(r.game)play16(j%3)
+  else step16(r.opt.length?0:undefined)
+ }
+ if(live16)throw Error('stuck on '+id)
+ if(!s.sample16[id])throw Error('did not store '+id)
+ if(++count%12===0)await new Promise(r=>setTimeout(r,18))
+ }
+ counts.push(count)
+ }
+ mode=0;s.phone={};i=0;path=['start','west'];show();back()
+ return {frames,backs,counts,skips,back:path.join('/'),bad:bad.slice(0,8)}
+ })
+ console.log(out);assert.deepEqual(out.bad,[]);assert.deepEqual(out.skips,[]);assert.deepEqual(out.counts,[134,134,134])
+ if(errors.length)throw Error(errors[0])
+},375,790)
+
+cases['privacy']=async()=>run(async({p,e,shot,click})=>{const err=[],base=p.url();p.on("pageerror",v=>err.push(v.message));p.on('requestfailed',r=>{if(!r.failure().errorText.includes('ABORTED'))err.push(r.url().slice(-65))});for(let lang of ['zh','ja']){await p.goto(new URL('novel/'+lang+'/index.html',base).href);console.log(lang);
+console.log(await e(async()=>{
+let n=0,m=0;for(let cut of [true,false]){st.cut=cut;for(let h=0;h<34;h++){
+ go(h);const el=paper.querySelector('header .frame31')
+ if(!el)throw Error('header '+h)
+ let img=new Image;img.src=getComputedStyle(el.querySelector('.art31')).backgroundImage.split('"')[1];await img.decode()
+ paper.querySelector('header .view31,header .zoom32').click()
+ if(!modal.open||!modal.querySelector('.turn39'))throw Error('zoom '+h);dismiss();n++
+ if(paper.querySelector('header .play32')){const btn=paper.querySelector('.play32'),i=portraits32.findIndex(a=>a[0]===h);const set=new Set;for(let k=0;k<4;k++){await pose32(btn,i);set.add(btn.innerHTML)}if(set.size!==4)throw Error('face');m++}
+ if(cut){step(1);if(paper.querySelector('header .photo31'))throw Error('repeat')}
+}}
+st.cut=false;go(4,113);await new Promise(r=>setTimeout(r,70));settings();let a=new URL(modal.querySelector('a.swap40').href);if(a.searchParams.get('p')!=='113'||a.searchParams.get('ch')!=='5')throw Error('lang '+a);modal.querySelectorAll('.toggle40 button')[1].click();dismiss()
+for(let [h,k] of nights34){go(h-1,k);if(paper.querySelector('details.night34, .night34'))throw Error('hidden')}
+settings();modal.querySelector('.toggle40 button').click();dismiss()
+if(!paper.querySelector('.night34')||paper.querySelector('.night34').open)throw Error('fold')
+return [n,m,!!st.skip40,new Set(plates31.map(a=>a[0])).size,nights34.map(x=>x[0])]
+}))
+}if(err.length)throw Error(err.slice(0,4))},390,812)
+
+cases.endings=async()=>run(async({p})=>{
+ p.setDefaultTimeout(30000)
+ const out=await p.evaluate(async()=>{
+ if(onAir)soundToggle();let contacts=Array(7).fill(0);let count=0,frames=0,over=0,day=0,visited=new Set(),marks=0,bad=[],mapped=0
+ for(let file of ["00_Cast.webp","01_Chikage.webp","02_Natsu.webp","03_Mio.webp","04_Saki.webp","05_Sumire.webp","06_Ritsuko.webp","07_Maho.webp","08_Yohaku.webp","bg0.webp","bg1.webp","door.webp","f0.webp","f1.webp","f2.webp","f3.webp","f4.webp","f5.webp","f6.webp","ill1.webp","ill10.webp","ill11.webp","ill12.webp","ill13.webp","ill14.webp","ill15.webp","ill16.webp","ill17.webp","ill18.webp","ill19.webp","ill2.webp","ill20.webp","ill22.webp","ill25.webp","ill26.webp","ill28.webp","ill3.webp","ill30.webp","ill31.webp","ill32.webp","ill33.webp","ill34.webp","ill35.webp","ill36.webp","ill37.webp","ill38.webp","ill39.webp","ill4.webp","ill40.webp","ill41.webp","ill42.webp","ill43.webp","ill44.webp","ill45.webp","ill5.webp","ill6.webp","ill7.webp","ill8.webp","ill9.webp","manga0.webp","manga1.webp","manga2.webp","manga3.webp","manga4.webp","more0.webp","more1.webp","more3.webp","more4.webp","more5.webp","n0.webp","n3.webp","n5.webp","palm.webp","roof.webp","street0.webp","street1.webp","tokyo13.webp","toyama.webp","walk15.webp"]){let img=new Image;img.src="art/"+file;await img.decode();if(!img.width)throw Error(file)}
+ function check(){frames++;if(root.querySelector('.choices button[onclick^="go("]')&&R[i]?.nodes?.[path.at(-1)]?.opts.length>1&&!root.querySelector('.inner19'))throw Error('missing thought '+i+' '+path.at(-1));let txt=root.textContent;if(/undefined|NaN|\[object Object\]/.test(txt))throw Error('broken '+i+' '+path.at(-1)+' '+txt.slice(0,160));if(frames%27===0&&document.documentElement.scrollWidth>innerWidth)over++}
+ function complete(){
+ let guard=0
+ while(++guard<500){ if(root.querySelector(".trip16")){check();root.querySelector(".opts16 button").click();continue} 
+ check()
+ if(root.querySelector('.conversation14')){if(active14()?.step===0)contacts[i]++;root.querySelector('.choices14 button').click();continue}
+ if(live8){next8((count+guard)%2);continue}
+ if(test8){let t=test8;if(t.z===(t.guess===+(t.answer==='b')?4:3))finish8();else testStep8(t.z===1?count%3:-1);continue}
+ if(root.querySelector('.after15')){root.querySelector('.buttons15 button').click();continue}
+ if(root.querySelector(".exchange15")){root.querySelector(".buttons15 button").click();continue}
+ if(pending(i)){let z=s.phone[i].p.length;if(z===2&&count%3!==0&&root.querySelector('.work46')){showWork46();answer46(count%2);document.getElementById('modal10').close()}advanceDay([count%2,0,count%2,0,Math.floor(count/2)%2,0,count%2,0,count%2,count%2,count%2,count%3,Math.floor(count/2)%2,0,Math.floor(count/2)%3,0][z]);if(z===15)day++;continue}
+ if(read10&&read10.at<read10.seq.length-1){turn10(1);continue}
+ if(i===6&&path.at(-1)==='sea'&&s.song9<8){sing9(s.song9+1);continue}
+ if(root.querySelector('#b10')&&count%8===0){mark10();marks++}
+ return
+ }
+ throw Error('loop '+i+' '+path+' '+root.innerText.slice(-80))
+ }
+ for(let lang=0;lang<3;lang++){
+ mode=s.lang8=lang;s.seen=R.map(()=>[]);home()
+ visited.clear()
+ for(let [k,r] of R.entries()){console.log("checking",lang,k,frames);walk15.contacts[k]={id:null,band:0,ans:k%2,entered:true};
+ for(let [id,n] of Object.entries(r.nodes)){
+ for(let pack of L)if(pack[k][id].ops.some(v=>!v||v==='Continue'||v==='次へ'))bad.push([k,id])
+ if(!label10(k,id))throw Error('title '+k+' '+id)
+ mapped++
+ }
+ for(let [g,guide] of D.guides[k].entries()){
+ await new Promise(resolve=>setTimeout(resolve,20)); begin(k,false)
+ for(let t of guide.slice(1)){
+ complete();let id=path.at(-1);visited.add(i+id)
+ let btn=Array.from(root.querySelectorAll('.choices button')).find(el=>el.getAttribute('onclick').startsWith("go('"+t+"'"))
+ if(!btn&&root.querySelector('.follow12'))btn=root.querySelector('button.speech');if(!btn)throw Error('missing '+lang+' '+k+' '+id+' -> '+t+' '+root.innerText.slice(-180));btn.click();document.querySelector('#inner19 [data-decide]')?.click()
+ }
+ complete();visited.add(i+path.at(-1));if(!s.seen[k].includes('E'+(g+1)))throw Error('ending '+lang+' '+k+g)
+ flip10();check();count++
+ }
+ let queue=[['start']],seen=new Set()
+ while(queue.length){
+ let g=queue.shift(),end=g.at(-1)
+ if(seen.has(end))continue
+ seen.add(end)
+ for(let [to,_,cond] of r.nodes[end].opts)if(!cond||cond==='+'||g.includes(cond))queue.push([...g,to])
+ if(visited.has(k+end))continue
+ await new Promise(resolve=>setTimeout(resolve,20)); begin(k,false)
+ for(let t of g.slice(1)){
+ complete();let btn=Array.from(root.querySelectorAll('.choices button')).find(el=>el.getAttribute('onclick').startsWith("go('"+t+"'"))
+ if(!btn&&root.querySelector('.follow12'))btn=root.querySelector('button.speech');if(!btn)throw Error('side path '+lang+' '+k+' '+g+' '+root.innerText.slice(-120));btn.click();document.querySelector('#inner19 [data-decide]')?.click()
+ }
+ complete();visited.add(i+path.at(-1));check()
+ }
+ }
+ books9();check();if(done()!==7||total()!==42)throw Error('journal')
+ for(let k=0;k<7;k++)for(let j=1;j<7;j++){rerun10(k,j,0);check()}
+ for(let z=0;z<13;z++){ending10(z);check()}
+ letter10(2);document.querySelector('#letter').value='<我想念你> こんにちは';seal10(2);check()
+ }
+ let missing=R.map((r,k)=>Object.keys(r.nodes).filter(id=>!visited.has(k+id)))
+ return {count,contacts,frames,over,day,marks,mapped,visited:visited.size,missing,bad:bad.slice(0,10)}
+})
+ console.log(out)
+ assert.equal(out.count,126)
+ assert.equal(out.visited,165)
+ assert.deepEqual(out.missing.flat(),[])
+ assert.deepEqual(out.bad,[])
+ assert.equal(out.over,0)
+},360,760)
+
+;(async()=>{
+ const args=process.argv.slice(2)
+ const selected=args.length?args:Object.keys(cases)
+ browser=await chromium.launch({headless:true,channel:process.env.YOHAKU_BROWSER||undefined})
+ try{
+  for(const name of selected){
+   assert(Object.hasOwn(cases,name), 'Unknown test '+name)
+   console.log('Checking',name)
+   await cases[name]()
+  }
+ }finally{await browser.close()}
+})().catch(error=>{console.error(error);process.exitCode=1})

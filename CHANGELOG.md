@@ -1,5 +1,11 @@
 # 夜明けの余白　更新履歴
 
+## 1.0 RC50　いま、どこまで
+
+- RC43–50　走到哪裡、讀到哪一句，回來都找得到。設定裡可查當前畫面的操作。工作短訊可先收起，再從手機接回。七段工作對話、九頁資料和八篇小說掌篇已加入。
+- RC43–50　物語やデートの途中に戻りやすくなりました。設定から今の画面の遊び方を確認できます。仕事の便りはあとでスマホから。七つの会話、資料九枚、掌編八本を追加。
+- RC43–50 brings easier story and date resumption, help for the current screen and work messages you can put aside and reopen. Includes seven exchanges, nine reference pages and eight short stories.
+
 ## 1.0 RC49　閉店後の八編
 
 - 繁中與日文互動小說各添八篇第一人稱掌篇。從人物頁或章末選讀，小優的番外在第三十章末。原有書籤、段落及八次選擇保留。
