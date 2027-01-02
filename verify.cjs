@@ -694,6 +694,9 @@ cases['80']=async()=>run(async({p,e,click})=>{console.log(await e(()=>{const ok=
 cases['81']=async()=>run(async({p,e,click})=>{console.log(await e(()=>{const ok=(v,t)=>{if(!v)throw Error(t)};mode=0;let n=0;for(mode=0;mode<3;mode++)for(let p=0;p<2;p++){let cap=[0,2.3,6.1,8.3,11].map(t=>line81(p,t));ok(cap.every(Boolean)&&new Set(cap).size>=4,'timeline');let btn=document.createElement('button'),small=document.createElement('small'),wrap=document.createElement('div');wrap.append(btn,small);if(btn.isConnected===undefined){btn.nextElementSibling=small;btn.isConnected=true}else document.body.append(wrap);let a=player63={el:btn,label:'x'};fail81(a);ok(!player63&&small.textContent&&btn.textContent==='x','retry');wrap.remove();n++}return n
 }))})
 
+cases['82']=async()=>run(async({p,e,click})=>{console.log(await e(()=>{const ok=(v,t)=>{if(!v)throw Error(t)};mode=0;for(let p=0;p<2;p++){let a=plan63(p);ok(a.room.some(r=>r[0]+r[4]>=12)&&a.beats.length>=4,'ambience')}return 2
+}))})
+
 ;(async()=>{
  const args=process.argv.slice(2)
  const selected=args.length?args:Object.keys(cases)

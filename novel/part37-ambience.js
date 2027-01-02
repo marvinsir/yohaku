@@ -19,7 +19,16 @@ const map37='room lab room wind city room wind city city room city room room cit
 const quiet37={5:96,11:94,15:99,17:149,22:60,26:47,29:102}
 let place37=(h,k)=>k>=quiet37[h+1]?'room':map37[h]
 let live37=null,noise37=null,frame37=0
+const labels82={room:['室內','室内'],city:['街邊','街の音'],wind:['風聲','風'],bar:['吧檯','カウンター'],rail:['電車','電車'],dryer:['烘衣機','乾燥機'],water:['水聲','水音'],lab:['沖印店','写真店'],cinema:['放映廳','映画館'],hall:['球道','ボウリング場'],rain:['雨聲','雨']}
+function report82(name=''){
+ const node=document.getElementById('place82')
+ if(!node)return
+ const label=name&&labels82[name]?tr31(...labels82[name]):st.bed37&&st.level37===0?tr31('音量為零','音量ゼロ'):''
+ if(node.textContent!==label)node.textContent=label
+ node.hidden=!label||reader.hidden
+}
 function stop37(fade){
+ report82()
  if(!live37)return
  const {gain,nodes}=live37,t=ctx.currentTime
  live37=null
@@ -31,8 +40,9 @@ bedUpdate36=function(){
  if(!st.bed37||!st.level37||paused36||document.hidden||reader.hidden||!allowed36){
   stop37(.09);return
  }
- if(!wake36())return
+ if(!wake36()){report82();return}
  const name=place37(c,j),now=ctx.currentTime,volume=.62*st.level37/100
+ report82(name)
  if(live37?.name===name){
   if(live37.volume!==volume){live37.volume=volume;live37.gain.gain.setTargetAtTime(volume,now,.04)}
   return
@@ -58,7 +68,10 @@ function follow37(){
   if(live37?.name!==place37(c,j)||reader.hidden)bedUpdate36()
  })
 }
+document.querySelector('.strip36').insertAdjacentHTML('beforeend','<small id="place82" hidden style="align-self:center;margin-inline:5px"></small>')
 hooks31.push(()=>{bedUpdate36();follow37()})
+modal.addEventListener('close',follow37)
+window.addEventListener('resize',follow37,{passive:true})
 window.addEventListener('scroll',follow37,{passive:true})
 const home37=home
 home=function(){fold34();home37();bedUpdate36()}

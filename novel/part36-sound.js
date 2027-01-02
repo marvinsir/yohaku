@@ -6,7 +6,7 @@ function wake36(){
  if(!allowed36||document.hidden||paused36)return false
  try{
   if(!ctx||ctx.state==='closed')ctx=new (window.AudioContext||window.webkitAudioContext)()
-  if(ctx.state!=='running')ctx.resume().catch(()=>{})
+  if(ctx.state!=='running')ctx.resume().catch(()=>{if(!document.hidden&&!paused36){report82();toast(tr31('聲音未啟動，請再點一次。','音が出ないときは、もう一度タップしてください。'))}})
   return true
  }catch{return false}
 }

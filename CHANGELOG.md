@@ -1,5 +1,11 @@
 # 夜明けの余白　更新履歴
 
+## 1.0 RC82　音の境目
+
+- 小說開啟環境聲後顯示當前聲場，關閉大圖或改變視窗後重新對齊段落。音量為零及播放失敗時有提示。
+- 小説の環境音に場所の表示を追加。拡大表示を閉じたときも、読んでいる段落に音を合わせます。
+- Novel ambience now labels each space and follows your place after closing a print or resizing the window.
+
 ## 1.0 RC81　耳をすます
 
 - 十二秒錄音加入進度、播放失敗及重試提示。擦桌布和關店聲按照字幕分段，關窗、切頁或靜音就收聲。
