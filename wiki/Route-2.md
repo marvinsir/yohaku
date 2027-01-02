@@ -1,8 +1,30 @@
 # 岸本美緒　｜　開張照，天亮以前取
 
-[繁中逐步攻略](https://marvinsir.github.io/yohaku/guide/?v=91&lang=zh&route=2)　・　[結末までの道順](https://marvinsir.github.io/yohaku/guide/?v=91&lang=ja&route=2)　・　[Walkthrough](https://marvinsir.github.io/yohaku/guide/?v=91&lang=en&route=2)
+[繁中逐步攻略](https://marvinsir.github.io/yohaku/guide/?v=94&lang=zh&route=2)　・　[結末までの道順](https://marvinsir.github.io/yohaku/guide/?v=94&lang=ja&route=2)　・　[Walkthrough](https://marvinsir.github.io/yohaku/guide/?v=94&lang=en&route=2)
 
 [← Wiki](Home.md)　·　[全支線](Branches.md)
+
+<details>
+<summary>16:12　·　沖印店（劇透）／ 写真店（ネタバレ）／ Photo lab spoilers</summary>
+
+| 第 2–4 天 · LINE | 第 9 天 · 16:12 | 第 10 天 |
+|---|---|---|
+| 寫了什麼？ | 在卡片背面畫去窗邊的路，請小林陪客人對色 | 我畫了張走八步就到的地圖。 |
+| 妳那枝，一寫就漏的？ | 借小林的筆，在試樣背面請客人替布料取名 | 妳袖子那個顏色，叫什麼？ |
+
+| 二〜四日目・LINE | 九日目・16:12 | 十日目 |
+|---|---|---|
+| 何書いてたん？ | カードの裏に窓際までの道を描き、小林に色合わせを頼む | 八歩で着く道の地図を描いたよ。 |
+| あの、インク漏れるやつ？ | 小林のペンを借り、見本の裏にお客さんの言葉で色を書いてもらう | その袖の色、なんていうの？ |
+
+| Days 2–4 · LINE | Day 9 · 16:12 | Day 10 |
+|---|---|---|
+| What did she write? | Draw the way to the window on a card. Ask Kobayashi to check the colour there | I made a map for an eight-step walk. |
+| The one that leaks? | Borrow Kobayashi’s pen. Ask her to name the shade on the back of the proof | What do you call the colour of those sleeves? |
+
+[第 22 章・寫得出來](../novel/zh/index.html?v=94&ch=22) · [第22章・書けるほう](../novel/ja/index.html?v=94&ch=22)
+
+</details>
 
 **含劇透 ・ ネタバレあり**
 

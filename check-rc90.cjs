@@ -20,7 +20,7 @@ for (let k=61;k<=91;k++) {
 }
 text('RC61–91 logic cases passed')
 const labTest=verify.slice(verify.indexOf('function checkLab92('),verify.indexOf('\ncases[\'92\']'))
-for(let k=0;k<=1;k++)check(execute(labTest+'\nreturn checkLab92('+k+')')===156,'lab '+k)
+for(let k=0;k<=2;k++)check(execute(labTest+'\nreturn checkLab92('+k+')')===156,'lab '+k)
 const audit=execute("let g=load('data90'),err=[],lab=[],r=0,steps90=0,paths90=[],unlocks=0;for(mode=0;mode<3;mode++)for(i=0;i<7;i++)for(let [j,{steps:rows,again}]of g[mode][i].ends.entries()){\n path=['start'];s.seen[i]=again?['E'+(j?1:2)]:[];let need=false\n for(let [where,n,txt]of rows){let id=path.at(-1),t=R[i].nodes[id],e=t?.opts[n-1];if(!e||!eligible(e[2])){err.push([mode,i,j,id,where,n,e?.[2]]);break}if(e[2]==='+')need=true;let val=mode?L[mode-1][i][id].ops[n-1]:e[1];if(txt!==val||label10(i,id)!==where)lab.push([mode,i,id,where,label10(i,id),txt,val]);path.push(e[0]);steps90++}\n if(path.at(-1)!=='E'+(j+1))err.push([mode,i,j,path]);if(need!==again)unlocks++\n if(mode===0)paths90.push(path);r++\n}return [r,steps90,err.length,lab.length,unlocks,err.slice(0,3),lab.slice(0,3),paths90]")
 check(audit[0]===126&&audit[1]===960&&!audit[2]&&!audit[3]&&!audit[4]&&JSON.stringify(audit.at(-1))===JSON.stringify(execute('return D.guides.flat()')),'guide')
 check(guide.includes('reels62[['+execute('return near78').join(',')+'][j]]'),'shared pair order')
