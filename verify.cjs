@@ -670,6 +670,9 @@ cases['72']=async()=>run(async({p,e,click})=>{console.log(await e(()=>{const ok=
 cases['73']=async()=>run(async({p,e,click})=>{console.log(await e(()=>{const ok=(v,t)=>{if(!v)throw Error(t)};mode=0;let n=0;s.runs={};ok(!bookmarks73(),'empty');for(mode=0;mode<3;mode++){s.runs={};for(let k=0;k<7;k++){s.last9=k;s.runs[k]=['start'];let h=bookmarks73();ok(h.indexOf(who7(k))>0&&h.includes('begin('+k+',true)')&&!h.includes('undefined'),'route'+k);n++}s.runs[1]=['E3'];s.runs[2]=['oops'];ok(!bookmarks73().includes('begin(1,')&&!bookmarks73().includes('begin(2,'),'invalid')}return n
 }))})
 
+cases['74']=async()=>run(async({p,e,click})=>{console.log(await e(()=>{const ok=(v,t)=>{if(!v)throw Error(t)};mode=0;let a=walk15,n=0;a.started=true;for(mode=0;mode<3;mode++){a.contacts={0:{order42:1}};ok(!list74(),'single');for(let k=1;k<7;k++)a.contacts[k]={order42:k+1};ok(pending74()[0]===6&&list74().includes('meet74(0)'),'sort');for(let k of pending74()){meet74(k);ok(a.stage==='site'&&a.p===returnSpots15[k][0]&&a.band===returnSpots15[k][1]&&next15(a.p,a.band)[0]===k&&!a.contacts[k].entered,'meet');a.contacts[k].entered=true;n++}ok(!list74(),'clear')}return n
+}))})
+
 ;(async()=>{
  const args=process.argv.slice(2)
  const selected=args.length?args:Object.keys(cases)
