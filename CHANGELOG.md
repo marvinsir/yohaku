@@ -1,5 +1,11 @@
 # 夜明けの余白　更新履歴
 
+## 1.0 RC86　本から街へ
+
+- 人物頁和手記後可直接回到她的相遇入口。先看進度，再決定繼續或赴約。小優維持隱藏番外。
+- 人物紹介と手帳から、彼女に会える場所へ。進み具合を確認してから再開できます。優ちゃんは番外編のままです。
+- Profiles and notebook scenes link to the correct character in the game. Confirm before resuming. Yū stays hidden.
+
 ## 1.0 RC85　写真屋の手帳
 
 - 兩版小說增寫七則第一人稱「沖印店手記」。從沙紀的酒水單到なつ的清晨，各有一個沒寫進帳裡的時刻。合併婉拒確認。
