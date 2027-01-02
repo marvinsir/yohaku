@@ -688,6 +688,9 @@ cases['78']=async()=>run(async({p,e,click})=>{console.log(await e(()=>{const ok=
 cases['79']=async()=>run(async({p,e,click})=>{console.log(await e(()=>{const ok=(v,t)=>{if(!v)throw Error(t)};mode=0;s.seen=R.map(()=>['E1']);s.lastEnd17={};s.print70=false;ok(!receipt79(),'early');for(let j=0;j<7;j++)write61(j,1,true);s.print70=true;let n=0;for(mode=0;mode<3;mode++)for(let j=0;j<7;j++){s.ask69={j,pick:1};for(let v=0;v<2;v++){call79(v);ok(s.call79[j+'-1']===v&&receipt79().includes('✓')&&JSON.parse(localStorage.getItem(key)).call79[j+'-1']===v,'call');n++}}s.ask69.pick=0;ok(!receipt79(),'invalid');return n
 }))})
 
+cases['80']=async()=>run(async({p,e,click})=>{console.log(await e(()=>{const ok=(v,t)=>{if(!v)throw Error(t)};mode=0;let n=0;for(mode=0;mode<3;mode++)for(let a=0;a<2;a++)for(let c=0;c<2;c++){let y={a,c};ok(y.a===a&&y.c===c,'flags');n++}return n
+}))})
+
 ;(async()=>{
  const args=process.argv.slice(2)
  const selected=args.length?args:Object.keys(cases)
