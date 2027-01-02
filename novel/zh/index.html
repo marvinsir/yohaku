@@ -65,14 +65,14 @@ button,dialog{overflow-anchor:none}.bar button{scroll-margin:0}.bar{scroll-margi
 #modal .toggle40 .opts{flex-wrap:wrap}.night34{scroll-margin-top:4px}
 @media(max-width:450px){#modal a.swap40{margin-left:0}.hero .row .ghost{white-space:nowrap}}
 
-</style><meta name="edition" content="RC65"><style>.extra49{margin:1.7em 0 1.2em;padding:.85em .35em;border-block:1px solid currentColor;line-height:1.85;text-align:start;overflow-wrap:anywhere}.extra49 summary{cursor:pointer;font-size:1.04em;line-height:1.65;min-height:44px}.extra49 summary small{font-size:.8em;letter-spacing:.08em}.extra49 section p{font-size:1em;line-height:2.03;margin:1em 0;letter-spacing:.025em}.extra49 button{min-height:44px;max-width:100%}</style></head>
-<body><nav style="max-width:1050px;margin:12px auto;padding:6px 16px;display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;font:15px sans-serif" id="edition95"><a style="color:inherit" href="../../index.html?v=65">← 回到遊戲</a><a style="color:inherit" id="guide30" target="_blank" rel="noopener" href="../../guide/index.html?v=65&amp;lang=zh">本章人物攻略 ↗</a><a style="color:inherit" id="sibling95" href="../ja/index.html?v=65">日本語 ⇄</a></nav><main id="cover"><div class="mast"><svg class="mark" viewBox="0 0 36 34" fill="none" stroke="currentColor" stroke-width="1.65" aria-hidden="true"><path d="M2 23h32M5 27h26M11 31h14M7 20a11 11 0 0 1 22 0M18 1v5M4 6l4 4M32 6l-4 4M1 14l4 1m30-1-4 1"/></svg><span class="mono">YOHAKU<span class="wide">　/　TOKYO</span></span><button class="push" onclick="toc()">目錄</button><button onclick="bookmarks()">書籤</button><button onclick="notes()">取材手記</button></div>
+</style><meta name="edition" content="RC66"><style>.extra49{margin:1.7em 0 1.2em;padding:.85em .35em;border-block:1px solid currentColor;line-height:1.85;text-align:start;overflow-wrap:anywhere}.extra49 summary{cursor:pointer;font-size:1.04em;line-height:1.65;min-height:44px}.extra49 summary small{font-size:.8em;letter-spacing:.08em}.extra49 section p{font-size:1em;line-height:2.03;margin:1em 0;letter-spacing:.025em}.extra49 button{min-height:44px;max-width:100%}</style></head>
+<body><nav style="max-width:1050px;margin:12px auto;padding:6px 16px;display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;font:15px sans-serif" id="edition95"><a style="color:inherit" href="../../index.html?v=66">← 回到遊戲</a><a style="color:inherit" id="guide30" target="_blank" rel="noopener" href="../../guide/index.html?v=66&amp;lang=zh">本章人物攻略 ↗</a><a style="color:inherit" id="sibling95" href="../ja/index.html?v=66">日本語 ⇄</a></nav><main id="cover"><div class="mast"><svg class="mark" viewBox="0 0 36 34" fill="none" stroke="currentColor" stroke-width="1.65" aria-hidden="true"><path d="M2 23h32M5 27h26M11 31h14M7 20a11 11 0 0 1 22 0M18 1v5M4 6l4 4M32 6l-4 4M1 14l4 1m30-1-4 1"/></svg><span class="mono">YOHAKU<span class="wide">　/　TOKYO</span></span><button class="push" onclick="toc()">目錄</button><button onclick="bookmarks()">書籤</button><button onclick="notes()">取材手記</button></div>
 <section class="hero"><div class="mono">SHINJUKU　 2013 — 2026</div><h1 lang="ja">夜明けの余白</h1><div class="sub">九點以前<b>馬文</b></div>
 <p>「叔叔坐好，<br>　你起來就少一個人了。」</p>
 <div class="row"><button id="start" class="gold" onclick="resume()">翻開小說　→</button><button class="ghost" onclick="gallery()">七人的夜班</button></div>
 <small id="caption">全三十四章　·　每章插圖　·　繁體中文</small></section>
 <div class="rail">七卷底片　<span class="wide">點一張照片，聽她說完那天的事</span><button class="push" onclick="profile(7)">番外　小優的名片　↗</button></div><div id="strip" class="filmrow"></div>
-<div class="legal"><span class="mono">RC65</span><span>改編自《夜明けの余白》與《七卷底片》</span><span class="push">涉及性產業、暴力、酒精依賴及嬰兒死亡，建議成年讀者閱讀。</span></div>
+<div class="legal"><span class="mono">RC66</span><span>改編自《夜明けの余白》與《七卷底片》</span><span class="push">涉及性產業、暴力、酒精依賴及嬰兒死亡，建議成年讀者閱讀。</span></div>
 <noscript>請使用啟用 JavaScript 的瀏覽器，或選擇 EPUB 版。</noscript></main>
 <section id="reader" hidden><nav class="bar"><button class="logo" onclick="home()" aria-label="回封面"><span class="wide" style="font:inherit;color:inherit">夜明けの余白</span><span class="short" style="color:inherit">封面</span></button><button onclick="toc()">目錄</button><button onclick="gallery()">底片</button><span id="status" class="push"></span><button class="push" id="flag" onclick="saveMark()">＋書籤</button><button onclick="bookmarks()">書籤夾</button><button onclick="settings()" aria-label="閱讀設定">Aa</button><i id="progress"></i></nav><article id="paper"></article></section>
 <dialog id="modal" aria-labelledby="panel"><div class="cap"><button id="back" hidden>←</button><h2 id="panel"></h2><button class="push" onclick="dismiss()" aria-label="關閉">關閉　×</button></div><div id="pane"></div></dialog><div id="toast" role="status" hidden></div>
@@ -121,6 +121,7 @@ threads62.push([20,"2014 → 2023","履歷書背面","美緒翻到最後一欄�
 threads62.push([14,"2016 → 2022","散場以後的十二秒","真帆問我，錄音比拍照便宜嗎。","我沒敢答，先問了すみれ。","「等她關店，等到幾點也算工錢。這樣行嗎？」","真帆說行，接著問，兩點半以後還有沒有車，回程算誰的。","我去拿紙，把兩頭說好的數目記上。寫到最後發現，三個人裡，只有我以為這件事是幫個忙。","那十二秒，媽媽桑聽了四遍。第四遍，她把手伸進外套裡，摸了一下已經交還給房東的那串鑰匙原先放著的地方。"])
 threads62.push([18,"2023.04","陪診的半天","我把站牌洗成兩寸。老人家拿遠了看，湊近了看，說拍得好。","律子從後頭抽走相片，問爸爸，上面那班車去哪兒？","他把眼鏡摘了，慢吞吞地說，我是說天拍得好。","這回我裁去半片藍天，留下一個箭頭和幾個大字。他問能不能把第一張也給他。","「那張我要寄給我女兒。叫她看看我這裡天多好。」","律子就在他旁邊，低下頭，往信封上寫自己的地址。"])
 threads62.push([21,"2023.08","到手的是多少","美緒接過手機，拿手掌掩著嘴。我就起來去倒水。","第三次回來，杯子一個比一個滿。律子問我，你以前在店裡也這麼伺候客人？","我說，我想走，又怕她等會兒找我。","「那你換個位子呀。」","我換到隔壁那桌，背對著美緒坐下。沒過多久，一隻手從椅背上伸過來，拉了拉我的襯衫。","「水。」","「妳桌上六杯。」","「喝不下去。你幫我喝一杯。」","我喝掉一杯。她沒鬆手。"])
+threads62.push([25,"2024.11","七件裙子，一張單","美緒用嘴咬著一小截白線，問我，七個女人來試衣服，怎麼來了十四雙鞋。","我說，難不成一個人多長了兩隻腳。","她叫我蹲下。簾子底下，一雙黑漆皮高跟鞋換成了平底鞋，深藍色的裙子就落到了地上。","「上班穿那雙，趕電車穿這雙。」","我伸手去提裙邊。她輕輕打了我一下。","「問過人家沒有？」","後來我替美緒做了一張小牌子掛在簾外。上頭寫，鞋帶來了嗎？","她嫌我字小，重寫一張。字大到從街對面也看得見。"])
 function leaves62(h){
  return threads62.filter(v=>v[0]===h+1).map(([,year,title,...a])=>'<details class="extra49 leaves62"><summary><small>另一卷底片　／　'+e(year)+'</small><br>'+e(title)+'</summary><section>'+a.map(t=>'<p>'+e(t)+'</p>').join('')+'</section><button class="ghost" onclick="close49(this)">收起</button></details>').join('')
 }
@@ -164,7 +165,7 @@ function related30(chapter){
  const route=[-1,3,3,3,3,3,3,4,4,4,4,4,6,6,6,6,5,5,5,2,2,2,2,0,0,0,1,1,1,-1,-1,-1,-1,-1][chapter]??-1
  const a=$('guide30')
  a.textContent=(route<0?'遊戲攻略':['千景','なつ','美緒','沙紀','すみれ','律子','真帆'][route]+'的攻略')+' ↗'
- a.href='../../guide/index.html?v=65&lang=zh'+(route<0?'':'&route='+route)
+ a.href='../../guide/index.html?v=66&lang=zh'+(route<0?'':'&route='+route)
 }
 function go(x,y=0){
  if(x>=n){home();return}if(x<0)return;

@@ -1,5 +1,11 @@
 # 夜明けの余白　更新履歴
 
+## 1.0 RC66　七着で一枚
+
+- 千景把第一批修改生意帶給美緒。拒絕拍攝後，仍可量衣交件。
+- 千景から美緒へ初めての注文。撮影を断っても仕事は進みます。
+- Chikage brings Mio her first group order. The fitting goes ahead without photographs.
+
 ## 1.0 RC65　振り込まれた額
 
 - 律子陪美緒核對海外招募的承諾和扣款。當事人可以拒絕重述遭遇。
