@@ -1,5 +1,11 @@
 # 夜明けの余白　更新履歴
 
+## 1.0 RC58　半日の値段
+
+- 七次家庭記憶接入第八天，你可以先問一句或等她再說。沖印店臨時出事時，交班、打電話、遲到後怎麼解釋，都會改變男主往後的做法。
+- 八日目の記憶に、仕事と家族の七つの話を追加。聞き方や店の引き継ぎ、遅れたあとの言葉が、次の行動に残ります。
+- Seven memories of work and family. Asking, waiting, handing off a print job and owning a delay now change how the narrator works.
+
 ## 1.0 RC57　一月の裏側
 
 - 七人接力的七則掌篇。翻到任一人的結局後，相簿會留下她這一邊的紙條。另一人的故事讀過後，才看得見紙張的來路。

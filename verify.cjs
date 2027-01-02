@@ -392,6 +392,14 @@ for(mode=0;mode<3;mode++)for(let j=0;j<7;j++){
 }return count
 }))})
 
+cases['58']=async()=>run(async({p,e,click})=>{console.log(await e(()=>{const ok=(v,t)=>{if(!v)throw Error(t)};mode=0;let n=0;for(mode=0;mode<3;mode++)for(let k=0;k<7;k++)for(let j of [0,1])for(let t=0;t<4;t++){
+ i=k;let q=s.phone[k]={p:Array(10).fill(j),base:['invite'],t:k===2?'bill':k===5?'film':'invite',j:0}
+ let m=model(k,q),v=home58[k].slice(mode*4);ok(m.x.includes(v[0])&&m.opts.length===2&&m.opts[0].includes(v[1]),'family')
+ q.p.push(j);ok(model(k,q).x.includes(v[2+j]),'reply')
+ q.p.push(Math.min(2,t),t===3?1:0,0);ok(model(k,q).x.includes(w(lesson58[t])),'growth');n++
+}return n
+}))})
+
 ;(async()=>{
  const args=process.argv.slice(2)
  const selected=args.length?args:Object.keys(cases)
