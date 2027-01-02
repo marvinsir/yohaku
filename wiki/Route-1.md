@@ -1,8 +1,30 @@
 # 水野なつ　｜　裁到第九張
 
-[繁中逐步攻略](https://marvinsir.github.io/yohaku/guide/?v=91&lang=zh&route=1)　・　[結末までの道順](https://marvinsir.github.io/yohaku/guide/?v=91&lang=ja&route=1)　・　[Walkthrough](https://marvinsir.github.io/yohaku/guide/?v=91&lang=en&route=1)
+[繁中逐步攻略](https://marvinsir.github.io/yohaku/guide/?v=93&lang=zh&route=1)　・　[結末までの道順](https://marvinsir.github.io/yohaku/guide/?v=93&lang=ja&route=1)　・　[Walkthrough](https://marvinsir.github.io/yohaku/guide/?v=93&lang=en&route=1)
 
 [← Wiki](Home.md)　·　[全支線](Branches.md)
+
+<details>
+<summary>16:12　·　沖印店（劇透）／ 写真店（ネタバレ）／ Photo lab spoilers</summary>
+
+| 第 2–4 天 · LINE | 第 9 天 · 16:12 | 第 10 天 |
+|---|---|---|
+| 底下有名字？ | 背面點一個黃點，請小林只加深那朵百合 | 花盆底下也有個黃點。要來收嗎？ |
+| 妳也跟著趴下了？ | 請小林試印兩張，讓新人挑給新娘看 | 師傅，我昨天讓新人自己挑了。 |
+
+| 二〜四日目・LINE | 九日目・16:12 | 十日目 |
+|---|---|---|
+| 下に名前でも書いてあるの？ | 裏に黄色い点を打って、そこだけ小林に焼き込んでもらう | 鉢の底にも黄色い印があるよ。回収に来る？ |
+| なつも腹ばいに？ | 小林に二枚焼いてもらって、新人に花嫁さんへの一枚を選んでもらう | 師匠、きのうは新人に選んでもらいました。 |
+
+| Days 2–4 · LINE | Day 9 · 16:12 | Day 10 |
+|---|---|---|
+| Names underneath? | Mark the lily in yellow on the back for Kobayashi to burn in | Yellow dot under the pot too. Coming to collect it? |
+| Did you lie down too? | Ask Kobayashi for two proofs and let the trainee choose one for the bride | Boss, I let the trainee pick yesterday. |
+
+[第 29 章・黃漆](../novel/zh/index.html?v=93&ch=29) · [第29章・黄色いペンキ](../novel/ja/index.html?v=93&ch=29)
+
+</details>
 
 **含劇透 ・ ネタバレあり**
 
