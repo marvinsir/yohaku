@@ -1,5 +1,11 @@
 # 夜明けの余白　更新履歴
 
+## 1.0 RC47　十五階のドア
+
+- 剪報簿添了七頁工作筆記和兩則有日期的簡報。從 LINE 也能翻看她的工作，分清店裡的做法、報導和虛構對話。
+- 切り抜き帳に仕事のメモ七枚と、日付のある記事二本を追加。LINEからも各人の仕事を読めます。実際の資料と作中の会話を分けました。
+- Seven job notes and two dated news briefs join the scrapbook. Read a note from LINE, with sources kept separate from fictional dialogue.
+
 ## 1.0 RC46　仕事の合間に
 
 - 十日篇第二天，七人各有一則工作中的短訊，想回再回。第五天起，她會接著你當時那句話往下說。十四種回音可在手機裡重讀，不影響結局。
