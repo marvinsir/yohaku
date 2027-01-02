@@ -1,5 +1,11 @@
 # 夜明けの余白　更新履歴
 
+## 1.0 RC44　角を曲がれば
+
+- 街圖的線索、亮起的地點與按鈕指向同一處。沒碰到人時，畫面會告訴你往哪走，跨時段會先寫明時間。也能繼續逛。
+- 地図の手がかりと行き先が揃いました。誰もいない通りでは、次に立ち寄れる場所と時刻がわかります。寄り道もご自由に。
+- The map now highlights the place described in its clue. Quiet streets offer a next stop with the time shown before you move.
+
 ## 1.0 RC43　路地から、続きへ
 
 - 散步途中回到首頁，仍可直接續讀剛才那個人的故事。便箋只留一個入口，沒赴的約會從最近一筆開始顯示。
