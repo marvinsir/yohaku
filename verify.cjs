@@ -641,6 +641,26 @@ cases['69']=async()=>run(async({p,e,click})=>{console.log(await e(()=>{const ok=
  return checks69}
 }))})
 
+cases['70']=async()=>run(async({p,e,click})=>{console.log(await e(()=>{const ok=(v,t)=>{if(!v)throw Error(t)};mode=0;{let count70=0,d=document.getElementById('modal10')
+for(mode=0;mode<3;mode++)for(let direction of [1,-1]){
+ s.seen=R.map(()=>['E1']);s.lastEnd17={};delete s.ask69;delete s.roll61;delete s.print70
+ let old=JSON.stringify([s.seen,s.slot10,s.fin,s.letters])
+ for(let i=0;i<7;i++){
+ let j=direction===1?i:6-i;write61(j,i%2,false);ok(!door70(),'unfinished');finish61(j);ok(!door70(),'no reply')}
+ for(let i=0;i<7;i++){
+ help69(i);ok(ready70()&&door70().includes('photo70'),'ready')
+ photo70();ok(d.innerHTML.includes('wait70()')&&d.innerHTML.includes(esc(face16(pairs61[i][0]))),'dialog')
+ wait70();cancel70();ok(tick70===null&&!s.print70,'cancel')
+ reveal70();ok(d.innerHTML.includes('art/print-0605.png')&&s.print70&&JSON.parse(localStorage.getItem(key)).print70,'picture')
+ s.print70=false;count70++
+ }
+ ending10(ep10.length-2);ok(!root.innerHTML.includes('photo70()'),'too soon')
+ ending10(ep10.length-1);ok(root.innerHTML.includes('photo70()')&&root.innerHTML.includes('letter10(6)'),'last')
+ write61(6,1-mark61(6).pick,true);ok(!ready70(),'changed');help69(6);s.seen[0].push('E5');s.lastEnd17[0]='E5';ok(!ready70(),'closed');s.seen[0].pop();s.lastEnd17={}
+ ok(ready70()&&old===JSON.stringify([s.seen,s.slot10,s.fin,s.letters]),'original')
+}return count70}
+}))})
+
 ;(async()=>{
  const args=process.argv.slice(2)
  const selected=args.length?args:Object.keys(cases)

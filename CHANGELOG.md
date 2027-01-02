@@ -1,5 +1,11 @@
 # 夜明けの余白　更新履歴
 
+## 1.0 RC70　あと一コマ
+
+- 七組交集、一封回信。原結局以外，06:05 還藏著一格。新增雙語章末掌篇、三語攻略提示與分尺寸圖標。
+- 七組の話と、一通の返事。いつもの結末の先、午前六時五分にもう一コマ。章末掌編、三言語の手引き、大小のアイコンを収録。
+- Seven connections, one reply and an optional photograph at 06:05. Includes bilingual chapter vignettes, a guide in three languages and icons sized for tabs and home screens.
+
 ## 1.0 RC69　納品の前の晩
 
 - 沖印店的週轉出了問題。七個人，十四種回應。選一件你肯開口的事。修正十二秒試聽的音量判斷。
