@@ -1,5 +1,11 @@
 # 夜明けの余白　更新履歴
 
+## 1.0 RC40　九時になる前に
+
+- 遊戲、攻略和中日互動長篇同步至 RC40。全 34 章有插圖，點章首肖像可換表情。七段親密場景預設收起，Aa 可隱藏入口或切換語言。修訂三處倒敘標記，保留舊書籤。聲音預設關閉。
+- ゲーム・攻略・日中の長編をRC40に更新。全34章に挿絵が入り、七人の表情が変わります。「ふたりの夜」は閉じた状態で始まります。Aa から見出しを隠したり、同じ段落を別の言語で読んだりできます。三か所に年月を補いました。音は初期設定でオフです。
+- RC40 connects the game, guide and illustrated novels. All 34 chapters have art. Seven portraits respond to touch and seven private scenes are optional. Aa hides optional scenes or opens the same passage in the other language. Clarified three time shifts. Sound starts off.
+
 ## 1.0 RC39　写真の裏
 
 - 回顧可翻看照片背後的原文、重回段落。校對人物語氣、道具、時間和雙語定位。
