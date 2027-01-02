@@ -1,8 +1,30 @@
 # 片桐律子　｜　中間的座位
 
-[繁中逐步攻略](https://marvinsir.github.io/yohaku/guide/?v=91&lang=zh&route=5)　・　[結末までの道順](https://marvinsir.github.io/yohaku/guide/?v=91&lang=ja&route=5)　・　[Walkthrough](https://marvinsir.github.io/yohaku/guide/?v=91&lang=en&route=5)
+[繁中逐步攻略](https://marvinsir.github.io/yohaku/guide/?v=97&lang=zh&route=5)　・　[結末までの道順](https://marvinsir.github.io/yohaku/guide/?v=97&lang=ja&route=5)　・　[Walkthrough](https://marvinsir.github.io/yohaku/guide/?v=97&lang=en&route=5)
 
 [← Wiki](Home.md)　·　[全支線](Branches.md)
+
+<details>
+<summary>16:12　·　沖印店（劇透）／ 写真店（ネタバレ）／ Photo lab spoilers</summary>
+
+| 第 2–4 天 · LINE | 第 9 天 · 16:12 | 第 10 天 |
+|---|---|---|
+| 先說好，我不要聽結局。 | 在斷頁處夾一張書籤，從兩頭和小林對讀 | 一百一十六頁，先停在問號那裡。 |
+| 看完了要是想罵人，找我。 | 請老先生別說結局，和小林先拼最後兩張 | 那個問號，我能猜兩次嗎？ |
+
+| 二〜四日目・LINE | 九日目・16:12 | 十日目 |
+|---|---|---|
+| 先に言っとく。結末は言わないで。 | 途切れた所にしおりを挟んで、小林と両側から読み合わせる | 百十六ページ、はてなでいったん止めよう。 |
+| 観終わって文句言いたくなったら、俺にどうぞ。 | 結末は内緒にしてもらって、小林と最後の二枚を合わせる | そのはてな、二回答えてもいい？ |
+
+| Days 2–4 · LINE | Day 9 · 16:12 | Day 10 |
+|---|---|---|
+| Just don’t give away the ending. | Mark the break. Read in from both ends with Kobayashi | Page 116. Let’s pause at the question mark. |
+| I’m here if you want to complain afterward. | Ask him not to spoil the ending. Match the last two pages first | Do I get two guesses at that question mark? |
+
+[第 19 章・四十七分零七秒](../novel/zh/index.html?v=97&ch=19) · [第19章・四十七分七秒](../novel/ja/index.html?v=97&ch=19)
+
+</details>
 
 **含劇透 ・ ネタバレあり**
 
