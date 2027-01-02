@@ -800,6 +800,66 @@ cases['97']=async()=>run(async({e})=>assert.equal(await e(checkLab92,5),156))
 
 cases['98']=async()=>run(async({e})=>assert.equal(await e(checkLab92,6),156))
 
+cases['99']=async()=>run(async({e})=>{
+ const n=await e(()=>{
+  const dlg=document.getElementById('modal10')
+  const ok=(x,t)=>{if(!x)throw Error(t+' '+mode+' '+i)}
+  const tap=cmd=>{const el=dlg.querySelector('button[onclick="'+cmd+'"]');ok(el,cmd);el.click()}
+  let total=0
+  for(mode=0;mode<3;mode++)for(let k=0;k<7;k++)for(let first of [0,1])for(let len of [2,3,4,5]){
+   begin(k,false)
+   const q=s.phone[k]={p:Array(len).fill(0),shift46:first,base:[...path],j:0,t:k===2?'bill':k===5?'film':'invite'}
+   daily()
+   openMessages10();tap('showWork46(true)');tap('revise99(true)')
+   tap('showWork46(true)');ok(q.shift46===first,'keep')
+   tap('revise99(true)');tap('replace99('+first+',true)')
+   ok(q.shift46===1-first&&dlg.innerText.includes(work46(k,4-first))&&!dlg.innerText.includes(work46(k,3+first)),'change')
+   replace99(first,true);ok(q.shift46===1-first,'stale click')
+   tap('openMessages10()');ok(dlg.innerText.includes(work46(k,6-first)),'history')
+   q.p=Array(6).fill(0);showWork46(true);ok(!dlg.querySelector('[onclick^="revise99"]'),'day five')
+   replace99(1-first,true);dlg.close()
+   q.p=Array(11).fill(0);ok(model(k,q).opts[3]===w(lab92[k][1-first][0]),'changed path')
+   rewind7(1);ok(q.shift46==null,'rewind');total++
+  }
+  return total
+ })
+ assert.equal(n,168)
+ console.log('Edit, keep, lock, rewind',n)
+})
+
+cases['labUI']=async()=>run(async ({p,e})=>{
+ const stats=await e(()=>{
+  const ok=(v,t)=>{if(!v)throw Error(t+' '+i+' '+mode+' '+root.innerText.slice(-120))}
+  const tap=cmd=>{let b=root.querySelector('button[onclick="'+cmd+'"]');ok(b&&b.getBoundingClientRect().width>0,cmd);b.click()}
+  let n=0
+  for(mode=0;mode<3;mode++)for(let k=0;k<7;k++)for(let j of [0,1]){
+   begin(k,false)
+   const q=s.phone[k]={p:Array(11).fill(0),shift46:j,base:[...path],j:0,t:k===2?'bill':k===5?'film':'invite'}
+   daily()
+   const [act,hand,send,answer]=order92(k,q).map(w)
+   ok(root.innerText.includes(act),'job')
+   tap('advanceDay(3)');ok(root.innerText.includes(hand),'handoff')
+   tap('advanceDay(0)');tap('advanceDay(0)')
+   ok(root.innerText.includes(send),'send')
+   tap('advanceDay(3)');ok(root.innerText.includes(answer),'answer')
+   ok(JSON.parse(localStorage.getItem(key)).phone[k].p[14]===3,'saved')
+   ok(document.documentElement.scrollWidth<=innerWidth+1,'overflow')
+   openMessages10()
+   const dlg=document.getElementById('modal10')
+   ok(dlg.innerText.includes(answer),'phone')
+   dlg.close()
+   tap('undoDay()');tap('advanceDay(2)')
+   ok(!root.innerText.includes(answer)&&!model(k,q).r.some(t=>t[2]===answer),'unsent')
+   rewind7(8);tap('advanceDay(2)')
+   ok(!root.innerText.includes(hand)&&q.p[11]===2,'miss')
+   n++
+  }
+  return n
+ })
+ assert.equal(stats,42)
+ console.log('Touch layout · lab, history, undo, missed appointments',stats)
+})
+
 ;(async()=>{
  const args=process.argv.slice(2)
  const selected=args.length?args:Object.keys(cases)

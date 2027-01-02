@@ -95,4 +95,7 @@ for(const lang of ['zh','ja']){
  check(b,'invalid bookmark guard '+lang)
  text('Reader '+lang+' · renders, vignettes seen, album positions',a)
 }
-text('RC91 checks passed. Layout, audio output and device behavior need a real browser.')
+const edits99=execute("let n=0;for(mode=0;mode<3;mode++)for(i=0;i<7;i++)for(let a of [0,1])for(let step=2;step<7;step++){let q=s.phone[i]={p:Array(step).fill(0),shift46:a};if(canEdit99(i,q)!==(step<6)||canEdit99(i,{...q,closed:true})||canEdit99(i,{...q,skip:true}))throw Error('edit');n++}return n")
+check(edits99===210,'reply timing')
+text('Reply timing, lab paths',edits99,7*156)
+text('RC99 checks passed. Layout, audio output and device behavior need a real browser.')
