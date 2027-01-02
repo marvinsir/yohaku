@@ -1,18 +1,18 @@
 # 夜明けの余白　｜　遊戲手冊
 
-[線上遊玩 ・ 本編を遊ぶ](https://marvinsir.github.io/yohaku/?v=84)　｜　[Play in your browser](https://marvinsir.github.io/yohaku/?v=84)　｜　[七人側寫 ・ 七人の横顔](https://marvinsir.github.io/yohaku/people/)　｜　[離線版 ZIP](https://github.com/marvinsir/yohaku/archive/refs/heads/main.zip)
+[線上遊玩 ・ 本編を遊ぶ](https://marvinsir.github.io/yohaku/?v=85)　｜　[Play in your browser](https://marvinsir.github.io/yohaku/?v=85)　｜　[七人側寫 ・ 七人の横顔](https://marvinsir.github.io/yohaku/people/)　｜　[離線版 ZIP](https://github.com/marvinsir/yohaku/archive/refs/heads/main.zip)
 
-**1.0 RC84「シザーケース」**　｜　[更新履歷 ・ 更新履歴 ・ Release notes](https://github.com/marvinsir/yohaku/blob/main/CHANGELOG.md)
+**1.0 RC85「写真屋の手帳」**　｜　[更新履歷 ・ 更新履歴 ・ Release notes](https://github.com/marvinsir/yohaku/blob/main/CHANGELOG.md)
 
 <!-- release-summary -->
-第十章加入父親的剪刀套，四個位置，三把剪刀。中日讀本現有 34 幅章首圖和 24 幅章中插圖。
+兩版小說增寫七則第一人稱「沖印店手記」。從沙紀的酒水單到なつ的清晨，各有一個沒寫進帳裡的時刻。合併婉拒確認。
 
-第十章に父のシザーケースを追加。四つのポケットに、はさみは三丁。扉絵34点、挿絵24点になりました。
+長編に「写真屋の手帳」七編を追加。紗夜の伝票から、なつと迎えた朝まで。デートを断る際の確認は一度に。
 
-Chapter ten adds the barber’s case. Four pockets, three pairs of shears. Both readers now have 34 openers and 24 interior prints.
+Seven first-person notebook pieces in both novels. A single confirmation now covers paused dates.
 <!-- /release-summary -->
 
-[<img src="https://marvinsir.github.io/yohaku/art/yohaku-night.png" alt="夜明けの余白　新宿のカウンター" width="180">](https://marvinsir.github.io/yohaku/?v=84)
+[<img src="https://marvinsir.github.io/yohaku/art/yohaku-night.png" alt="夜明けの余白　新宿のカウンター" width="180">](https://marvinsir.github.io/yohaku/?v=85)
 
 **另一卷底片　／　もう一本のフィルム　／　Another roll**
 
@@ -22,19 +22,19 @@ Chapter ten adds the barber’s case. Four pockets, three pairs of shears. Both 
 
 Open Another roll from the album or journal after finishing two connected routes with contact intact. Either order works. Turn each frame over to keep its follow-up. Revisiting a choice leaves all 42 original endings intact.
 
-[遊戲攻略・Hints](https://marvinsir.github.io/yohaku/guide/?v=84)　·　[繁中小說](https://marvinsir.github.io/yohaku/novel/zh/?v=84)　·　[日本語小説](https://marvinsir.github.io/yohaku/novel/ja/?v=84)　·　[圖標尺寸對照・Icons](https://marvinsir.github.io/yohaku/icons.html?v=84)
+[遊戲攻略・Hints](https://marvinsir.github.io/yohaku/guide/?v=85)　·　[繁中小說](https://marvinsir.github.io/yohaku/novel/zh/?v=85)　·　[日本語小説](https://marvinsir.github.io/yohaku/novel/ja/?v=85)　·　[圖標尺寸對照・Icons](https://marvinsir.github.io/yohaku/icons.html?v=85)
 
 章末掌篇「另一卷底片」在第 14、18、20、21、25、28、32、33、34 章。中日互動版各九篇，各自獨立閱讀。章末の掌編はゲームのセーブデータがなくても開けます。
 
 **設定　／　設定　／　Settings**　畫面選「原色」或「雙色」。音樂鑑賞與環境音試聽也在這裡。色調、音楽鑑賞、試聴は設定へ。The quick mute switch stays on the top bar.
 
-[第 31 章　七張紙條](https://marvinsir.github.io/yohaku/novel/zh/?v=84&ch=31)　·　[第31章　七枚の紙片](https://marvinsir.github.io/yohaku/novel/ja/?v=84&ch=31)　·　[攻略・Hints](https://marvinsir.github.io/yohaku/guide/?v=84)
+[第 31 章　七張紙條](https://marvinsir.github.io/yohaku/novel/zh/?v=85&ch=31)　·　[第31章　七枚の紙片](https://marvinsir.github.io/yohaku/novel/ja/?v=85&ch=31)　·　[攻略・Hints](https://marvinsir.github.io/yohaku/guide/?v=85)
 
 中日版小說的七人資料頁各有一篇選讀的「兩張房卡」。它們是遊戲戀人線的另一種可能，並不改寫本篇年表。選擇完全隱藏後，入口也會收起。各人物のページで「カードキーは二枚」を読めます。本編とは別の、もしもの一夜です。
 
 ### 七封信和兩張房卡　／　七通の便り
 
-[按角色查看攻略](../guide/index.html?v=84)　·　[一月的背面](../novel/zh/index.html?v=84&ch=31)　·　[一月の裏側](../novel/ja/index.html?v=84&ch=31)
+[按角色查看攻略](../guide/index.html?v=85)　·　[一月的背面](../novel/zh/index.html?v=85&ch=31)　·　[一月の裏側](../novel/ja/index.html?v=85&ch=31)
 
 第三天赴約後，第五天的訊息會記得那次選擇。第八天家庭對話、第九天交件和第十天的反應彼此相連。結局後從相簿拆信，讀過的才列篇名。攻略各角色頁的「她還有話沒說」內有獨立的劇透開關。
 
@@ -44,14 +44,14 @@ After an ending, open the album for a letter. Each route’s guide has an option
 
 ### 九點以前　／　九時になる前に
 
-[繁體中文・第 5 章](https://marvinsir.github.io/yohaku/novel/zh/?v=84&ch=5)　｜　[日本語・第五章](https://marvinsir.github.io/yohaku/novel/ja/?v=84&ch=5)　｜　[攻略から選ぶ・依人物選讀](https://marvinsir.github.io/yohaku/guide/?v=84)
+[繁體中文・第 5 章](https://marvinsir.github.io/yohaku/novel/zh/?v=85&ch=5)　｜　[日本語・第五章](https://marvinsir.github.io/yohaku/novel/ja/?v=85&ch=5)　｜　[攻略から選ぶ・依人物選讀](https://marvinsir.github.io/yohaku/guide/?v=85)
 
 - 從沖印店的「我」回望這些年。點七人的章首肖像看她換個表情，點右上角放大。回顧相簿會留下讀過的 34 幅章首圖和 22 幅章中插圖。翻到背面，能讀當時的那句話。
 - 七段「兩個人的夜晚」預設收起，跳過也能完整閱讀。私密插圖不收進相簿。Aa 可選純文字，分開調整音效與環境聲。中日文各自記住進度，遊戲存檔維持獨立。
 - 七人の扉絵に触れると表情が変わります。思い出のアルバムには扉絵34点と挿絵22点。裏返せば、その場面の一節を読み返せます。「ふたりの夜」は、開いたときだけ挿絵と文章が現れます。アルバムには残りません。Aa で本文のみの表示や音量の調整ができます。
 - Tap a portrait or turn over a print. The two editions track reading progress separately. All seven private vignettes are optional and stay out of the album. Game saves and endings are independent. For offline reading, extract the full repository and keep the folders together.
 
-[攻略・遊び方・Walkthrough](https://marvinsir.github.io/yohaku/guide/?v=84)　｜　[互動長篇《九點以前》](https://marvinsir.github.io/yohaku/novel/zh/?v=84)　｜　[長編小説『九時になる前に』](https://marvinsir.github.io/yohaku/novel/ja/?v=84)
+[攻略・遊び方・Walkthrough](https://marvinsir.github.io/yohaku/guide/?v=85)　｜　[互動長篇《九點以前》](https://marvinsir.github.io/yohaku/novel/zh/?v=85)　｜　[長編小説『九時になる前に』](https://marvinsir.github.io/yohaku/novel/ja/?v=85)
 
 有一張送貨單，她的簽名一圈兜進了你的經手人欄。千景的故事裡藏著一篇獨立番外。七條主線也添了些下班後的談話。想查原來的報導，到「手帳與結局」打開「沖印店的剪報簿」。其中兩篇涉及死亡的短篇可以略過。
 

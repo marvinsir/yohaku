@@ -703,6 +703,9 @@ cases['83']=async()=>run(async({p,e,click})=>{console.log(await e(()=>{const ok=
 cases['84']=async()=>run(async({p,e,click})=>{console.log(await e(()=>{const ok=(v,t)=>{if(!v)throw Error(t)};mode=0;for(mode=0;mode<3;mode++){let p=related30(4);ok(p.includes('novel/')&&p.includes('guide/'),'links')}return 3
 }))})
 
+cases['85']=async()=>run(async({p,e,click})=>{console.log(await e(()=>{const ok=(v,t)=>{if(!v)throw Error(t)};mode=0;ok(!replyInvite22.toString().includes('window.confirm')&&replyInvite22.toString().includes('resume76'),'once');return 1
+}))})
+
 ;(async()=>{
  const args=process.argv.slice(2)
  const selected=args.length?args:Object.keys(cases)
