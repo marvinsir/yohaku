@@ -65,14 +65,14 @@ button,dialog{overflow-anchor:none}.bar button{scroll-margin:0}.bar{scroll-margi
 #modal .toggle40 .opts{flex-wrap:wrap}.night34{scroll-margin-top:4px}
 @media(max-width:450px){#modal a.swap40{margin-left:0}.hero .row .ghost{white-space:nowrap}}
 
-</style><meta name="edition" content="RC59"><style>.extra49{margin:1.7em 0 1.2em;padding:.85em .35em;border-block:1px solid currentColor;line-height:1.85;text-align:start;overflow-wrap:anywhere}.extra49 summary{cursor:pointer;font-size:1.04em;line-height:1.65;min-height:44px}.extra49 summary small{font-size:.8em;letter-spacing:.08em}.extra49 section p{font-size:1em;line-height:2.03;margin:1em 0;letter-spacing:.025em}.extra49 button{min-height:44px;max-width:100%}</style></head>
-<body><nav style="max-width:1050px;margin:12px auto;padding:6px 16px;display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;font:15px sans-serif" id="edition95"><a style="color:inherit" href="../../index.html?v=59">← 回到遊戲</a><a style="color:inherit" id="guide30" target="_blank" rel="noopener" href="../../guide/index.html?v=59&amp;lang=zh">本章人物攻略 ↗</a><a style="color:inherit" id="sibling95" href="../ja/index.html?v=59">日本語 ⇄</a></nav><main id="cover"><div class="mast"><svg class="mark" viewBox="0 0 36 34" fill="none" stroke="currentColor" stroke-width="1.65" aria-hidden="true"><path d="M2 23h32M5 27h26M11 31h14M7 20a11 11 0 0 1 22 0M18 1v5M4 6l4 4M32 6l-4 4M1 14l4 1m30-1-4 1"/></svg><span class="mono">YOHAKU<span class="wide">　/　TOKYO</span></span><button class="push" onclick="toc()">目錄</button><button onclick="bookmarks()">書籤</button><button onclick="notes()">取材手記</button></div>
+</style><meta name="edition" content="RC60"><style>.extra49{margin:1.7em 0 1.2em;padding:.85em .35em;border-block:1px solid currentColor;line-height:1.85;text-align:start;overflow-wrap:anywhere}.extra49 summary{cursor:pointer;font-size:1.04em;line-height:1.65;min-height:44px}.extra49 summary small{font-size:.8em;letter-spacing:.08em}.extra49 section p{font-size:1em;line-height:2.03;margin:1em 0;letter-spacing:.025em}.extra49 button{min-height:44px;max-width:100%}</style></head>
+<body><nav style="max-width:1050px;margin:12px auto;padding:6px 16px;display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;font:15px sans-serif" id="edition95"><a style="color:inherit" href="../../index.html?v=60">← 回到遊戲</a><a style="color:inherit" id="guide30" target="_blank" rel="noopener" href="../../guide/index.html?v=60&amp;lang=zh">本章人物攻略 ↗</a><a style="color:inherit" id="sibling95" href="../ja/index.html?v=60">日本語 ⇄</a></nav><main id="cover"><div class="mast"><svg class="mark" viewBox="0 0 36 34" fill="none" stroke="currentColor" stroke-width="1.65" aria-hidden="true"><path d="M2 23h32M5 27h26M11 31h14M7 20a11 11 0 0 1 22 0M18 1v5M4 6l4 4M32 6l-4 4M1 14l4 1m30-1-4 1"/></svg><span class="mono">YOHAKU<span class="wide">　/　TOKYO</span></span><button class="push" onclick="toc()">目錄</button><button onclick="bookmarks()">書籤</button><button onclick="notes()">取材手記</button></div>
 <section class="hero"><div class="mono">SHINJUKU　 2013 — 2026</div><h1 lang="ja">夜明けの余白</h1><div class="sub">九點以前<b>馬文</b></div>
 <p>「叔叔坐好，<br>　你起來就少一個人了。」</p>
 <div class="row"><button id="start" class="gold" onclick="resume()">翻開小說　→</button><button class="ghost" onclick="gallery()">七人的夜班</button></div>
 <small id="caption">全三十四章　·　每章插圖　·　繁體中文</small></section>
 <div class="rail">七卷底片　<span class="wide">點一張照片，聽她說完那天的事</span><button class="push" onclick="profile(7)">番外　小優的名片　↗</button></div><div id="strip" class="filmrow"></div>
-<div class="legal"><span class="mono">RC59</span><span>改編自《夜明けの余白》與《七卷底片》</span><span class="push">涉及性產業、暴力、酒精依賴及嬰兒死亡，建議成年讀者閱讀。</span></div>
+<div class="legal"><span class="mono">RC60</span><span>改編自《夜明けの余白》與《七卷底片》</span><span class="push">涉及性產業、暴力、酒精依賴及嬰兒死亡，建議成年讀者閱讀。</span></div>
 <noscript>請使用啟用 JavaScript 的瀏覽器，或選擇 EPUB 版。</noscript></main>
 <section id="reader" hidden><nav class="bar"><button class="logo" onclick="home()" aria-label="回封面"><span class="wide" style="font:inherit;color:inherit">夜明けの余白</span><span class="short" style="color:inherit">封面</span></button><button onclick="toc()">目錄</button><button onclick="gallery()">底片</button><span id="status" class="push"></span><button class="push" id="flag" onclick="saveMark()">＋書籤</button><button onclick="bookmarks()">書籤夾</button><button onclick="settings()" aria-label="閱讀設定">Aa</button><i id="progress"></i></nav><article id="paper"></article></section>
 <dialog id="modal" aria-labelledby="panel"><div class="cap"><button id="back" hidden>←</button><h2 id="panel"></h2><button class="push" onclick="dismiss()" aria-label="關閉">關閉　×</button></div><div id="pane"></div></dialog><div id="toast" role="status" hidden></div>
@@ -124,7 +124,14 @@ function close49(btn){
  const d=btn.closest('details');d.open=false
  const s=d.querySelector('summary');s.focus({preventScroll:true});s.scrollIntoView({block:'center'})
 }
-function profile(i){let f=R[i];card(f.who,shot(f.face,'still')+'<div class="pad scene"><small>'+f.place+'　／　'+f.work+'</small><h3>'+f.title+'</h3><p>'+f.scene.split('\n')[0]+'</p><div class="row"><button class="gold" onclick="story('+i+')">'+(chosen(i)?'再選一次':'我會怎麼說')+'　→</button><button class="ghost" onclick="'+(i==7?'go(23,77)':'go('+f.begin+',0)')+'">'+(i===7?'讀小優的故事':'從她出場讀起')+'</button></div>'+(chosen(i)?'<button class="choice" onclick="story('+i+',2)">重讀她的回音　↗</button>':'')+insert49(i)+'<footer><button onclick="go('+f.at+','+f.line+')">翻到這一幕　·　'+B[f.at].t+'</button><button onclick="gallery()">看其他底片</button></footer></div>',gallery)}
+window.addEventListener('pagehide',()=>{for(const el of document.querySelectorAll('.keys60[open],.keys60 details[open]'))el.open=false})
+const keys60=[["沙紀把手機放在一伸手就夠得到的地方。我在枕頭上挪了點位置。她問：「你不問我現在幾點得走？」","「妳想走的時候叫我。」她的手搭在我後頸。過了很久，我才聽清貼在耳邊的那聲「那就再親一下」。","她拎回三個飯糰，打開一個又笑了。「習慣了。」我們把第三個一人一半。"],["すみれ把耳朵貼在我胸口。「這裡好吵。」我問她這樣睡得著嗎。她把枕頭推遠一點。「就聽這個。」","我吻到她耳後，她忽然輕聲叫我的名字。平常只要唸錯一個字就喊重來的人，這一聲破了音，卻沒重來。","她回來時用房卡輕敲兩下。「你心跳還是比這個快。」"],["真帆把眼鏡摺好，貼得很近看我。「這個距離，才看得見你也在緊張。」我說是。她那雙一直抬得很漂亮的肩膀，終於沉進枕頭。","第一個吻是她給的。第二個吻之前，我問了一句。她笑著把額頭抵過來。「我剛才就等你問。」","她帶回一杯咖啡。「妳的呢？」她喝了一口才答：「這杯是我的。」"],["律子在被子裡攤開手心，請我寫一個字。我寫了「吻」。她翻過手來，在我掌心慢慢畫了一個圈。","「這算答對了？」她湊過來。「准了。」關燈以後，我們還牽著那兩隻手。","清早她買了鉛筆，給昨晚那個圈補上一條尾巴。「逗號。後面還有。」"],["美緒盯著我睡衣上那顆鬆了的鈕扣。「明天再縫。」我說。她抬眼。「我剛剛在想，親你的時候，鼻子往哪邊放。」","我們同時往左，又同時往右。她笑得伏在我胸口。這一回我乖乖躺好，等她替兩個人找到了方向。","早上我撿到那顆鈕扣。美緒遞來一個針線包。「我教，你縫。」"],["千景伸手找眼鏡似的，在枕邊摸了兩下。「又在找相機？」她搖頭，把我那隻閒著的手拉到頰邊。「這個。」","我們接吻時，窗簾縫裡漏進一線車燈。她輕輕咬住笑。「剛才那一下，曝光過度了。」我低下頭。第二次，在暗處慢了許多。","早上，她買回一張只印著天空的明信片。背面寫著昨夜的快門速度。"],["なつ把腳伸進被窩，立刻又縮回去。「我腳冰。」我掀起自己這一邊。兩隻冰涼的腳丫試探了半天，最後都擱在我小腿上。","「花市的鬧鐘呢？」她當著我的面關掉。「所以，剛才那個吻，可以再久一點。」","早餐袋裡有兩個一模一樣的麵包。她挑了半天，說暖的這個給我。"]]
+function stay60(i){
+ if(i>6||st.skip40)return ''
+ let a=keys60[i]
+ return '<details class="extra49 keys60"><summary><small>如果那一晚　／　另一種可能</small><br>兩張房卡</summary><section><p>飯店櫃檯問要幾張房卡。我舉起兩根手指，旁邊也有一隻手，比了個二。</p><details class="night34"><summary>讀這一夜</summary><p>'+e(a[0])+'</p><p>'+e(a[1])+'</p></details><p><small>隔天早上</small><br>'+e(a[2])+'</p></section><button class="ghost" onclick="close49(this)">收起</button></details>'
+}
+function profile(i){let f=R[i];card(f.who,shot(f.face,'still')+'<div class="pad scene"><small>'+f.place+'　／　'+f.work+'</small><h3>'+f.title+'</h3><p>'+f.scene.split('\n')[0]+'</p><div class="row"><button class="gold" onclick="story('+i+')">'+(chosen(i)?'再選一次':'我會怎麼說')+'　→</button><button class="ghost" onclick="'+(i==7?'go(23,77)':'go('+f.begin+',0)')+'">'+(i===7?'讀小優的故事':'從她出場讀起')+'</button></div>'+(chosen(i)?'<button class="choice" onclick="story('+i+',2)">重讀她的回音　↗</button>':'')+insert49(i)+stay60(i)+'<footer><button onclick="go('+f.at+','+f.line+')">翻到這一幕　·　'+B[f.at].t+'</button><button onclick="gallery()">看其他底片</button></footer></div>',gallery)}
 function story(i,phase=0){
  let f=R[i],choice=f.answers[st.sel[i]],text=phase?choice[phase]:f.scene;
  let main=phase?'<q>'+e(choice[0])+'</q>':'';
@@ -149,7 +156,7 @@ function related30(chapter){
  const route=[-1,3,3,3,3,3,3,4,4,4,4,4,6,6,6,6,5,5,5,2,2,2,2,0,0,0,1,1,1,-1,-1,-1,-1,-1][chapter]??-1
  const a=$('guide30')
  a.textContent=(route<0?'遊戲攻略':['千景','なつ','美緒','沙紀','すみれ','律子','真帆'][route]+'的攻略')+' ↗'
- a.href='../../guide/index.html?v=59&lang=zh'+(route<0?'':'&route='+route)
+ a.href='../../guide/index.html?v=60&lang=zh'+(route<0?'':'&route='+route)
 }
 function go(x,y=0){
  if(x>=n){home();return}if(x<0)return;

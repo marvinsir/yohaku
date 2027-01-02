@@ -329,7 +329,7 @@ for(mode=0;mode<3;mode++)for(let k=0;k<7;k++){
 cases['52']=async()=>run(async({p,e,click})=>{console.log(await e(()=>{const ok=(v,t)=>{if(!v)throw Error(t)};mode=0;let hits=0
 for(mode=0;mode<3;mode++)for(let k=0;k<7;k++)for(let z of [3,6]){
  const id=(z===3?140:160)+k,t=lookup16[id];ok(t.trigger==='d'+z&&hint51(t)===w(cue52(t))&&w(cue52(t).slice(3)), 'cue '+id)
- if(document.querySelector('script')){
+ {
  begin(k,false);let q=s.phone[k]={p:Array(z).fill(1),base:[...path],t:k===2?'bill':k===5?'film':'invite',j:0};daily()
  let el=root.querySelector('.cue52')
  ok(el&&el.innerText.includes(hint51(lookup16[id])),'no cue '+id)
@@ -369,8 +369,8 @@ cases['55']=async()=>run(async({p,e,click})=>{console.log(await e(()=>{const ok=
 for(mode=0;mode<3;mode++)for(let k=0;k<7;k++)for(let j=1;j<=6;j++)for(let scene=0;scene<4;scene++){
  let id='E'+j,q={source:'album',ending:id,id:[110,110,120,130][scene]+k,hist:[{at:0,j:scene%2}],friend:!coupled17(k,id)},a=plan55(q)
  ok(!!a===coupled17(k,id)&&!plan55({...q,source:'preview'}),'gate')
- if(a){s.door55=a;ok(a.scene===scene&&door55(k,id,-1).includes('choose55(0)')&&!door55((k+1)%7,id,-1),'invitation')
- for(let v of [0,1,2]){a.answer=v;ok(door55(k,id,-1).includes('choose55(3)'),'reply');count++}}
+ if(a){s.door55=a;ok(a.scene===scene&&door55(k,id,-1).includes('choose55(0,')&&!door55((k+1)%7,id,-1),'invitation')
+ for(let v of [0,1,2]){a.answer=v;ok(door55(k,id,-1).includes('choose55(3,'),'reply');count++}}
 }return count
 }))})
 
@@ -400,6 +400,42 @@ cases['58']=async()=>run(async({p,e,click})=>{console.log(await e(()=>{const ok=
 }return n
 }))})
 
+cases['album60']=async()=>run(async({p,e})=>{
+ console.log(await e(()=>{let n=0,f=0,accepted=0;const ok=(x,y)=>{if(!x)throw Error(y)}
+for(mode=0;mode<3;mode++)for(let k=0;k<7;k++)for(let end=1;end<7;end++)for(let b of [110,120,130]){
+ const id='E'+end,t=lookup16[b+k]
+ if(!available16(t,id))continue
+ s.seen[k]=[id];s.history16={};s.letters54={};s.doors60={};delete s.door55;s.stays56={}
+ showBook16(k,id)
+ ok(!root.innerHTML.includes('bookPick16('),'no book')
+ open54(k,end,b+k);ok(live16?.ending===id,'missing '+b+' '+id)
+ for(let j=0;j<30&&live16;j++){
+ const r=detail16();if(live16.wire22){live16.wire22=null;draw16();continue}
+ step16(r.opt.length?(r.q.at===0&&mode===1?1:0):undefined);f++
+ }
+ ok(!live16&&s.history16[b+k]?.ending===id&&root.innerHTML.includes('bookPick16('+(b+k)+')'),'finish '+(b+k)+' '+id)
+ ok(!!s.door55===coupled17(k,id),'door')
+ if(s.door55){
+ ok(root.innerHTML.includes('choose55(0,'+k+','+end+')'),'choice');choose55(mode,k,end)
+ ok(root.innerHTML.includes('choose55(3,')&&root.innerHTML.includes('class="room56"')===(mode===0),'privacy')
+ choose55(3,k,end);ok(!s.door55&&!Object.keys(s.doors60).length&&!!s.stays56[k+'_'+id]===(mode===0),'shelf')
+ accepted++
+ }
+ n++
+}
+return [n,f,accepted]}))
+})
+cases['settings60']=async()=>run(async({p,e,click})=>{
+ await click('#preferences22')
+ await click('#color-22-1')
+ await e(()=>{if(!document.body.classList.contains('color'))throw Error('full color');dlg22.close()})
+ await p.reload()
+ await e(()=>{if(!document.body.classList.contains('color')||!s.color)throw Error('persistence');setup22();player22();if(!dlg22.open||!dlg22.querySelector('#box22'))throw Error('player');dlg22.close()})
+ for(let lang of ['zh','ja']){
+ await p.goto(new URL('novel/'+lang+'/index.html',url).href)
+ await e(()=>{for(let j=0;j<7;j++)for(let hidden of [false,true]){st.skip40=hidden;profile(j);let d=modal.querySelector('.keys60');if(hidden?!!d:!d||d.open||d.querySelector('details').open)throw Error('night');dismiss()}})
+ }
+})
 cases['59']=async()=>run(async({p,e})=>{
  const base=p.url()
  for(let lang of ['zh','ja']){
@@ -413,6 +449,22 @@ cases['59']=async()=>run(async({p,e})=>{
  await p.goto(new URL('guide/index.html',base).href)
  await e(()=>{for(m=0;m<3;m++)for(k=0;k<7;k++){render();if(!document.querySelector('.reader40 a[href*="ch=31"]'))throw Error('link')}})
 })
+
+cases['60']=async()=>run(async({p,e,click})=>{console.log(await e(()=>{const ok=(v,t)=>{if(!v)throw Error(t)};mode=0;let n=0
+for(mode=0;mode<3;mode++){
+ home();ok(!/tone8|audio9\(\)|playRoom22|player22\(\)|mixer13\(\)/.test(root.innerHTML)&&root.innerHTML.includes('id="snd"'),'cover')
+ const before=onAir
+ for(let v of [1,0]){
+ setup22();setting22('color',v);const h=dlg22.innerHTML
+ ok(h.includes('color-22-'+v+'" aria-pressed="true')&&h.includes('player22()')&&h.includes('mixer13()'),'settings')
+ ok(+JSON.parse(localStorage.getItem(key)).color===v&&before===onAir,'persist')
+ dlg22.close();n++
+ }
+ s.doors60={};for(let k=0;k<7;k++)for(let j of loves17[k]){s.door55={k,id:'E'+j,scene:0};saveDoor60()}
+ ok(Object.keys(s.doors60).length===10,'separate')
+ ok((doors60(0,'E1',-1).match(/class="letter54 door55"/g)||[]).length===1,'one invite')
+}return n
+}))})
 
 ;(async()=>{
  const args=process.argv.slice(2)

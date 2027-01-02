@@ -1,5 +1,11 @@
 # 夜明けの余白　更新履歴
 
+## 1.0 RC60　ふたりで決める朝
+
+- 原色、音樂鑑賞與試聽集中在設定。後日談按人、按結局記住未答的邀請，約會與家庭的選擇會在十日篇留下回音。中日互動小說和三語攻略同步。
+- 色調、音楽鑑賞、試聴は設定へ。返事を待つ誘いは相手と結末ごとに保存。寄り道や家の話が十日間に残ります。中日両版の小説と三言語の攻略も更新。
+- Artwork and audio previews now live in Settings. Pending invitations are saved by route and ending. Date and family choices carry into the story, with both novel editions and all three guides updated.
+
 ## 1.0 RC59　九時前の余白
 
 - 中日互動小說各補七則家庭回憶與第 31 章七張紙條。三語攻略分列無劇透提示和戀人分支，附章節直達。
