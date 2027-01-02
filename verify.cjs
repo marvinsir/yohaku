@@ -365,6 +365,15 @@ for(let k=0;k<7;k++)for(let j=1;j<=6;j++){
 }return n
 }))})
 
+cases['55']=async()=>run(async({p,e,click})=>{console.log(await e(()=>{const ok=(v,t)=>{if(!v)throw Error(t)};mode=0;let count=0
+for(mode=0;mode<3;mode++)for(let k=0;k<7;k++)for(let j=1;j<=6;j++)for(let scene=0;scene<4;scene++){
+ let id='E'+j,q={source:'album',ending:id,id:[110,110,120,130][scene]+k,hist:[{at:0,j:scene%2}],friend:!coupled17(k,id)},a=plan55(q)
+ ok(!!a===coupled17(k,id)&&!plan55({...q,source:'preview'}),'gate')
+ if(a){s.door55=a;ok(a.scene===scene&&door55(k,id,-1).includes('choose55(0)')&&!door55((k+1)%7,id,-1),'invitation')
+ for(let v of [0,1,2]){a.answer=v;ok(door55(k,id,-1).includes('choose55(3)'),'reply');count++}}
+}return count
+}))})
+
 ;(async()=>{
  const args=process.argv.slice(2)
  const selected=args.length?args:Object.keys(cases)

@@ -1,5 +1,11 @@
 # 夜明けの余白　更新履歴
 
+## 1.0 RC55　エレベーターを見送って
+
+- 愛宕的生日或紀念日、椿山莊與銀座散場後，戀人可以商量下一站。留宿、另約和回家都有下文，朋友線維持原來的距離。
+- 愛宕の誕生日と記念日、椿山荘や銀座の帰り道。恋人同士なら、帰るか、日を改めるか、泊まるかをふたりで決めます。
+- Birthday, anniversary and two bar dates now lead to a conversation between partners. Go home, make another date or stay together.
+
 ## 1.0 RC54　まだ開けていない封筒
 
 - 結局後先收到一封沒有篇名的邀約，讀完再來下一封。可以暫放、換一封，或主動開啟含劇透試讀。
