@@ -326,6 +326,19 @@ for(mode=0;mode<3;mode++)for(let k=0;k<7;k++){
 });console.log(out)
 })
 
+cases['52']=async()=>run(async({p,e,click})=>{console.log(await e(()=>{const ok=(v,t)=>{if(!v)throw Error(t)};mode=0;let hits=0
+for(mode=0;mode<3;mode++)for(let k=0;k<7;k++)for(let z of [3,6]){
+ const id=(z===3?140:160)+k,t=lookup16[id];ok(t.trigger==='d'+z&&hint51(t)===w(cue52(t))&&w(cue52(t).slice(3)), 'cue '+id)
+ if(document.querySelector('script')){
+ begin(k,false);let q=s.phone[k]={p:Array(z).fill(1),base:[...path],t:k===2?'bill':k===5?'film':'invite',j:0};daily()
+ let el=root.querySelector('.cue52')
+ ok(el&&el.innerText.includes(hint51(lookup16[id])),'no cue '+id)
+ el.querySelectorAll('button')[1].click();daily();ok(!root.querySelector('.cue52')&&q.invites22[id]==='later','later')
+ openMessages10(true);replyInvite22(id,'go');ok(live16.id===id,'jump');exit16(false);ok(q.p.length===z,'calendar')}
+ hits++
+}return hits
+}))})
+
 ;(async()=>{
  const args=process.argv.slice(2)
  const selected=args.length?args:Object.keys(cases)

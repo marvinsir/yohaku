@@ -1,27 +1,27 @@
 # 夜明けの余白　｜　遊戲手冊
 
-[線上遊玩 ・ 本編を遊ぶ](https://marvinsir.github.io/yohaku/?v=51)　｜　[Play in your browser](https://marvinsir.github.io/yohaku/?v=51)　｜　[七人側寫 ・ 七人の横顔](https://marvinsir.github.io/yohaku/people/)　｜　[離線版 ZIP](https://github.com/marvinsir/yohaku/archive/refs/heads/main.zip)
+[線上遊玩 ・ 本編を遊ぶ](https://marvinsir.github.io/yohaku/?v=52)　｜　[Play in your browser](https://marvinsir.github.io/yohaku/?v=52)　｜　[七人側寫 ・ 七人の横顔](https://marvinsir.github.io/yohaku/people/)　｜　[離線版 ZIP](https://github.com/marvinsir/yohaku/archive/refs/heads/main.zip)
 
-**1.0 RC51「約束の日付」**　｜　[更新履歷 ・ 更新履歴 ・ Release notes](https://github.com/marvinsir/yohaku/blob/main/CHANGELOG.md)
+**1.0 RC52「袖を引く」**　｜　[更新履歷 ・ 更新履歴 ・ Release notes](https://github.com/marvinsir/yohaku/blob/main/CHANGELOG.md)
 
 <!-- release-summary -->
-校正 22 個約會送達日，逾期的邀請留在手機，未赴約先保留目的地。
+七個人的第三天和第五天多了十四個可以回應的小動作。暫時不接話，訊息還在。
 
-お誘い22件の届く日を修正。過ぎた日はトークから振り返れます。行き先は会ってからのお楽しみ。
+三日目と五日目、七人それぞれの小さな合図。今は見送っても、トークに残ります。
 
-Corrected 22 invitation dates. Older messages stay on the phone and new invitations keep their destinations a surprise.
+Fourteen cues in the scene itself, with the option to come back through messages.
 <!-- /release-summary -->
 
 ### 九點以前　／　九時になる前に
 
-[繁體中文・第 5 章](https://marvinsir.github.io/yohaku/novel/zh/?v=51&ch=5)　｜　[日本語・第五章](https://marvinsir.github.io/yohaku/novel/ja/?v=51&ch=5)　｜　[攻略から選ぶ・依人物選讀](https://marvinsir.github.io/yohaku/guide/?v=51)
+[繁體中文・第 5 章](https://marvinsir.github.io/yohaku/novel/zh/?v=52&ch=5)　｜　[日本語・第五章](https://marvinsir.github.io/yohaku/novel/ja/?v=52&ch=5)　｜　[攻略から選ぶ・依人物選讀](https://marvinsir.github.io/yohaku/guide/?v=52)
 
 - 從沖印店的「我」回望這些年。點七人的章首肖像看她換個表情，點右上角放大。回顧相簿會留下讀過的 34 幅章首圖和 22 幅章中插圖。翻到背面，能讀當時的那句話。
 - 七段「兩個人的夜晚」預設收起，跳過也能完整閱讀。私密插圖不收進相簿。Aa 可選純文字，分開調整音效與環境聲。中日文各自記住進度，遊戲存檔維持獨立。
 - 七人の扉絵に触れると表情が変わります。思い出のアルバムには扉絵34点と挿絵22点。裏返せば、その場面の一節を読み返せます。「ふたりの夜」は、開いたときだけ挿絵と文章が現れます。アルバムには残りません。Aa で本文のみの表示や音量の調整ができます。
 - Tap a portrait or turn over a print. The two editions track reading progress separately. All seven private vignettes are optional and stay out of the album. Game saves and endings are independent. For offline reading, extract the full repository and keep the folders together.
 
-[攻略・遊び方・Walkthrough](https://marvinsir.github.io/yohaku/guide/?v=51)　｜　[互動長篇《九點以前》](https://marvinsir.github.io/yohaku/novel/zh/?v=51)　｜　[長編小説『九時になる前に』](https://marvinsir.github.io/yohaku/novel/ja/?v=51)
+[攻略・遊び方・Walkthrough](https://marvinsir.github.io/yohaku/guide/?v=52)　｜　[互動長篇《九點以前》](https://marvinsir.github.io/yohaku/novel/zh/?v=52)　｜　[長編小説『九時になる前に』](https://marvinsir.github.io/yohaku/novel/ja/?v=52)
 
 有一張送貨單，她的簽名一圈兜進了你的經手人欄。千景的故事裡藏著一篇獨立番外。七條主線也添了些下班後的談話。想查原來的報導，到「手帳與結局」打開「沖印店的剪報簿」。其中兩篇涉及死亡的短篇可以略過。
 
