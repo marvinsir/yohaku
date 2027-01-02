@@ -1,5 +1,11 @@
 # 夜明けの余白　更新履歴
 
+## 1.0 RC67　午前十一時の窓
+
+- 千景陪なつ核對住房文件，也讓她在真正要睡覺的時候看房。
+- 千景となつが書類と、実際に眠る時間の部屋を確かめます。
+- Chikage and Natsu check paperwork and the room at the hour Natsu sleeps.
+
 ## 1.0 RC66　七着で一枚
 
 - 千景把第一批修改生意帶給美緒。拒絕拍攝後，仍可量衣交件。
