@@ -661,6 +661,9 @@ for(mode=0;mode<3;mode++)for(let direction of [1,-1]){
 }return count70}
 }))})
 
+cases['71']=async()=>run(async({p,e,click})=>{console.log(await e(()=>{const ok=(v,t)=>{if(!v)throw Error(t)};mode=0;home();ok(edition71==='七つの灯'&&root.innerHTML.includes('夜明けの余白'),'cover');return 'cover'
+}))})
+
 ;(async()=>{
  const args=process.argv.slice(2)
  const selected=args.length?args:Object.keys(cases)
