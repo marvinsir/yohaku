@@ -676,6 +676,9 @@ cases['74']=async()=>run(async({p,e,click})=>{console.log(await e(()=>{const ok=
 cases['75']=async()=>run(async({p,e,click})=>{console.log(await e(()=>{const ok=(v,t)=>{if(!v)throw Error(t)};mode=0;let n=0,a=walk15;for(let p=0;p<8;p++)for(let band=0;band<4;band++){let t={p,band,id:7,x:.2,y:.5,lens:1};Object.assign(a,t,{shots:[t,{...t,roof:true},{...t,band:(band+1)%4},{...t,ring:true}]});let j=JSON.stringify(a);ok(prints75().length===1&&previous75().includes('50 mm')&&JSON.stringify(a)===j,'frames');ok(matching42(a)===t,'dupe');n++}return n
 }))})
 
+cases['76']=async()=>run(async({p,e,click})=>{console.log(await e(()=>{const ok=(v,t)=>{if(!v)throw Error(t)};mode=0;let n=0;for(mode=0;mode<3;mode++)for(let k=0;k<7;k++){let t=trips16.find(x=>x.k===k&&/^d/.test(x.trigger)),id=t.n,b={at:1,source:'main',id},q={paused45:{[id]:b}};ok(resume76(q,t).includes('02 /'),'at');b.at=999;ok(!resume76(q,t),'corrupt');b.at=1;b.source='preview';ok(!resume76(q,t),'preview');n++}return n
+}))})
+
 ;(async()=>{
  const args=process.argv.slice(2)
  const selected=args.length?args:Object.keys(cases)

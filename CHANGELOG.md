@@ -1,5 +1,11 @@
 # 夜明けの余白　更新履歴
 
+## 1.0 RC76　言いかけたこと
+
+- 暫停的約會在 LINE 顯示實際頁數與繼續提示。婉拒已讀到一半的邀請時，可先取消，保住書籤。
+- 中断したデートはLINEで残りの位置を確認。途中の誘いを断る前に、もう一度選べます。
+- LINE shows your place in a paused date. Confirm before discarding an outing in progress.
+
 ## 1.0 RC75　同じ路地
 
 - 到過的街角會先亮出同時段的舊照片。能在原地翻看，再決定是否拍新的一張，人物相遇不受影響。
