@@ -1,5 +1,11 @@
 # 夜明けの余白　更新履歴
 
+## 1.0 RC61　現像を待つあいだ
+
+- 相簿增加「另一卷底片」。讀過的結局可接回新故事，先讀哪個人都行。原有存檔和結局仍在。
+- アルバムに「もう一本のフィルム」を追加。読む順番を問わず、これまでの結末からも入れます。
+- Another Roll connects saved endings in either reading order. Existing slots and original endings stay intact.
+
 ## 1.0 RC60　ふたりで決める朝
 
 - 原色、音樂鑑賞與試聽集中在設定。後日談按人、按結局記住未答的邀請，約會與家庭的選擇會在十日篇留下回音。中日互動小說和三語攻略同步。

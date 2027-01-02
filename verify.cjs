@@ -466,6 +466,15 @@ for(mode=0;mode<3;mode++){
 }return n
 }))})
 
+cases['61']=async()=>run(async({p,e,click})=>{console.log(await e(()=>{const ok=(v,t)=>{if(!v)throw Error(t)};mode=0;let saved=JSON.stringify([s.slot10,s.fin,s.phone]);delete s.roll61
+ok(Object.keys(ledger61()).length===0,'old');s.seen=R.map(()=>['E1'])
+for(let k=0;k<7;k++)ok(can61(k),'link')
+ok(!can61(0,'E5')&&!can61(1,'E4'),'sensitive')
+s.seen[0].push('E5');s.lastEnd17={0:'E5'};ok(!can61(0)&&!entry61(0,'E5'),'not alive')
+s.roll61={v:1,notes:{0:{pick:4,done:true}}};ok(!mark61(0),'invalid')
+ok(saved===JSON.stringify([s.slot10,s.fin,s.phone]),'save');return 7
+}))})
+
 ;(async()=>{
  const args=process.argv.slice(2)
  const selected=args.length?args:Object.keys(cases)
