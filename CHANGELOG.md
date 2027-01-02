@@ -1,5 +1,11 @@
 # 夜明けの余白　更新履歴
 
+## 1.0 RC65　振り込まれた額
+
+- 律子陪美緒核對海外招募的承諾和扣款。當事人可以拒絕重述遭遇。
+- 海外求人の「手配済み」を律子と美緒が読み直す。体験を語らない自由も残しました。
+- Ritsuko and Mio examine a recruitment offer. A returnee can keep her experience private.
+
 ## 1.0 RC64　半日分の切符
 
 - 真帆把一句話捎給律子。陪診的時間牽動兩筆預約和全家的輪班。

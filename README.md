@@ -1,22 +1,22 @@
 # 夜明けの余白　｜　Yohaku
 
-**[線上遊玩 ・ ブラウザで遊ぶ ・ Play](https://marvinsir.github.io/yohaku/?v=64)**　｜　[人物介紹書 ・ 七人の横顔](https://marvinsir.github.io/yohaku/people/)　｜　[攻略手冊・遊び方](wiki/Home.md)　｜　[下載離線版 ・ オフライン版 ・ Offline ZIP](https://github.com/marvinsir/yohaku/archive/refs/heads/main.zip)
+**[線上遊玩 ・ ブラウザで遊ぶ ・ Play](https://marvinsir.github.io/yohaku/?v=65)**　｜　[人物介紹書 ・ 七人の横顔](https://marvinsir.github.io/yohaku/people/)　｜　[攻略手冊・遊び方](wiki/Home.md)　｜　[下載離線版 ・ オフライン版 ・ Offline ZIP](https://github.com/marvinsir/yohaku/archive/refs/heads/main.zip)
 
 [繁體中文](#zh-hant)　｜　[日本語](#ja)　｜　[English](#en)　｜　[小說・小説・Stories](#seven-rolls)
 
-**1.0 RC64「半日分の切符」**　｜　[更新履歷 ・ 更新履歴 ・ Release notes](CHANGELOG.md)
+**1.0 RC65「振り込まれた額」**　｜　[更新履歷 ・ 更新履歴 ・ Release notes](CHANGELOG.md)
 
 <!-- release-summary -->
-真帆把一句話捎給律子。陪診的時間牽動兩筆預約和全家的輪班。
+律子陪美緒核對海外招募的承諾和扣款。當事人可以拒絕重述遭遇。
 
-真帆から律子への伝言。付き添いの半日を、家族の仕事と一緒に考えます。
+海外求人の「手配済み」を律子と美緒が読み直す。体験を語らない自由も残しました。
 
-Maho’s message changes how Ritsuko’s family shares clinic visits and lost work.
+Ritsuko and Mio examine a recruitment offer. A returnee can keep her experience private.
 <!-- /release-summary -->
 
 **設定　／　設定　／　Settings**　畫面選「原色」或「雙色」。音樂鑑賞與環境音試聽也在這裡。色調、音楽鑑賞、試聴は設定へ。The quick mute switch stays on the top bar.
 
-[第 31 章　七張紙條](https://marvinsir.github.io/yohaku/novel/zh/?v=64&ch=31)　·　[第31章　七枚の紙片](https://marvinsir.github.io/yohaku/novel/ja/?v=64&ch=31)　·　[攻略・Hints](https://marvinsir.github.io/yohaku/guide/?v=64)
+[第 31 章　七張紙條](https://marvinsir.github.io/yohaku/novel/zh/?v=65&ch=31)　·　[第31章　七枚の紙片](https://marvinsir.github.io/yohaku/novel/ja/?v=65&ch=31)　·　[攻略・Hints](https://marvinsir.github.io/yohaku/guide/?v=65)
 
 中日版小說的七人資料頁各有一篇選讀的「兩張房卡」。它們是遊戲戀人線的另一種可能，並不改寫本篇年表。選擇完全隱藏後，入口也會收起。各人物のページで「カードキーは二枚」を読めます。本編とは別の、もしもの一夜です。
 
@@ -26,14 +26,14 @@ Maho’s message changes how Ritsuko’s family shares clinic visits and lost wo
 
 **下班以後　／　仕事のあとで**　七人與小優的八篇掌篇，在人物頁及第 2、8、13、17、20、24、27、30 章末。點開閱讀不會改變原來的選擇。各章末の掌編は、物語の選択とは別に読めます。Eight optional pieces are included in both editions.
 
-[繁體中文・第 5 章](https://marvinsir.github.io/yohaku/novel/zh/?v=64&ch=5)　｜　[日本語・第五章](https://marvinsir.github.io/yohaku/novel/ja/?v=64&ch=5)　｜　[攻略から選ぶ・依人物選讀](https://marvinsir.github.io/yohaku/guide/?v=64)
+[繁體中文・第 5 章](https://marvinsir.github.io/yohaku/novel/zh/?v=65&ch=5)　｜　[日本語・第五章](https://marvinsir.github.io/yohaku/novel/ja/?v=65&ch=5)　｜　[攻略から選ぶ・依人物選讀](https://marvinsir.github.io/yohaku/guide/?v=65)
 
 - 從沖印店的「我」回望這些年。點七人的章首肖像看她換個表情，點右上角放大。回顧相簿會留下讀過的 34 幅章首圖和 22 幅章中插圖。翻到背面，能讀當時的那句話。
 - 七段「兩個人的夜晚」預設收起，跳過也能完整閱讀。私密插圖不收進相簿。Aa 可選純文字，分開調整音效與環境聲。中日文各自記住進度，遊戲存檔維持獨立。
 - 七人の扉絵に触れると表情が変わります。思い出のアルバムには扉絵34点と挿絵22点。裏返せば、その場面の一節を読み返せます。「ふたりの夜」は、開いたときだけ挿絵と文章が現れます。アルバムには残りません。Aa で本文のみの表示や音量の調整ができます。
 - Tap a portrait or turn over a print. The two editions track reading progress separately. All seven private vignettes are optional and stay out of the album. Game saves and endings are independent. For offline reading, extract the full repository and keep the folders together.
 
-[攻略・遊び方・Walkthrough](https://marvinsir.github.io/yohaku/guide/?v=64)　｜　[互動長篇《九點以前》](https://marvinsir.github.io/yohaku/novel/zh/?v=64)　｜　[長編小説『九時になる前に』](https://marvinsir.github.io/yohaku/novel/ja/?v=64)
+[攻略・遊び方・Walkthrough](https://marvinsir.github.io/yohaku/guide/?v=65)　｜　[互動長篇《九點以前》](https://marvinsir.github.io/yohaku/novel/zh/?v=65)　｜　[長編小説『九時になる前に』](https://marvinsir.github.io/yohaku/novel/ja/?v=65)
 
 **聽聽看看**　送去黃金街的那袋照片，收件人只寫了「星期三」。初次走到一個地方，先讀一段沖印店的往事。再來時，街圖上的紅點會告訴你哪裡有新動靜。
 
@@ -73,7 +73,7 @@ https://github.com/user-attachments/assets/1603d666-91f9-4dcb-9da4-975e4f709a30
 
 ---
 
-[![夜明けの余白　七人群像](press/Yohaku-Ensemble.png)](https://marvinsir.github.io/yohaku/?v=64)
+[![夜明けの余白　七人群像](press/Yohaku-Ensemble.png)](https://marvinsir.github.io/yohaku/?v=65)
 
 <a name="zh-hant"></a>
 

@@ -538,6 +538,27 @@ for(mode=0;mode<3;mode++)for(let order of [[a,b],[b,a]])for(let pick of [0,1]){
 return hits
 }))})
 
+cases['65']=async()=>run(async({p,e,click})=>{console.log(await e(()=>{const ok=(v,t)=>{if(!v)throw Error(t)};mode=0;
+let hits=0,idx=3,[a,b]=pairs61[idx]
+for(mode=0;mode<3;mode++)for(let order of [[a,b],[b,a]])for(let pick of [0,1]){
+ s.seen=R.map(()=>[]);s.lastEnd17={};delete s.roll61
+ s.seen[order[0]]=['E1'];ok(!both61(idx)&&!write61(idx,pick,true),'single')
+ s.seen[order[1]]=['E1'];ok(both61(idx),'both')
+ const before=JSON.stringify([s.seen,s.fin,s.slot10])
+ open61(a);read61(idx);choose61(idx,pick)
+ ok(mark61(idx)?.pick===pick&&!mark61(idx).done,'pause')
+ s.roll61=JSON.parse(localStorage.getItem(key)).roll61
+ finish61(idx);let d=links61[idx],html=body61(idx,2)
+ ok(html.includes(esc(w(d.after[pick])))&&!html.includes(esc(w(d.after[1-pick])))&&html.includes(d.pub),'turn')
+ i=b;let q=s.phone[b]={p:Array(13).fill(0),base:['invite'],t:b===2?'bill':b===5?'film':'invite',j:0}
+ ok(model(b,q).x.includes(w(d.echo[pick])),'echo')
+ write61(idx,1-pick,true);ok(!model(b,q).x.includes(w(d.echo[pick]))&&before===JSON.stringify([s.seen,s.fin,s.slot10]),'replace')
+ hits++
+}
+
+return hits
+}))})
+
 ;(async()=>{
  const args=process.argv.slice(2)
  const selected=args.length?args:Object.keys(cases)
