@@ -1,5 +1,11 @@
 # 夜明けの余白　更新履歴
 
+## 1.0 RC56　カードキーは二枚
+
+- 七段飯店夜話可分別展開。闔上這一夜也讀得到隔天早晨，重讀從收起狀態開始。另保留原有的兩晚故事。
+- 七人それぞれのホテルの夜。夜の描写を開かずに翌朝まで読めます。従来の二つの夜も別に残しました。
+- Seven optional hotel scenes with individual mornings. The two existing overnight stories are kept separate.
+
 ## 1.0 RC55　エレベーターを見送って
 
 - 愛宕的生日或紀念日、椿山莊與銀座散場後，戀人可以商量下一站。留宿、另約和回家都有下文，朋友線維持原來的距離。

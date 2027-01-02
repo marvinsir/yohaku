@@ -374,6 +374,15 @@ for(mode=0;mode<3;mode++)for(let k=0;k<7;k++)for(let j=1;j<=6;j++)for(let scene=
 }return count
 }))})
 
+cases['56']=async()=>run(async({p,e,click})=>{console.log(await e(()=>{const ok=(v,t)=>{if(!v)throw Error(t)};mode=0;let n=0
+for(mode=0;mode<3;mode++)for(let k=0;k<7;k++){
+ const id='E'+loves17[k][0],a={k,id,answer:0};s.stays56={[k+'_'+id]:a}
+ let r=shelf56(k,id,-1),y=r.indexOf('</details>')
+ ok(y>0&&!/<details[^>]* open/.test(r)&&r.slice(y).includes(esc(bed56[k][mode*3+2])),'morning '+k)
+ ok(!shelf56((k+1)%7,id,-1),'cross');for(let j of [1,2]){a.answer=j;ok(!shelf56(k,id,-1)&&!result55(a).includes('room56'),'skip')};n++
+}return n
+}))})
+
 ;(async()=>{
  const args=process.argv.slice(2)
  const selected=args.length?args:Object.keys(cases)

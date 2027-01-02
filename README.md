@@ -1,17 +1,17 @@
 # 夜明けの余白　｜　Yohaku
 
-**[線上遊玩 ・ ブラウザで遊ぶ ・ Play](https://marvinsir.github.io/yohaku/?v=55)**　｜　[人物介紹書 ・ 七人の横顔](https://marvinsir.github.io/yohaku/people/)　｜　[攻略手冊・遊び方](wiki/Home.md)　｜　[下載離線版 ・ オフライン版 ・ Offline ZIP](https://github.com/marvinsir/yohaku/archive/refs/heads/main.zip)
+**[線上遊玩 ・ ブラウザで遊ぶ ・ Play](https://marvinsir.github.io/yohaku/?v=56)**　｜　[人物介紹書 ・ 七人の横顔](https://marvinsir.github.io/yohaku/people/)　｜　[攻略手冊・遊び方](wiki/Home.md)　｜　[下載離線版 ・ オフライン版 ・ Offline ZIP](https://github.com/marvinsir/yohaku/archive/refs/heads/main.zip)
 
 [繁體中文](#zh-hant)　｜　[日本語](#ja)　｜　[English](#en)　｜　[小說・小説・Stories](#seven-rolls)
 
-**1.0 RC55「エレベーターを見送って」**　｜　[更新履歷 ・ 更新履歴 ・ Release notes](CHANGELOG.md)
+**1.0 RC56「カードキーは二枚」**　｜　[更新履歷 ・ 更新履歴 ・ Release notes](CHANGELOG.md)
 
 <!-- release-summary -->
-愛宕的生日或紀念日、椿山莊與銀座散場後，戀人可以商量下一站。留宿、另約和回家都有下文，朋友線維持原來的距離。
+七段飯店夜話可分別展開。闔上這一夜也讀得到隔天早晨，重讀從收起狀態開始。另保留原有的兩晚故事。
 
-愛宕の誕生日と記念日、椿山荘や銀座の帰り道。恋人同士なら、帰るか、日を改めるか、泊まるかをふたりで決めます。
+七人それぞれのホテルの夜。夜の描写を開かずに翌朝まで読めます。従来の二つの夜も別に残しました。
 
-Birthday, anniversary and two bar dates now lead to a conversation between partners. Go home, make another date or stay together.
+Seven optional hotel scenes with individual mornings. The two existing overnight stories are kept separate.
 <!-- /release-summary -->
 
 [RC43–50 驗收紀錄・テスト記録・Regression checks](TESTING.md)
@@ -20,14 +20,14 @@ Birthday, anniversary and two bar dates now lead to a conversation between partn
 
 **下班以後　／　仕事のあとで**　七人與小優的八篇掌篇，在人物頁及第 2、8、13、17、20、24、27、30 章末。點開閱讀不會改變原來的選擇。各章末の掌編は、物語の選択とは別に読めます。Eight optional pieces are included in both editions.
 
-[繁體中文・第 5 章](https://marvinsir.github.io/yohaku/novel/zh/?v=55&ch=5)　｜　[日本語・第五章](https://marvinsir.github.io/yohaku/novel/ja/?v=55&ch=5)　｜　[攻略から選ぶ・依人物選讀](https://marvinsir.github.io/yohaku/guide/?v=55)
+[繁體中文・第 5 章](https://marvinsir.github.io/yohaku/novel/zh/?v=56&ch=5)　｜　[日本語・第五章](https://marvinsir.github.io/yohaku/novel/ja/?v=56&ch=5)　｜　[攻略から選ぶ・依人物選讀](https://marvinsir.github.io/yohaku/guide/?v=56)
 
 - 從沖印店的「我」回望這些年。點七人的章首肖像看她換個表情，點右上角放大。回顧相簿會留下讀過的 34 幅章首圖和 22 幅章中插圖。翻到背面，能讀當時的那句話。
 - 七段「兩個人的夜晚」預設收起，跳過也能完整閱讀。私密插圖不收進相簿。Aa 可選純文字，分開調整音效與環境聲。中日文各自記住進度，遊戲存檔維持獨立。
 - 七人の扉絵に触れると表情が変わります。思い出のアルバムには扉絵34点と挿絵22点。裏返せば、その場面の一節を読み返せます。「ふたりの夜」は、開いたときだけ挿絵と文章が現れます。アルバムには残りません。Aa で本文のみの表示や音量の調整ができます。
 - Tap a portrait or turn over a print. The two editions track reading progress separately. All seven private vignettes are optional and stay out of the album. Game saves and endings are independent. For offline reading, extract the full repository and keep the folders together.
 
-[攻略・遊び方・Walkthrough](https://marvinsir.github.io/yohaku/guide/?v=55)　｜　[互動長篇《九點以前》](https://marvinsir.github.io/yohaku/novel/zh/?v=55)　｜　[長編小説『九時になる前に』](https://marvinsir.github.io/yohaku/novel/ja/?v=55)
+[攻略・遊び方・Walkthrough](https://marvinsir.github.io/yohaku/guide/?v=56)　｜　[互動長篇《九點以前》](https://marvinsir.github.io/yohaku/novel/zh/?v=56)　｜　[長編小説『九時になる前に』](https://marvinsir.github.io/yohaku/novel/ja/?v=56)
 
 **聽聽看看**　送去黃金街的那袋照片，收件人只寫了「星期三」。初次走到一個地方，先讀一段沖印店的往事。再來時，街圖上的紅點會告訴你哪裡有新動靜。
 
@@ -67,7 +67,7 @@ https://github.com/user-attachments/assets/1603d666-91f9-4dcb-9da4-975e4f709a30
 
 ---
 
-[![夜明けの余白　七人群像](press/Yohaku-Ensemble.png)](https://marvinsir.github.io/yohaku/?v=55)
+[![夜明けの余白　七人群像](press/Yohaku-Ensemble.png)](https://marvinsir.github.io/yohaku/?v=56)
 
 <a name="zh-hant"></a>
 
