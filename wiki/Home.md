@@ -1,18 +1,18 @@
 # 夜明けの余白　｜　遊戲手冊
 
-[線上遊玩 ・ 本編を遊ぶ](https://marvinsir.github.io/yohaku/?v=29)　｜　[Play in your browser](https://marvinsir.github.io/yohaku/?v=29)　｜　[七人側寫 ・ 七人の横顔](https://marvinsir.github.io/yohaku/people/)　｜　[離線版 ZIP](https://github.com/marvinsir/yohaku/archive/refs/heads/main.zip)
+[線上遊玩 ・ 本編を遊ぶ](https://marvinsir.github.io/yohaku/?v=30)　｜　[Play in your browser](https://marvinsir.github.io/yohaku/?v=30)　｜　[七人側寫 ・ 七人の横顔](https://marvinsir.github.io/yohaku/people/)　｜　[離線版 ZIP](https://github.com/marvinsir/yohaku/archive/refs/heads/main.zip)
 
-**1.0 RC29「続きのしるし」**　｜　[更新履歷 ・ 更新履歴 ・ Release notes](https://github.com/marvinsir/yohaku/blob/main/CHANGELOG.md)
+**1.0 RC30「あの日の続き」**　｜　[更新履歷 ・ 更新履歴 ・ Release notes](https://github.com/marvinsir/yohaku/blob/main/CHANGELOG.md)
 
 <!-- release-summary -->
-攻略的 42 條走法可以分開勾選、退回和接續，劇透仍預設收起。七人各有提示告訴你十日篇結束後要看哪一行。四枚書籤顯示天數、赴約或本幕頁碼，舊的遊戲存檔不必轉換。
+首頁標明上次停在街頭、約會或故事的哪一頁。初訪介紹可直接收起，選項藏在下方時才顯示「看選項」。從「回讀本幕」或「約會日曆」翻到她的攻略和小說。小優的名片讀到最後，也能翻到她在小說裡的那一頁。
 
-攻略に、七人それぞれの十日間から本編へ戻る目印を追加。四十二通りの道順に別々にチェックをつけられます。結末は開くまで伏せたまま。セーブ欄には日数や待ち合わせ、場面のページ数を表示します。
+タイトルに前回の場所や日付を表示。初めての街の説明は閉じられます。選択肢が画面の下に隠れたときは「選択肢へ」で移動。「読み返す」と「日付」から、その人の攻略と小説へ。優ちゃんの名刺の最後にも小説への入口があります。
 
-Mark, resume or reset any of 42 walkthroughs without changing game saves. Seven hints point past the ten days. Endings stay collapsed. Four save slots now show day, meeting or scene progress.
+Resume from a place, date or page. Close first-visit notes or jump to choices below the fold. Transcript (Log on small screens) and Dates now link to her guide and novel. The last page of Yū’s hidden story also leads to her passage.
 <!-- /release-summary -->
 
-[攻略・遊び方・Walkthrough](https://marvinsir.github.io/yohaku/guide/?v=29)　｜　[互動長篇《九點以前》](https://marvinsir.github.io/yohaku/novel/zh/)　｜　[長編小説『九時になる前に』](https://marvinsir.github.io/yohaku/novel/ja/)
+[攻略・遊び方・Walkthrough](https://marvinsir.github.io/yohaku/guide/?v=30)　｜　[互動長篇《九點以前》](https://marvinsir.github.io/yohaku/novel/zh/?v=30)　｜　[長編小説『九時になる前に』](https://marvinsir.github.io/yohaku/novel/ja/?v=30)
 
 有一張送貨單，她的簽名一圈兜進了你的經手人欄。千景的故事裡藏著一篇獨立番外。七條主線也添了些下班後的談話。想查原來的報導，到「手帳與結局」打開「沖印店的剪報簿」。其中兩篇涉及死亡的短篇可以略過。
 
@@ -46,7 +46,7 @@ On your first visit, the location notes open automatically. On a return visit, a
 
 Take a street photo, return to the map and select “Find someone”. Take a second picture. Choose “Lower the camera and turn”, reply, then select “Remember this moment”, “Follow the note” and “Look for a familiar face”. For dates, play through the ten days. On LINE select “Go now” or “Save for later”. Declining asks for confirmation.
 
-At key moments, make a tentative choice to see what the photographer is thinking. Select **Go ahead** to continue or **Think again** to return to your options. Esc also takes you back. The game includes seven routes and 42 endings. RC20 adds 21 optional notebook entries to the English game.
+At key moments, make a tentative choice to see what the photographer is thinking. Select **Go ahead** to continue or **Think again** to return to your options. Esc also takes you back. The game includes seven routes and 42 endings. The English game includes 21 optional notebook entries.
 
 [東京約會示意圖 ・ 東京散歩](https://marvinsir.github.io/yohaku/book/Yohaku-Tokyo-Map-RC17.html)　｜　[音樂室 ・ 音楽室](https://marvinsir.github.io/yohaku/book/Yohaku-RC17-Music.html)　／　[宣傳海報 ・ ポスター](https://github.com/marvinsir/yohaku/tree/main/press)
 

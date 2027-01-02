@@ -602,6 +602,13 @@ body:has(.novels23[open]){overflow:hidden}
 .novels23 summary{padding-block:18px}.novels23 .toc23{border-top:2px solid;margin:1em 0}
 .novels23 .toc23 button{display:grid;grid-template-columns:1.8em 6em 1fr;align-items:center;width:100%;padding-block:14px;border-bottom:1px solid;text-align:left}
 .novels23 em{font-style:normal;font-size:.9em}
+#page .resume30:not(.welcome23){font:15px/1.55 system-ui,sans-serif;padding:6px 9px;border-inline-start:3px solid currentColor;margin:8px 0 2px;overflow-wrap:anywhere;background:rgba(153,124,73,.08)}
+#page .folio11 .action8 button.jump30{min-width:0;border-bottom:1px solid currentColor;padding:5px 6px;color:inherit;white-space:nowrap;font-weight:600}
+@media (max-width:439px){#page .folio11 .tools10 button{flex:1 0 auto;min-width:39px;padding-inline:2px}#page .folio11 .tools10 button+button{border-inline-start:1px dotted #938f7c}}
+#page button.jump30[hidden]{display:none!important}
+#page details.around18 footer .back30{margin-inline-end:auto;font-weight:600}
+#modal10 nav.related30{position:static;display:flex;flex-wrap:wrap;padding:9px 0 12px;margin:0;border-bottom:1px solid #99855d;gap:6px;justify-content:flex-start}
+#modal10 nav.related30 a,.yuNovel30 a{display:inline-block;color:inherit;text-underline-offset:4px;font:16px/1.45 system-ui,sans-serif;padding:8px 6px;min-height:42px}
 #page button.readNovel23{display:block;width:100%;border-block:1px solid #817d6d;padding:10px 4px;font-size:16px;text-align:center;margin:4px 0}
 @media(max-width:480px){.novels23 .toc23 button{grid-template-columns:1.8em auto}.novels23 em{grid-column:2}.novels23 nav{font-size:14px}.novels23{padding-inline:14px}}
 
@@ -861,7 +868,7 @@ home=function(){
  intro9=-1;index8=false;live8=null;test8=false
  let k=s.last9;if(!s.runs[k])k=R.findIndex((r,n)=>s.runs[n])
  let has=k>=0
- set9('<article class="cover9"><div class="hero"></div><div class="time9">12.31　 /　23:47　　 SHINJUKU</div><h1>夜明けの余白</h1><p>'+U('今晚是酒吧最後一晚營業。七卷底片，每卷的最後一張，拍的都是同一把空椅子。','今夜で店を閉める。七本のフィルムの最後に、同じ空っぽの椅子が写っていた。','The bar closes for good tonight. Seven rolls of film, each ending on the same empty chair.')+'</p><div class="start9"><button class="act8" onclick="'+(has?'begin('+k+',true)':'enter9(0)')+'">'+(has?U('繼續　','続きから　','Continue · ')+who7(k):U('開始故事','はじめる','Start story'))+'　▶</button>'+button(U('選擇七人故事','七人から選ぶ','Choose a story'),'rolls9()')+'</div><nav>'+button(U('重讀序幕','プロローグ','Prologue'),'enter9(0)')+button(U('分鏡回想','場面回想','Replay scenes'),'intro9=-1;reel8()')+button(U('手帳與結局','手帳・結末','Journal & endings'),'books9()')+'</nav>'+(done()===7?row(button(U('終章　／　第八把椅子','終章へ','Epilogue'),'mode?lend():last()')):'')+'<details><summary>'+U('玩法、顯示與聲音','遊び方・設定','Controls & settings')+'</summary>'+ps(U('點圖或台詞往下讀。「打量」可以留心她的神情和習慣，相處久了會多看出一些事。出現選項時，選一句想說的話。每卷各有十天可以相約，錯過可回到前一天。讀完七人的故事各一次，開啟終章。','絵か台詞をタップして進めます。「見つめる」で、少しずつ彼女の癖に気づきます。選択肢が出たら、言いたい言葉を選んでください。各人物の十日間は巻き戻せます。七人それぞれの結末を一つずつ読むと終章が開きます。','Choose Observe to notice new details as you grow closer. Tap the picture or dialogue to advance, then choose a reply. You can revisit days on each ten-day calendar. Reach one ending per person to unlock the epilogue.'))+'<nav><button id="tone8" onclick="s.color=!s.color;tone8()">'+(s.color?U('切換雙色','二色','Two inks'):U('切換原色','原色','Full color'))+'</button>'+button(U('調整與試聽','音量・試聴','Volume & sound check'),'audio9()')+button(U('關於作品','作品情報','About'),'info10()')+'</nav></details><small class="caption9">'+U('成年角色。涉及脅迫、失蹤與死亡。親密片段可跳過。','登場人物は全員成人。強要、失踪、死の描写あり。親密な場面は選択制。一部抄訳。','Adult cast. Coercion, disappearances and death. Optional intimacy. Some scenes are abridged.')+'</small><small class="caption9">'+(can?U('進度自動保存在此瀏覽器','このブラウザに自動保存','Auto-saves in this browser'):U('此視窗無法存檔，請保持頁面開啟','保存できません。画面を閉じないでください','Session only. Keep this tab open.'))+'　/　1.0 RC29</small></article>')
+ set9('<article class="cover9"><div class="hero"></div><div class="time9">12.31　 /　23:47　　 SHINJUKU</div><h1>夜明けの余白</h1><p>'+U('今晚是酒吧最後一晚營業。七卷底片，每卷的最後一張，拍的都是同一把空椅子。','今夜で店を閉める。七本のフィルムの最後に、同じ空っぽの椅子が写っていた。','The bar closes for good tonight. Seven rolls of film, each ending on the same empty chair.')+'</p><div class="start9"><button class="act8" onclick="'+(has?'begin('+k+',true)':'enter9(0)')+'">'+(has?U('繼續　','続きから　','Continue · ')+who7(k):U('開始故事','はじめる','Start story'))+'　▶</button>'+button(U('選擇七人故事','七人から選ぶ','Choose a story'),'rolls9()')+'</div><nav>'+button(U('重讀序幕','プロローグ','Prologue'),'enter9(0)')+button(U('分鏡回想','場面回想','Replay scenes'),'intro9=-1;reel8()')+button(U('手帳與結局','手帳・結末','Journal & endings'),'books9()')+'</nav>'+(done()===7?row(button(U('終章　／　第八把椅子','終章へ','Epilogue'),'mode?lend():last()')):'')+'<details><summary>'+U('玩法、顯示與聲音','遊び方・設定','Controls & settings')+'</summary>'+ps(U('點圖或台詞往下讀。「打量」可以留心她的神情和習慣，相處久了會多看出一些事。出現選項時，選一句想說的話。每卷各有十天可以相約，錯過可回到前一天。讀完七人的故事各一次，開啟終章。','絵か台詞をタップして進めます。「見つめる」で、少しずつ彼女の癖に気づきます。選択肢が出たら、言いたい言葉を選んでください。各人物の十日間は巻き戻せます。七人それぞれの結末を一つずつ読むと終章が開きます。','Choose Observe to notice new details as you grow closer. Tap the picture or dialogue to advance, then choose a reply. You can revisit days on each ten-day calendar. Reach one ending per person to unlock the epilogue.'))+'<nav><button id="tone8" onclick="s.color=!s.color;tone8()">'+(s.color?U('切換雙色','二色','Two inks'):U('切換原色','原色','Full color'))+'</button>'+button(U('調整與試聽','音量・試聴','Volume & sound check'),'audio9()')+button(U('關於作品','作品情報','About'),'info10()')+'</nav></details><small class="caption9">'+U('成年角色。涉及脅迫、失蹤與死亡。親密片段可跳過。','登場人物は全員成人。強要、失踪、死の描写あり。親密な場面は選択制。一部抄訳。','Adult cast. Coercion, disappearances and death. Optional intimacy. Some scenes are abridged.')+'</small><small class="caption9">'+(can?U('進度自動保存在此瀏覽器','このブラウザに自動保存','Auto-saves in this browser'):U('此視窗無法存檔，請保持頁面開啟','保存できません。画面を閉じないでください','Session only. Keep this tab open.'))+'　/　1.0 RC30</small></article>')
 }
 function audio9(){let b=document.getElementById('mix9');b.hidden=!b.hidden;document.getElementById('audition').open=true;window.scrollTo(0,0)}
 function books9(){intro9=-1;mode?lbook():journal();root.insertAdjacentHTML('beforeend',row(button(U('查看已收錄結局','結末を見る','Endings'),'mode?lbook():album()')))}
@@ -990,7 +997,7 @@ function opts10(id,n){
  let v=mode?L[mode-1][i][id].ops:n.opts.map(o=>o[1])
  return '<div class="choices">'+n.opts.map(([t,txt,c],j)=>eligible(c)?button(num(j+1)+(s.log[i+'-'+id+'-'+j]?'✓　':'')+(c==='+'?U('再訪　','再訪　','Replay · '):'')+esc(v[j]),"go('"+t+"',"+j+")"):'').join('')+'</div>'
 }
-function mark10(){s.marks[i]=[...path];s.box[i]=structuredClone(s.phone[i]||null);s.check10[i]=structuredClone({line:s.cursor10[i],mem:s.mem[i],take:s.take[i],song:s.song9});save();let t=document.getElementById('b10');if(t)t.innerText=can?'✓ '+U('已存','保存済み','Saved'):U('僅本次','一時保存','Session only')}
+function mark10(){s.marks[i]=[...path];s.box[i]=structuredClone(s.phone[i]||null);s.check10[i]=structuredClone({line:s.cursor10[i],mem:s.mem[i],take:s.take[i],song:s.song9});save();let t=document.getElementById('b10');if(t){t.removeAttribute('aria-label');t.removeAttribute('title')}if(t)t.innerText=can?'✓ '+U('已存','保存済み','Saved'):U('僅本次','一時保存','Session only')}
 let oldJump10=jump
 jump=function(k,src){reset10();s.last9=k;let b=s.check10[k]
  delete s.take[k];delete s.cursor10[k]
@@ -999,7 +1006,7 @@ jump=function(k,src){reset10();s.last9=k;let b=s.check10[k]
 function bar10(){return '<div class="tools10">'+button(U('回讀本幕','読み返す','Transcript'),'trans10()')+'<button id="b10" onclick="mark10()">'+U('夾書籤','しおり','Bookmark')+'</button>'+button(U('存讀檔','セーブ','Save / load'),'slots10()')+(s.phone[i]&&!s.phone[i].skip?button('▣ '+contact7(),'openMessages10()'):'')+'</div>'}
 function showDialog10(title,body){let win=document.getElementById('modal10');win.innerHTML='<nav><b>'+title+'</b>'+button('✕　'+U('返回','戻る','Close'),'document.getElementById(\'modal10\').close()')+'</nav>'+body;if(!win.open)win.showModal();win.scrollTop=0}
 function openMessages10(){showDialog10(contact7(),phonePanel(i).replace('<details','<details open'))}
-function trans10(){if(read10)showDialog10(label10(i,read10.id),ps(read10.seq.slice(0,read10.at+1).join('\n')))}
+function trans10(){if(read10)showDialog10(label10(i,read10.id),related30(i)+ps(read10.seq.slice(0,read10.at+1).join('\n')))}
 function position29(a){
  let q=a.phone,x=a.line,k=a.i,last=a.path.at(-1)
  if(q?.ring14?.open)return (q.ring14.call?'☎　':'LINE　')+stamp14[k]
@@ -1150,7 +1157,7 @@ const basePaintQuiz=paint8,baseEndQuiz=finish8
 paint8=function(){if(!test8.preview){s.quiz10=structuredClone(test8);s.runs[6]=path.slice();save()}basePaintQuiz()}
 finish8=function(){if(!test8.preview)delete s.quiz10;baseEndQuiz()}
 function info10(){
- showDialog10('夜明けの余白　／　1.0 RC29',card10(19)+'<p><a style="color:inherit" href="https://github.com/marvinsir/yohaku/blob/main/CHANGELOG.md" target="_blank" rel="noopener">'+U('版本更新','更新履歴','Release notes')+'</a></p>'+ps(U('故事、美術與程式由 Marvin 與 AI 協作製作。新宿的地名沿用現實，人物、店家情節與通信內容均為虛構。\n每卷都有六種結局。讀完一種後再從初遇開始，有些選項才會出現。\n進度和信件保存在目前的瀏覽器。搬動檔案、清除網站資料或切換瀏覽器可能無法讀回。','企画・制作　Marvin / AI 共同制作。実在の地名を使用していますが、登場人物や店での出来事、メッセージは創作です。\n各話の結末は六つ。一度読み終えると、次の周回で選べる言葉が増えます。\n進行状況や手紙はこのブラウザに保存されます。ファイルの移動、サイトデータの削除、別のブラウザの使用で読み込めなくなる場合があります。','Created by Marvin with AI assistance. The place names are real. The characters, events and messages are fictional.\nEach story has six endings. Read one to unlock additional choices when you start that story again.\nProgress and letters stay in this browser. Moving the file, clearing site data or changing browsers can make saves unavailable.')))
+ showDialog10('夜明けの余白　／　1.0 RC30',card10(19)+'<p><a style="color:inherit" href="https://github.com/marvinsir/yohaku/blob/main/CHANGELOG.md" target="_blank" rel="noopener">'+U('版本更新','更新履歴','Release notes')+'</a></p>'+ps(U('故事、美術與程式由 Marvin 與 AI 協作製作。新宿的地名沿用現實，人物、店家情節與通信內容均為虛構。\n每卷都有六種結局。讀完一種後再從初遇開始，有些選項才會出現。\n進度和信件保存在目前的瀏覽器。搬動檔案、清除網站資料或切換瀏覽器可能無法讀回。','企画・制作　Marvin / AI 共同制作。実在の地名を使用していますが、登場人物や店での出来事、メッセージは創作です。\n各話の結末は六つ。一度読み終えると、次の周回で選べる言葉が増えます。\n進行状況や手紙はこのブラウザに保存されます。ファイルの移動、サイトデータの削除、別のブラウザの使用で読み込めなくなる場合があります。','Created by Marvin with AI assistance. The place names are real. The characters, events and messages are fictional.\nEach story has six endings. Read one to unlock additional choices when you start that story again.\nProgress and letters stay in this browser. Moving the file, clearing site data or changing browsers can make saves unavailable.')))
 }
 const oldRewind10=rewind7
 rewind7=function(j){if(j<=6)delete s.days10[i];oldRewind10(j)}
@@ -1308,7 +1315,7 @@ function draw11(sound=false){
 function log11(){
  let x=live8,a=getSeq11(x)
  let words=[...x.trace,{z:x.z}].map(v=>words11(x,v.z)+(v.c!=null?'\n　› '+w(a[v.z].ask[v.c]):'')).join('\n')
- showDialog10(who7(x.k),ps(words))
+ showDialog10(who7(x.k),related30(x.k)+ps(words))
 }
 prev8=function(){
  if(!live8?.v11)return oldPrev11()
@@ -1390,7 +1397,7 @@ document.addEventListener('keydown',e=>{
 function datesPanel11(){
  let bar=root.querySelector('.track')
  if(!bar)return
- showDialog10(who7(i)+'　'+U('約會日曆','デートの記録','Dates'),'<p>'+U('選擇之前的日期，重新走一次。','前の日付を選ぶと、その日からやり直せます。','Choose an earlier date to play again from that day.')+'</p>'+bar.outerHTML)
+ showDialog10(who7(i)+'　'+U('約會日曆','デートの記録','Dates'),'<p>'+U('選擇之前的日期，重新走一次。','前の日付を選ぶと、その日からやり直せます。','Choose an earlier date to play again from that day.')+'</p>'+bar.outerHTML+related30(i))
  document.querySelector('#modal10 .track').addEventListener('click',e=>{if(e.target.closest('button'))document.getElementById('modal10').close()})
 }
 function dateText11(){
@@ -1567,6 +1574,17 @@ function display11(){
  f.append(shot,inner,dock)
  if(inner.querySelector('.choices,.clue10,.take,.after10'))f.classList.add('pick11')
  root.replaceChildren(f)
+ if(step30.watch){step30.watch.disconnect();step30.watch=null}
+ if(mode===2&&innerWidth<440){
+  const short={'◇ Observe':'Look','Transcript':'Log','Bookmark':'Mark','Save / load':'Saves','▣ Messages':'Phone'}
+  for(const b of tools.querySelectorAll('button')){
+   const original=b.textContent.trim(),label=short[original]
+   if(!label)continue
+   b.title=original;b.setAttribute('aria-label',original)
+   b.textContent=label
+  }
+ }
+ step30(f,inner,move)
  if(same)inner.scrollTop=oldTop
  oldKey11=key;readerPage11=inner
  inner.addEventListener('wheel',stop11,{passive:true});inner.addEventListener('touchmove',stop11,{passive:true})
@@ -5511,7 +5529,7 @@ home=function(){
  c.querySelector('.start9').insertAdjacentHTML('afterend','<div class="access22"><button id="playRoom22" onclick="player22()">'+musicIcon22+playerName22()+'</button><button id="preferences22" onclick="setup22()">'+gear22+settingName22()+'</button></div>')
  const nav=root.querySelector('.top9')
  if(nav){
-   nav.firstElementChild.innerHTML='<span class="edition22">1.0　RC29</span>'
+   nav.firstElementChild.innerHTML='<span class="edition22">1.0　RC30</span>'
    nav.querySelector('#snd')?.setAttribute('title',U('切換遊戲聲音','ゲーム音声の切り替え','Toggle game sound'))
  }
  let old=c.querySelector('details:not(.treat15) summary')
@@ -6446,7 +6464,13 @@ function mount(){
   (pa?'<small lang="ja">♪　'+esc(pa)+'</small>':'')+
   '<footer>'+(tale?'<button type="button" class="tale25">'+U('那條街的事','あの通りの話','Street story')+'　›</button>':'')+tools+'</footer></div>'
  wrap.open=same?opened:reveal
- if(anchor.matches('.meta8'))anchor.append(wrap)
+ if(anchor.matches('.meta8')){
+  anchor.append(wrap)
+  const back=document.createElement('button')
+  back.type='button';back.className='back30';back.textContent=U('回到故事','物語に戻る','Back to story')+' ↓'
+  wrap.querySelector('footer').prepend(back)
+  back.onclick=e=>{e.stopPropagation();wrap.querySelector('summary').click();root.querySelector('.text11')?.focus({preventScroll:true})}
+ }
  else if(street)anchor.parentElement.querySelector(':scope > .site15').after(wrap)
  else anchor.after(wrap)
  const mark=()=>{
@@ -6471,6 +6495,7 @@ function mount(){
   if(!wrap.isConnected||ref!==scene)return
   opened=wrap.open
   if(opened)mark()
+  if(wrap.dataset.jump30){delete wrap.dataset.jump30;return}
   if(root.querySelector('.folio11'))requestAnimationFrame(()=>align11(false))
  })
  if(tale)wrap.querySelector('.tale25').onclick=()=>{walk15.beat=0;street15('city')}
@@ -6581,8 +6606,8 @@ function intro(key){
  let t=thought(key)
  return t?'<p class="inner19" lang="'+['zh-Hant','ja','en'][mode]+'">'+esc(t)+'</p>':''
 }
-const scene28={"0":["客人把剛洗好的店員合照推回來。最靠門的女孩只剩半邊臉。小林挪了挪放大框。「底片上有她。我來？」","店の集合写真が戻ってきた。入口の子の顔が半分切れている。小林が枠をずらした。「ネガにはいるよ。俺、やろうか」","The shop staff photo comes back. Half the face nearest the door is missing. Kobayashi shifts the frame. “She’s on the negative. Want me to take it?”"],"1":["白百合洗出來一片白。新娘說那上頭有外婆繫的白緞帶。小林把試樣貼近燈管。「我再壓暗一點，你先走？」","白百合が真っ白に飛んだ。花嫁さんによると、おばあちゃんが白いリボンを結んでくれたという。小林が試し焼きを透かした。「俺がもう少し焼き込もうか」","The lilies are washed out. The bride says her grandmother tied a white ribbon there. Kobayashi holds the test print to the light. “I can give it a bit more exposure. You go.”"],"2":["客人拿來一小塊布。「實物偏藍。照片上這件看著跟黑的有什麼兩樣？」小林接過布頭。「我來對色吧？」","客が端切れを持ってきた。「ほんとは紺なの。これじゃ喪服じゃない」　小林が布を受け取る。「色、こっちで合わせようか」","A customer brings in a swatch. “It’s navy. You’d think it was black in this picture.” Kobayashi takes the cloth. “Shall I match it?”"],"3":["球隊的孩子來取照片，才數到第十二張就沒了。替補的三個也付了錢。小林抽出底片袋。「那三張我來補？」","写真を取りに来た子が十二枚まで数えて手を止めた。補欠の三人もお金を払っている。小林がネガ袋を抜いた。「あと三枚、俺が焼いとく？」","The boy collecting the team prints counts to twelve and stops. Three substitutes paid too. Kobayashi pulls the negatives. “I can do the other three.”"],"4":["試鏡用的大頭照，一整排額頭上都有條細線。底片很乾淨。小林拿起氣吹。「我來找那根毛，你去吧？」","オーディション用の写真、どの額にも細い筋が一本。ネガはきれいだ。小林がブロアーを手に取った。「ホコリは俺が探しとく。行く？」","A thin line runs across every forehead on the audition prints. The negatives are clean. Kobayashi reaches for the blower. “I’ll track down the dust. Off you go?”"],"5":["「您把頁碼切掉了。」老先生指著一疊翻拍的舊書。兩百多頁，亂了十二張。小林搬來凳子。「你趕時間的話，我來排？」","「ノンブルが切れてるよ」　古い本を複写した二百枚あまりのうち、十二枚の順番が怪しい。小林が椅子を寄せた。「急ぐんなら、俺がやるよ」","“You’ve cut off the page numbers.” Out of two hundred photographs of an old book, a dozen are out of order. Kobayashi pulls up a stool. “Running late? I can take over.”"],"6":["一張全家福，要寄去三個地方。你給做成三張一樣大的。老太太從包裡取出最小的相框，小林伸手接了。「這張我來縮？」","三軒に送る家族写真を、三枚とも同じ大きさに焼いてしまった。おばあさんが鞄から小さな額を出す。小林が受け取った。「これに合わせて焼き直しとく？」","Three family portraits for three homes. You printed them all the same size. An older woman pulls a tiny frame from her bag. Kobayashi takes it. “Shall I do the small one?”"],"m0":["女孩的整張臉總算洗了出來。她在看錶。","入口の子の顔がようやく全部入った。時計を見ていた。","At last the girl by the door is all there. She’s looking at her watch."],"m1":["第四張，緞帶的兩個結都看清了。","四枚目で、リボンの結び目が二つとも出た。","On the fourth print you can see both knots in the ribbon."],"m2":["那塊深藍色的布還攥在手裡。","手の中に紺の端切れを握りしめたままだ。","The navy swatch is still balled up in your hand."],"m3":["孩子在櫃檯前一張一張數，這回數到了十五。","カウンターであの子が一枚ずつ数える。今度は十五まで。","The boy counts them out at the counter. Fifteen this time."],"m4":["那根毛黏在片夾背面，短得幾乎看不見。","ネガキャリアの裏に、目を凝らしてやっとわかる短い毛が一本。","A hair barely long enough to see was stuck to the back of the negative carrier."],"m5":["最後兩張靠一小塊茶漬才對上。","最後の二枚は、お茶の染みでやっと順番がわかった。","A tea stain gives you the order of the last two pages."],"m6":["老太太帶走了三個信封。櫃檯玻璃上還有她擺相框時留下的印子。","おばあさんは封筒を三つ抱えて帰った。ガラスの上に額の跡が残った。","She leaves with three envelopes. The frame has left a mark on the glass."],"n0":["帶上相機去西口","カメラを持って西口へ","Take the camera to the West Exit"],"n1":["去替なつ看著烘衣機","なつとコインランドリーへ","Meet Natsu at the laundromat"],"n2":["陪美緒看看帳單","美緒と伝票を確かめる","Check the slips with Mio"],"n3":["去中央公園見沙紀","中央公園で沙紀と会う","Meet Saki in the park"],"n4":["在東南口等すみれ","東南口ですみれを待つ","Wait at the Southeast Exit"],"n5film":["拿票去見律子","切符を持って律子のところへ","Take the tickets to Ritsuko"],"n5book":["到書架前找律子","本棚の前で律子と会う","Find Ritsuko by the books"],"n5listen":["聽律子把話說完","律子の話を最後まで聞く","Hear Ritsuko out"],"n6":["去西口找真帆","西口で真帆を探す","Look for Maho at the West Exit"],"s0":["布簾遮得住臉，遮不住鞋。隔著一層布，外頭的人也會跟著裡面那聲倒數屏住呼吸。","カーテンの下に靴がのぞく。中で秒読みが始まると、外にいるこっちまで息を止めてしまう。","The curtain hides everything but the shoes. When the countdown starts, even the people outside hold their breath."],"s1":["一把滴著水的傘靠在門邊，地上的水痕一點一點往店裡爬。","戸口に濡れた傘が一本。しずくがつながって、店の奥へ細く伸びていく。","An umbrella drips by the door. A thin wet line creeps across the floor."],"s2":["郵局門前的磚比鞋底短一些。兩個人一起數，走到轉角就會差一步。","郵便局の前のタイルは靴底より少し短い。並んで数えると、角までに一歩ずれる。","The tiles by the post office are a little shorter than a shoe. Count side by side and you’ll be a step apart by the corner."],"s3":["球館的自動門一開，十幾條球道的聲音一齊湧出來。門一關，剩她晃著手腕。","自動ドアが開くと、何レーンもの音がどっと外に出る。閉まると、手首をぶらぶらさせてる沙紀だけ。","The doors let out the sound of a dozen lanes at once. They close. Just Saki, shaking out her wrist."],"s4":["每班車開走，對面的月台便亮出來一回。長椅上那兩個人還沒走。","電車が出るたび、向かいのホームがぱっと明るくなる。ベンチの二人はまだいる。","Every departing train reveals the opposite platform again. The two people on the bench haven’t moved."],"s5":["簾子外有人試探著問，一位，坐得下嗎？老闆喊了聲行，裡面的人便一個一個挪過去。","暖簾の向こうで「一人、入れます？」。親父さんが「はいよ」と言うと、端から順に腰がずれる。","“Room for one?” As the owner calls out yes, everyone along the counter shifts down a seat."],"s6":["候位的客人一個個朝門外張望。先到的人總要多說幾回「馬上就來」。","席を待つ人が代わる代わる外を見る。先に着いたほうは、何度も「もうすぐ来ます」と言う。","The waiting diners take turns watching the door. Whoever arrives first has to keep saying, “Any minute now.”"]}
-const threads26={"0west":["千景替我拍了半卷，連我蹲下來繫鞋帶都拍了。我翻回去找她。","靴ひもを結び直してる俺まで撮って、もう半分も使った。千景の写ってるのは、と巻き戻してみたくなった。","She’d used half a roll on me, right down to the shoelaces. Where was I going to find a picture of Chikage?"],"0shift":["兩罐熱飲，我買了不同的。早知道她會喝我的，該挑兩罐我喜歡的。","温かいのを二種類買った。俺のを飲むんだったら、二本とも俺の好きなのにすればよかった。","I’d bought two different hot drinks. Had I known she’d take mine, I’d have picked two I liked."],"0extra":["我把那幾臺粉紅色的玩具相機排成一列。該拿誰試鏡頭呢？","引き取ったピンクのトイカメラを並べた。試し撮り、誰に頼もう。","I lined up the little pink cameras. Now who could I talk into sitting for me?"],"1walk":["換過水的杯子正好壓住舊水印。我拍給她看，等著挨誇。","水を替えたコップを、輪染みにぴたりと戻した。褒めてもらおうと写真を送った。","I put the glass of fresh water exactly on its old ring and sent her photographic proof. I was hoping for a little praise."],"1plug":["桌上讓給她填單子的那一角，我一直空著。早飯的麵包屑倒落了不少。","なつが伝票を書けるように空けた机の隅は、今もそのままだ。朝飯のパンくずを除けば。","I’d kept her corner of the table clear for the new forms. Apart from a few breakfast crumbs."],"1old":["我記得她手上寫的看房時間，倒把自己交片的時間記差了。","なつの手に書いてあった内見の時刻は覚えていて、自分の納品の時刻を間違えた。","I remembered the hour of the viewing she’d written on her hand. It was my own deadline I got wrong."],"2cake":["明年切完蛋糕，刀歸我洗。想到這裡才覺得，我們已經約到明年了。","来年、ケーキのナイフを洗うのは俺だ。来年の約束をしたんだな、と今ごろ気づいた。","Next year it was my turn to wash the cake knife. Next year. It took me a while to hear what we’d agreed to."],"2bag":["我照美緒的樣子把袖口往上折了兩公分。另一邊怎麼都折不齊。","美緒の真似をして袖口を二センチ折った。どうしても左右が揃わない。","I turned my cuff up two centimetres the way Mio had. I couldn’t get the other one to match."],"2sis":["要是換成我，能不能對著蛋糕店的店員，一下就說出我媽的名字？","俺だったら、ケーキ屋で母親の下の名前をすっと言えるだろうか。","At a bakery, could I say my mother’s given name without hesitating?"],"3bowl":["第七次才打出的全倒，我把它寫在底片袋上。旁邊補了兩個字，沙紀。","七投目のストライク。ネガ袋にそう書いて、横に「沙紀」と書き足した。","Strike on the seventh try, I wrote on the negative sleeve. Then I added her name."],"3sew":["我想起那幾個歪歪扭扭的「歡迎回家」。今天旁邊該又多一顆星了。","あの、くねくねした「おかえり」の字。今朝も横に星がひとつ増えたかな。","I pictured that wobbly stitched “Welcome home.” One more star beside it this morning, I hoped."],"3team":["我把沙紀那段錄影重看了一遍。她教人投球，自己倒先蹲到孩子那麼高。","沙紀のビデオをもう一度見た。投げ方を教える前に、あいつはまず子どもの背丈までしゃがむ。","I played the bowling video again. Before Saki showed anyone how to throw, she knelt to a child’s height."],"4photo":["我這半張大頭貼只分到她一小截瀏海。還是歪的。","俺のほうのプリクラには、すみれの前髪がちょっぴり残った。そこだけでも、曲がってる。","My half of the photo sticker came with a sliver of her fringe. Even that little bit was crooked."],"4show":["我對著玻璃門，試了一回她教的送別。兩隻手果然沒地方擱。","ガラス戸に映る自分を相手に、すみれのやってた見送りを真似た。なるほど、両手が余る。","I tried her farewell scene with my reflection in the glass door. She was right about the hands. What do you do with them?"],"4cat":["她那段叫「早上」的錄音，我放到第三遍，才聽見鐵捲門後面有她吸鼻子的聲音。","「朝」っていう録音を三度聴いた。シャッターの音に紛れて、すみれが鼻をすすってる。","The third time I played her recording of “Morning,” I heard her sniff behind the rattle of the shutter."],"5film":["電影還沒看成。倒是散場後要跟她說的第一句話，已經想好了。","映画はまだ観てない。なのに、観終わったら律子に何て言うか、ひと言目だけは決めていた。","We hadn’t seen the film yet. I already knew the first thing I wanted to say to her when we came out."],"5book":["《哲學研究》攤在膝上。我又讀了三遍同一行，在等她的訊息。","膝に『哲学探究』を開いたまま、同じ行を三度読んだ。律子からの連絡を待っていた。","Philosophical Investigations lay open on my lap. I read the same line three times waiting for her to write."],"5listen":["我本想問她，今晚還給不給我留那張椅子。字還沒打完，律子先來了訊息。","今夜もあの椅子、空けといてくれる？　打ち終わらないうちに律子から来た。","“Any chance you could save me that stool tonight?” Before I could finish typing, Ritsuko got there first."],"6sea":["外套肩膀那一小塊皺了。我拿起熨斗，又放下了。","上着の肩に、真帆の頭ひとつ分のしわが残った。アイロンはまたしまった。","My jacket was creased right where Maho’s head had rested. I put the iron away."],"6gift":["我把外套送洗。店員問我有什麼要交代的，我借了真帆的話，說菸味，一點都別剩。","上着をクリーニングに出した。気になるところは、と聞かれて、真帆の言葉を借りた。「煙草の匂い、ちょっとも残さないで」","When the cleaner asked about my jacket I borrowed Maho’s words. “The smoke. I want every last trace of it gone.”"],"6tape":["沒人唱歌的地方不能剪。我戴上耳機，聽見有人在挪椅子，好像要給誰讓座。","誰も歌ってないところは切らない。ヘッドホンで聴くと、誰かに席を譲るみたいに、椅子を引く音がした。","Leave the parts where no one sings. With headphones on, I could hear a chair scrape, as if someone were making room."]}
+const scene28={"0":["客人把剛洗好的店員合照推回來。最靠門的女孩只剩半邊臉。小林挪了挪放大框。「底片上有她。我來？」","店の集合写真が戻ってきた。入口の子の顔が半分切れている。小林が枠をずらした。「ネガにはいるよ。俺、やろうか」","The shop staff photo comes back. Half the face nearest the door is missing. Kobayashi shifts the frame. “She’s on the negative. Want me to take it?”"],"1":["白百合洗出來一片白。新娘說那上頭有外婆繫的白緞帶。小林把試樣貼近燈管。「我再壓暗一點，你先走？」","白百合が真っ白に飛んだ。花嫁さんによると、おばあちゃんが白いリボンを結んでくれたという。小林が試し焼きを透かした。「俺がもう少し焼き込もうか」","The lilies are washed out. The bride says her grandmother tied a white ribbon there. Kobayashi holds the test print to the light. “I can give it a bit more exposure. You go.”"],"2":["客人拿來一小塊布。「實物偏藍。照片上這件看著跟黑的有什麼兩樣？」小林接過布頭。「我來對色吧？」","客が端切れを持ってきた。「ほんとは紺なの。これじゃ喪服じゃない」　小林が布を受け取る。「色、こっちで合わせようか」","A customer brings in a swatch. “It’s navy. You’d think it was black in this picture.” Kobayashi takes the cloth. “Shall I match it?”"],"3":["球隊的孩子來取照片，才數到第十二張就沒了。替補的三個也付了錢。小林抽出底片袋。「那三張我來補？」","写真を取りに来た子が十二枚まで数えて手を止めた。補欠の三人もお金を払っている。小林がネガ袋を抜いた。「あと三枚、俺が焼いとく？」","The boy collecting the team prints counts to twelve and stops. Three substitutes paid too. Kobayashi pulls the negatives. “I can do the other three.”"],"4":["試鏡用的大頭照，一整排額頭上都有條細線。底片很乾淨。小林拿起氣吹。「我來找那根毛，你去吧？」","オーディション用の写真、どの額にも細い筋が一本。ネガはきれいだ。小林がブロアーを手に取った。「ホコリは俺が探しとく。行く？」","A thin line runs across every forehead on the audition prints. The negatives are clean. Kobayashi reaches for the blower. “I’ll track down the dust. Off you go?”"],"5":["「您把頁碼切掉了。」老先生指著一疊翻拍的舊書。兩百多頁，亂了十二張。小林搬來凳子。「你趕時間的話，我來排？」","「ノンブルが切れてるよ」　古い本を複写した二百枚あまりのうち、十二枚の順番が怪しい。小林が椅子を寄せた。「急ぐんなら、俺がやるよ」","“You’ve cut off the page numbers.” Out of two hundred photographs of an old book, a dozen are out of order. Kobayashi pulls up a stool. “Running late? I can take over.”"],"6":["一張全家福，要寄去三個地方。你給做成三張一樣大的。老太太從包裡取出最小的相框，小林伸手接了。「這張我來縮？」","三軒に送る家族写真を、三枚とも同じ大きさに焼いてしまった。おばあさんが鞄から小さな額を出す。小林が受け取った。「これに合わせて焼き直しとく？」","Three family portraits for three homes. You printed them all the same size. An older woman pulls a tiny frame from her bag. Kobayashi takes it. “Shall I do the small one?”"],"m0":["女孩的整張臉總算洗了出來。她在看錶。","入口の子の顔がようやく全部入った。時計を見ていた。","At last the girl by the door is all there. She’s looking at her watch."],"m1":["第四張，緞帶的兩個結都看清了。","四枚目で、リボンの結び目が二つとも出た。","On the fourth print you can see both knots in the ribbon."],"m2":["那塊深藍色的布還攥在手裡。","手の中に紺の端切れを握りしめたままだ。","The navy swatch is still balled up in your hand."],"m3":["孩子在櫃檯前一張一張數，這回數到了十五。","カウンターであの子が一枚ずつ数える。今度は十五まで。","The boy counts them out at the counter. Fifteen this time."],"m4":["那根毛黏在片夾背面，短得幾乎看不見。","ネガキャリアの裏に、目を凝らしてやっとわかる短い毛が一本。","A hair barely long enough to see was stuck to the back of the negative carrier."],"m5":["最後兩張靠一小塊茶漬才對上。","最後の二枚は、お茶の染みでやっと順番がわかった。","A tea stain gives you the order of the last two pages."],"m6":["老太太帶走了三個信封。櫃檯玻璃上還有她擺相框時留下的印子。","おばあさんは封筒を三つ抱えて帰った。ガラスの上に額の跡が残った。","She leaves with three envelopes. The frame has left a mark on the glass."],"n0":["帶上相機去西口","カメラを持って西口へ","Take the camera to the West Exit"],"n1":["去替なつ看著烘衣機","なつとコインランドリーへ","Meet Natsu at the laundromat"],"n2":["陪美緒看看帳單","美緒と伝票を確かめる","Check the slips with Mio"],"n3":["去中央公園見沙紀","中央公園で沙紀と会う","Meet Saki in the park"],"n4":["在東南口等すみれ","東南口ですみれを待つ","Wait at the Southeast Exit"],"n5film":["拿票去見律子","切符を持って律子のところへ","Take the tickets to Ritsuko"],"n5book":["到書架前找律子","本棚の前で律子と会う","Find Ritsuko by the books"],"n5listen":["去聽小遙講那個故事","遥ちゃんの話を聞きに行く","Hear Haruka’s side"],"n6":["去西口找真帆","西口で真帆を探す","Look for Maho at the West Exit"],"s0":["布簾遮得住臉，遮不住鞋。隔著一層布，外頭的人也會跟著裡面那聲倒數屏住呼吸。","カーテンの下に靴がのぞく。中で秒読みが始まると、外にいるこっちまで息を止めてしまう。","The curtain hides everything but the shoes. When the countdown starts, even the people outside hold their breath."],"s1":["一把滴著水的傘靠在門邊，地上的水痕一點一點往店裡爬。","戸口に濡れた傘が一本。しずくがつながって、店の奥へ細く伸びていく。","An umbrella drips by the door. A thin wet line creeps across the floor."],"s2":["郵局門前的磚比鞋底短一些。兩個人一起數，走到轉角就會差一步。","郵便局の前のタイルは靴底より少し短い。並んで数えると、角までに一歩ずれる。","The tiles by the post office are a little shorter than a shoe. Count side by side and you’ll be a step apart by the corner."],"s3":["球館的自動門一開，十幾條球道的聲音一齊湧出來。門一關，剩她晃著手腕。","自動ドアが開くと、何レーンもの音がどっと外に出る。閉まると、手首をぶらぶらさせてる沙紀だけ。","The doors let out the sound of a dozen lanes at once. They close. Just Saki, shaking out her wrist."],"s4":["每班車開走，對面的月台便亮出來一回。長椅上那兩個人還沒走。","電車が出るたび、向かいのホームがぱっと明るくなる。ベンチの二人はまだいる。","Every departing train reveals the opposite platform again. The two people on the bench haven’t moved."],"s5":["簾子外有人試探著問，一位，坐得下嗎？老闆喊了聲行，裡面的人便一個一個挪過去。","暖簾の向こうで「一人、入れます？」。親父さんが「はいよ」と言うと、端から順に腰がずれる。","“Room for one?” As the owner calls out yes, everyone along the counter shifts down a seat."],"s6":["候位的客人一個個朝門外張望。先到的人總要多說幾回「馬上就來」。","席を待つ人が代わる代わる外を見る。先に着いたほうは、何度も「もうすぐ来ます」と言う。","The waiting diners take turns watching the door. Whoever arrives first has to keep saying, “Any minute now.”"]}
+const threads26={"0west":["底片晾起來，我先找千景。半卷都是我。繫鞋帶的，找車票的。她只在櫥窗裡露了半個肩膀。","干したネガに千景を探した。半分は俺だ。靴ひもを結ぶ俺、切符を探す俺。千景はショーウインドーに肩が半分だけ映っていた。","I looked for Chikage in the strip I’d hung up to dry. Half a roll of me, tying a shoe, hunting for a ticket. Half a shoulder of her in a shop window."],"0shift":["兩罐熱飲，我買了不同的。早知道她會喝我的，該挑兩罐我喜歡的。","温かいのを二種類買った。俺のを飲むんだったら、二本とも俺の好きなのにすればよかった。","I’d bought two different hot drinks. Had I known she’d take mine, I’d have picked two I liked."],"0extra":["扭蛋裡那四臺粉紅色的小相機，我給它們排了一排。中間留了個空。以前我爸帶著那臺軍綠色的出門，櫃子裡就空這麼一塊。","ピンクのカプセルトイのカメラを四つ並べた。親父の棚も、あのモスグリーンのを持ち出した日は、こんなふうに真ん中が空いていた。","I lined up four pink toy cameras and left a gap in the middle. Dad’s shelf looked like that on days he took the green one out."],"1walk":["換過水的杯子正好壓住舊水印。我拍給她看，等著挨誇。","水を替えたコップを、輪染みにぴたりと戻した。褒めてもらおうと写真を送った。","I put the glass of fresh water exactly on its old ring and sent her photographic proof. I was hoping for a little praise."],"1plug":["桌上讓給她填單子的那一角，我一直空著。早飯的麵包屑倒落了不少。","なつが伝票を書けるように空けた机の隅は、今もそのままだ。朝飯のパンくずを除けば。","I’d kept her corner of the table clear for the new forms. Apart from a few breakfast crumbs."],"1old":["手背上的看房時間，洗兩遍就沒了。第四天我還記得，倒是自己交片的時間記差了。","手の甲の内見の時刻は二度洗ったら消えた。四日たっても覚えてる。自分の納品の時刻は間違えたくせに。","Two washes took the viewing time off my hand. Four days later I still knew it by heart. It was my own deadline I got wrong."],"2cake":["明年切完蛋糕，刀歸我洗。想到這裡才覺得，我們已經約到明年了。","来年、ケーキのナイフを洗うのは俺だ。来年の約束をしたんだな、と今ごろ気づいた。","Next year it was my turn to wash the cake knife. Next year. It took me a while to hear what we’d agreed to."],"2bag":["我照美緒的樣子把褲腳往上摺了兩公分。另一條腿怎麼看都短一點。","美緒の真似をしてズボンの裾を二センチ折った。どうも、もう片方の脚が短い。","I turned up the hem of my trousers two centimetres, the way Mio had. Somehow my other leg still looked shorter."],"2sis":["要是換成我，能不能對著蛋糕店的店員，一下就說出我媽的名字？","俺だったら、ケーキ屋で母親の下の名前をすっと言えるだろうか。","At a bakery, could I say my mother’s given name without hesitating?"],"3bowl":["第七次才打出的全倒，我把它寫在底片袋上。旁邊補了兩個字，沙紀。","七投目のストライク。ネガ袋にそう書いて、横に「沙紀」と書き足した。","Strike on the seventh try, I wrote on the negative sleeve. Then I added her name."],"3sew":["我想起那幾個歪歪扭扭的「歡迎回家」。今天旁邊該又多一顆星了。","あの、くねくねした「おかえり」の字。今朝も横に星がひとつ増えたかな。","I pictured that wobbly stitched “Welcome home.” One more star beside it this morning, I hoped."],"3team":["我拍的是沙紀投球。最後幾秒，連我那一球滾進溝裡的聲音都錄了進去。畫面外，沙紀說，下一球手腕別使勁。那幾秒我捨不得剪。","撮ったのは投球フォームだ。最後に俺がガターを出した音と、画面の外から「次、手首もっと楽に」と沙紀の声が入った。そこだけ切るに切れない。","I’d meant to film her bowling form. At the end you can hear my ball hit the gutter and Saki, off camera, saying “Loosen your wrist on the next one.” I couldn’t bring myself to cut that bit."],"4photo":["我這半張大頭貼只分到她一小截瀏海。還是歪的。","俺のほうのプリクラには、すみれの前髪がちょっぴり残った。そこだけでも、曲がってる。","My half of the photo sticker came with a sliver of her fringe. Even that little bit was crooked."],"4show":["我也拿兩張車票試了試，對著玻璃門，換手，對摺。怎麼看都是個捨不得扔車票的人。","ガラス戸の前で切符を二枚持ち替えて、重ねて折ってみた。どう見ても、切符を捨てられない男だった。","I tried it with two tickets in the glass door. Switch hands, fold them together. I looked like a man who couldn’t bear to throw out his tickets."],"4cat":["她那段叫「早上」的錄音，我放到第三遍，才聽見鐵捲門後面有她吸鼻子的聲音。","「朝」っていう録音を三度聴いた。シャッターの音に紛れて、すみれが鼻をすすってる。","The third time I played her recording of “Morning,” I heard her sniff behind the rattle of the shutter."],"5film":["電影還沒看成。倒是散場後要跟她說的第一句話，已經想好了。","映画はまだ観てない。なのに、観終わったら律子に何て言うか、ひと言目だけは決めていた。","We hadn’t seen the film yet. I already knew the first thing I wanted to say to her when we came out."],"5book":["書名記在菸盒裡，怕弄丟，我又抄了一遍。兩遍《哲學研究》，字都不像我平常寫的。","煙草の箱に控えた書名を、なくしそうでもう一度書き写した。『哲学探究』。二つとも、まるで俺の字じゃなかった。","I’d written the title inside my cigarette pack. Afraid I’d lose it, I copied it out again. Philosophical Investigations, twice. Neither looked like my handwriting."],"5listen":["想了半天，我才想起那把椅子朝哪兒擺。昨天坐在那裡的律子，從頭到尾看得見我在偷聽。","頭の中で、あの椅子の向きを確かめた。あそこに座ってた律子からは、俺が聞き耳を立ててたのが丸見えだ。","I pictured the angle of that stool. From where Ritsuko sat last night she could see me eavesdropping the whole time."],"6sea":["外套肩膀那一小塊皺了。我拿起熨斗，又放下了。","上着の肩に、真帆の頭ひとつ分のしわが残った。アイロンはまたしまった。","My jacket was creased right where Maho’s head had rested. I put the iron away."],"6gift":["我把外套送洗。店員問我有什麼要交代的，我借了真帆的話，說菸味，一點都別剩。","上着をクリーニングに出した。気になるところは、と聞かれて、真帆の言葉を借りた。「煙草の匂い、ちょっとも残さないで」","When the cleaner asked about my jacket I borrowed Maho’s words. “The smoke. I want every last trace of it gone.”"],"6tape":["真帆她媽的帶子還沒寄到。我拿自己的舊帶子試機，頭一回把沒人唱歌的地方從頭聽到了底。","真帆のお母さんのテープはまだ届かない。手持ちの古いのでデッキを試した。誰も歌ってないところを最後まで聴いたのは初めてだ。","The tape from Maho’s mother hadn’t arrived. I tested the deck with an old one of my own. For the first time I listened all the way through the parts where nobody sang."]}
 const before=model
 model=function(k,q){
  let a=before(k,q),z=q.p.length
@@ -7104,11 +7129,11 @@ scene(3,'E1',[3,3,3],[
 const style=document.createElement('style')
 style.textContent='.links95{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}.links95 a,.links95 button{flex:1 1 auto;min-height:44px;display:flex;align-items:center;justify-content:center;text-align:center;color:inherit!important;text-decoration:none;border:1px solid #91826996!important;border-radius:5px;font:inherit;font-size:15px!important;letter-spacing:.04em;padding:7px!important}.links95 a:hover,.links95 button:hover,.route95 button:hover{background:#b2966529!important}.route95{display:grid;gap:7px}.route95 button{display:flex;align-items:center;justify-content:space-between;gap:10px;width:100%;padding:12px 6px;border-bottom:1px solid #95846480!important}.route95 span{text-align:right;font-size:14px}.links95 summary{cursor:pointer;padding:10px}.links95 a:focus-visible{outline:2px solid currentColor}'
 document.head.append(style)
-const lang=()=>['zh','ja','en'][mode],guide=(k='')=>'<a target="_blank" rel="noopener" href="guide/index.html?lang='+lang()+(k!==''?'&amp;route='+k:'')+'">'+U('散步與攻略','散歩の手引き','Walkthrough')+'　↗</a>'
+const lang=()=>['zh','ja','en'][mode],guide=(k='')=>'<a target="_blank" rel="noopener" href="guide/index.html?v=30&amp;lang='+lang()+(k!==''?'&amp;route='+k:'')+'">'+U('散步與攻略','散歩の手引き','Walkthrough')+'　↗</a>'
 const prevHome=home
 home=function(...args){
  const r=prevHome(...args),b=root.querySelector('.cover9 .readNovel23')
- if(b&&!root.querySelector('.links95'))b.insertAdjacentHTML('beforebegin','<div class="links95">'+guide()+'<a href="novel/'+(mode===2?'':lang()+'/')+'index.html" target="_blank" rel="noopener">'+U('長篇小說 · 九點以前','長編小説・九時になる前に','Novel · 日本語 / 繁中')+'　↗</a></div>')
+ if(b&&!root.querySelector('.links95'))b.insertAdjacentHTML('beforebegin','<div class="links95">'+guide()+'<a href="novel/'+(mode===2?'':lang()+'/')+'index.html?v=30" target="_blank" rel="noopener">'+U('長篇小說 · 九點以前','長編小説・九時になる前に','Novel · 日本語 / 繁中')+'　↗</a></div>')
  return r
 }
 const oldMap=renderMap15,findLabel=()=>U('想遇見誰？','誰に会いたい？','Find someone')
@@ -7232,7 +7257,8 @@ function run(){
  if(!can)para+='<p class="note24">'+u('瀏覽器未能儲存，進度僅留在本頁。','保存できません。このページを離れると進行状況が失われます。','Storage unavailable. Progress will last only on this page.')+'</p>'
  const prev=y.at?action('back','← '+u('前一頁','前へ','Back')):''
  const more=end?action('again',u('從頭重讀','最初から','Read again'))+action('close',u('收好名片','名刺をしまう','Keep the card'),'act24'):!p.ops.length?action('next',u('下一頁','次へ','Next')+' →','act24'):action('choose',u('選擇回應','返事を選ぶ','See choices')+' ↓','jump24')
- const count='<small>'+pad(y.at+1)+' / '+pages.length+'</small>'
+ if(end)para+='<p class="yuNovel30"><a target="_blank" rel="noopener" href="novel/'+(mode===2?'index.html?v=30&amp;route=7':(mode===1?'ja':'zh')+'/index.html?v=30&amp;ch=24&amp;p=77')+'">'+u('小說裡的小優','小説の優ちゃん','Yū in the novel · JA / 繁中')+' ↗</a></p>'
+  const count='<small>'+pad(y.at+1)+' / '+pages.length+'</small>'
  mount(txt(p.title),progress+notice+para+stamp+(buttons?'<div class="actlist24">'+buttons+'</div>':''),prev+count+more,name()+'　/　'+p.date+'　'+p.time)
  if(buttons){
   let view=dlg.querySelector('.read24')
@@ -7310,5 +7336,91 @@ dlg.addEventListener('close',()=>{
  focusAt=null
 })
 })()
+function related30(k){
+ if(!Number.isInteger(k)||k<0||k>6)return ''
+ const ch=[24,27,20,2,8,17,13][k],lang=['zh','ja','en'][mode]
+ const href=mode===2?'novel/index.html?v=30&route='+k:'novel/'+lang+'/index.html?v=30&ch='+ch
+ return '<nav class="related30"><a target="_blank" rel="noopener" href="guide/index.html?v=30&amp;lang='+lang+'&amp;route='+k+'">'+U('她的攻略','この人の攻略','Her walkthrough')+' ↗</a><a target="_blank" rel="noopener" href="'+href.replaceAll('&','&amp;')+'">'+U('從小說第 '+ch+' 章讀起','小説の第'+ch+'章から読む','Novel · JA / 繁中')+' ↗</a></nav>'
+}
+function step30(f,inner,nav){
+ const target=inner.querySelector('.choices,.take')
+ if(!target||!nav||!nav.matches('.action8')||nav.querySelector('button.act8:not([disabled])'))return
+ const jump=document.createElement('button')
+ jump.type='button';jump.className='jump30'
+ jump.textContent=U('看選項','選択肢へ','Choices')+' ↓'
+ const pos=nav.querySelector('small')
+ if(pos)pos.after(jump);else nav.append(jump)
+ jump.hidden=true
+ const boundary=()=>{
+  if(!inner.isConnected||!target.isConnected)return
+  let y=target.getBoundingClientRect(),b=inner.getBoundingClientRect()
+  jump.hidden=!y.height||y.top<b.bottom-35
+ }
+ inner.addEventListener('scroll',boundary,{passive:true})
+ const watch=new ResizeObserver(boundary)
+ watch.observe(inner);watch.observe(target)
+ if(step30.watch)step30.watch.disconnect()
+ step30.watch=watch
+ requestAnimationFrame(boundary)
+ jump.onclick=ev=>{
+  ev.stopPropagation()
+  stop11()
+  const wrap=f.querySelector('.around18[open]')
+  if(wrap){wrap.dataset.jump30='1';wrap.querySelector('summary').click()}
+  const visit=()=>{
+   if(!target.isConnected)return
+   inner.scrollTop+=target.getBoundingClientRect().top-inner.getBoundingClientRect().top-8
+   target.tabIndex=-1;target.focus({preventScroll:true});boundary()
+  }
+  visit()
+  if(wrap)requestAnimationFrame(visit)
+ }
+}
+;(()=>{
+ function previous(k){
+  const a=walk15,q=s.phone[k]
+  if(a.last!=='street'&&s.runs[k]){
+   if(q?.night15&&!q.night15.done&&q.p?.length===8&&q.stroll12===5)return U('散步的下半場','寄り道の続き','After the walk')+'　·　'+who7(k)
+   return position29({i:k,path:s.runs[k],line:s.cursor10[k],phone:q})
+  }
+  if(!a.started)return ''
+  if(a.stage==='prowalk')return U('先拍一張街景','まずは街を一枚','Take your first street photo')
+  if(a.stage==='roof')return episodeTitle15(7)+'　05:20'
+  if(a.stage==='album'||a.stage==='detail'||a.stage==='notes')return U('相簿','アルバム','Album')+'　·　'+a.shots.length+U(' 張',' 枚',' prints')
+  if(a.stage==='wait')return U('南口便利店','南口のコンビニ','South Exit shop')+'　·　'+clock15(a.band)
+  const loc=loc15(a.p)
+  if(a.stage==='map'){
+   if(!a.shots.length)return clock15(a.band)+'　·　'+U('先拍一張街景','まずは街を一枚','Take your first street photo')
+   const next=returnSpots15.findIndex(([p,b],j)=>a.contacts[j]&&!a.contacts[j].entered&&next15(p,b)[0]===j)
+   if(next!==-1){
+    const [p,b]=returnSpots15[next]
+    return U('再見','再会','Meet again')+'　'+who7(next)+'　·　'+loc15(p)+'　'+time15[b]
+   }
+   return U('街圖','街の地図','Map')+'　·　'+clock15(a.band)+'　·　'+a.shots.length+U(' 張',' 枚',' prints')
+  }
+  const state={camera:U('取景','ファインダー','Viewfinder'),print:U('取照片','プリント','Print'),city:U('那條街的事','あの通りの話','Street story')}[a.stage]
+  return (state?state+'　·　':'')+loc+'　'+time15[a.band]
+ }
+ const old=home
+ home=function(...args){
+  const ret=old(...args),a=root.querySelector('.cover9 .start9')
+  if(!a)return ret
+  const k=s.runs[s.last9]?s.last9:R.findIndex((_,n)=>s.runs[n]),text=previous(k)
+  if(!text)return ret
+  const pane=root.querySelector('.welcome23')
+  if(pane){
+   pane.querySelector('b').textContent=U('上回停在','前回の続き','Where you left off')
+   pane.querySelector('p').textContent=text
+   pane.classList.add('resume30')
+   pane.querySelector('button').textContent=U('收起提示','案内を閉じる','Hide tips')
+  }else{
+   const bar=document.createElement('div')
+   bar.className='resume30';bar.textContent=text
+   a.after(bar)
+  }
+  return ret
+ }
+})()
+
 home()
 </script></html>

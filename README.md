@@ -1,20 +1,20 @@
 # 夜明けの余白　｜　Yohaku
 
-**[線上遊玩 ・ ブラウザで遊ぶ ・ Play](https://marvinsir.github.io/yohaku/?v=29)**　｜　[人物介紹書 ・ 七人の横顔](https://marvinsir.github.io/yohaku/people/)　｜　[攻略手冊・遊び方](wiki/Home.md)　｜　[下載離線版 ・ オフライン版 ・ Offline ZIP](https://github.com/marvinsir/yohaku/archive/refs/heads/main.zip)
+**[線上遊玩 ・ ブラウザで遊ぶ ・ Play](https://marvinsir.github.io/yohaku/?v=30)**　｜　[人物介紹書 ・ 七人の横顔](https://marvinsir.github.io/yohaku/people/)　｜　[攻略手冊・遊び方](wiki/Home.md)　｜　[下載離線版 ・ オフライン版 ・ Offline ZIP](https://github.com/marvinsir/yohaku/archive/refs/heads/main.zip)
 
 [繁體中文](#zh-hant)　｜　[日本語](#ja)　｜　[English](#en)　｜　[小說・小説・Stories](#seven-rolls)
 
-**1.0 RC29「続きのしるし」**　｜　[更新履歷 ・ 更新履歴 ・ Release notes](CHANGELOG.md)
+**1.0 RC30「あの日の続き」**　｜　[更新履歷 ・ 更新履歴 ・ Release notes](CHANGELOG.md)
 
 <!-- release-summary -->
-攻略的 42 條走法可以分開勾選、退回和接續，劇透仍預設收起。七人各有提示告訴你十日篇結束後要看哪一行。四枚書籤顯示天數、赴約或本幕頁碼，舊的遊戲存檔不必轉換。
+首頁標明上次停在街頭、約會或故事的哪一頁。初訪介紹可直接收起，選項藏在下方時才顯示「看選項」。從「回讀本幕」或「約會日曆」翻到她的攻略和小說。小優的名片讀到最後，也能翻到她在小說裡的那一頁。
 
-攻略に、七人それぞれの十日間から本編へ戻る目印を追加。四十二通りの道順に別々にチェックをつけられます。結末は開くまで伏せたまま。セーブ欄には日数や待ち合わせ、場面のページ数を表示します。
+タイトルに前回の場所や日付を表示。初めての街の説明は閉じられます。選択肢が画面の下に隠れたときは「選択肢へ」で移動。「読み返す」と「日付」から、その人の攻略と小説へ。優ちゃんの名刺の最後にも小説への入口があります。
 
-Mark, resume or reset any of 42 walkthroughs without changing game saves. Seven hints point past the ten days. Endings stay collapsed. Four save slots now show day, meeting or scene progress.
+Resume from a place, date or page. Close first-visit notes or jump to choices below the fold. Transcript (Log on small screens) and Dates now link to her guide and novel. The last page of Yū’s hidden story also leads to her passage.
 <!-- /release-summary -->
 
-[攻略・遊び方・Walkthrough](https://marvinsir.github.io/yohaku/guide/?v=29)　｜　[互動長篇《九點以前》](https://marvinsir.github.io/yohaku/novel/zh/)　｜　[長編小説『九時になる前に』](https://marvinsir.github.io/yohaku/novel/ja/)
+[攻略・遊び方・Walkthrough](https://marvinsir.github.io/yohaku/guide/?v=30)　｜　[互動長篇《九點以前》](https://marvinsir.github.io/yohaku/novel/zh/?v=30)　｜　[長編小説『九時になる前に』](https://marvinsir.github.io/yohaku/novel/ja/?v=30)
 
 **聽聽看看**　送去黃金街的那袋照片，收件人只寫了「星期三」。初次走到一個地方，先讀一段沖印店的往事。再來時，街圖上的紅點會告訴你哪裡有新動靜。
 
@@ -54,7 +54,7 @@ https://github.com/user-attachments/assets/1603d666-91f9-4dcb-9da4-975e4f709a30
 
 ---
 
-[![夜明けの余白　七人群像](press/Yohaku-Ensemble.png)](https://marvinsir.github.io/yohaku/?v=29)
+[![夜明けの余白　七人群像](press/Yohaku-Ensemble.png)](https://marvinsir.github.io/yohaku/?v=30)
 
 <a name="zh-hant"></a>
 
@@ -66,9 +66,9 @@ https://github.com/user-attachments/assets/1603d666-91f9-4dcb-9da4-975e4f709a30
 
 拿著相機在新宿散步。七個人，七段各自的十天。你可以錯過一班車、一通電話，或是她好不容易才說出口的一句玩笑。
 
-遊戲提供繁體中文、日文和英文，七條故事線共有 42 個結局。RC19 在 66 處分歧加入主角的心聲，14 個關鍵場面可先讀他的念頭，再選「就這麼做」或「再想一想」。按 Esc 也能回到選項，進度會停在原處。
+遊戲提供繁體中文、日文和英文，七條故事線共有 42 個結局。十四處關鍵選擇可以先聽聽自己的念頭，再決定「就這麼做」或「再想一想」。按 Esc 也能回到選項。
 
-RC20 改寫七條線的部分內心獨白及 27 個選項，讓玩家有更多空間揣摩主角的用意。五處對話接回同一幕時，開場會記得你剛才問了什麼。すみれ和律子各多了一個可以暫緩回答的選項。英文遊戲加入 21 段可跳讀的手記。既有存檔可沿用。
+初次散步，先試拍一張。再從街圖下方選「想遇見誰？」。遇見她以後，留意她下班的時間。想不起昨天聊到哪裡，翻「回讀本幕」或「約會日曆」，也能從那裡讀她的小說。
 
 手機建議直接使用網頁版。離線遊玩時，請解壓完整 ZIP，再開啟 `index.html`。瀏覽器存檔與網站和裝置綁定，請用原來的瀏覽器和遊玩入口接續。
 
@@ -84,9 +84,9 @@ RC20 改寫七條線的部分內心獨白及 27 個選項，讓玩家有更多�
 
 カメラを片手に新宿を歩く恋愛アドベンチャー。七人それぞれの十日間に、会えた日も、会えなかった日も残っていきます。
 
-ゲーム本編は日本語・繁体字中国語・英語に対応。七人の物語に、全部で42の結末があります。RC19では、66か所の選択場面に主人公の心の動きを書き足しました。大事な場面14か所では、選んだあとの心の声を読んでから「こうしよう」か「考え直す」を選べます。Escキーでも進行を変えずに戻れます。
+ゲーム本編は日本語・繁体字中国語・英語に対応。七人の物語には全部で42の結末があります。大事な選択の前に、主人公の胸の内を読める場面が14か所あります。「こうしよう」で先へ。「考え直す」かEscキーで選択肢に戻れます。
 
-RC20では、七人それぞれの物語で主人公の独白を見直し、27の選択肢を書き直しました。五つの会話では、同じ場面に行き着いても、直前に何を聞いたかで書き出しが変わります。すみれと律子の物語には、すぐに答えを出せないときの返事を一つずつ加えました。英語版には、読み飛ばせる手記を21編収録。これまでのセーブデータで続きから遊べます。
+初めての散歩では、まず街を一枚。二枚目からは地図の下の「誰に会いたい？」も使えます。会えたら、彼女が仕事を上がる時刻を覚えておいてください。話の続きが気になったら、「読み返す」か「日付」を開けば、その人の小説に移れます。
 
 スマートフォンではブラウザ版がおすすめです。オフラインで遊ぶ場合はZIPをすべて展開し、`index.html` を開いてください。セーブデータはお使いのブラウザに保存されます。続きから遊ぶときは、同じ端末・ブラウザで、前回と同じページを開いてください。
 
@@ -102,9 +102,9 @@ The back row was almost empty. Ritsuko set her bag on the floor, and I put my ca
 
 Take your camera for a walk through Shinjuku. Meet seven people, each with a story that unfolds over ten days. You might miss a train, a phone call, or a joke she finally worked up the nerve to tell.
 
-Play in Traditional Chinese, Japanese, or English. The seven routes lead to 42 endings. RC19 added the photographer’s thoughts at 66 decisions. At 14 turning points, you can read what’s on his mind before choosing **Go ahead** or **Think again**. Press Esc to return to the choices before you commit.
+The game is available in Traditional Chinese, Japanese and English. Seven stories lead to 42 endings. At 14 turning points, read the photographer’s thoughts before you choose **Go ahead** or **Think again**. Esc also takes you back to the choices.
 
-RC20 revises the photographer’s inner monologue across all seven routes and rewrites 27 choices. Five conversations now carry your last question into the next scene. You can ask for more time in one new choice with Sumire and one with Ritsuko. The English game includes 21 optional notebook entries. You can continue from an existing save.
+Take a first picture of the street, then try **Find someone** below the map. Pay attention to when she gets off work. **Transcript** (**Log** on small screens) and **Dates** link to her walkthrough and the relevant chapters of the novel in Japanese and Traditional Chinese.
 
 On a phone, open the browser version. To play offline, extract the full ZIP and open `index.html`. Your browser stores your saves. To resume, use the same device, browser, and game entry point.
 

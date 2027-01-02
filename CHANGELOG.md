@@ -1,5 +1,21 @@
 # 夜明けの余白　更新履歴
 
+## 1.0 RC30　あの日の続き
+
+[Play](https://marvinsir.github.io/yohaku/?v=30)　｜　[攻略・遊び方・Walkthrough](https://marvinsir.github.io/yohaku/guide/?v=30)
+
+- 首頁標明上次停在街頭、約會或故事的哪一頁。初訪介紹可直接收起，選項藏在下方時才顯示「看選項」。從「回讀本幕」或「約會日曆」翻到她的攻略和小說。小優的名片讀到最後，也能翻到她在小說裡的那一頁。
+- タイトルに前回の場所や日付を表示。初めての街の説明は閉じられます。選択肢が画面の下に隠れたときは「選択肢へ」で移動。「読み返す」と「日付」から、その人の攻略と小説へ。優ちゃんの名刺の最後にも小説への入口があります。
+- Resume from a place, date or page. Close first-visit notes or jump to choices below the fold. Transcript (Log on small screens) and Dates now link to her guide and novel. The last page of Yū’s hidden story also leads to her passage.
+
+### RC25–RC30　驗收紀錄 ・ 動作確認 ・ Verification
+
+- 在 Edge 以自動化操作跑完 42 個結局 × 3 種語言，覆蓋 165 個主線節點、198 次十日篇流程。134 篇支線逐語言檢查。攻略三語合計比對 960 個步驟。
+- 中日長篇各 34 章。每版的八個互動場景各有兩個回答，長頁和分頁兩種讀法共測 64 組，確認回音、書籤與切換語言後的段落位置。
+- 另測舊檔、手動存讀、初訪與重訪、環境未讀提醒、隱藏番外、窄螢幕和橫向顯示。這些是瀏覽器測試，沒有收集玩家評分。既有公開短篇集、宣傳片和賀卡均保留。
+- 日中の長編はウェブ版を改稿。三言語で42の結末と134の寄り道を確認しました。従来の短編集とその電子書籍は別作品です。
+- Automated browser checks cover all 42 endings and 134 side stories per language. The long novel updates apply to the web editions. The earlier short-story collection remains available separately.
+
 ## 1.0 RC29　続きのしるし
 
 [Play](https://marvinsir.github.io/yohaku/?v=29)　｜　[攻略・遊び方・Walkthrough](https://marvinsir.github.io/yohaku/guide/?v=29)
