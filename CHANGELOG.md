@@ -1,5 +1,11 @@
 # 夜明けの余白　更新履歴
 
+## 1.0 RC69　納品の前の晩
+
+- 沖印店的週轉出了問題。七個人，十四種回應。選一件你肯開口的事。修正十二秒試聽的音量判斷。
+- 写真屋の支払いが迫る夜。七人から届く十四通りの返事。今度は自分から頼んでみる。十二秒の試聴の音量判定も修正。
+- The lab has bills due. Fourteen possible replies from seven friends. Ask for one thing. Also fixed the volume check on the twelve-second recordings.
+
 ## 1.0 RC68　十人目の花
 
 - なつ和沙紀替十個孩子準備獎品。花材、包裝和誰付工錢，得分開算。

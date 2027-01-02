@@ -622,6 +622,25 @@ for(mode=0;mode<3;mode++)for(let order of [[a,b],[b,a]])for(let pick of [0,1]){
 return hits
 }))})
 
+cases['69']=async()=>run(async({p,e,click})=>{console.log(await e(()=>{const ok=(v,t)=>{if(!v)throw Error(t)};mode=0;{let checks69=0,win=document.getElementById('modal10')
+ for(mode=0;mode<3;mode++){
+ s.seen=R.map(()=>['E1']);s.seen[0].push('E5');s.lastEnd17={0:'E5'};delete s.alt69;delete s.ask69;delete s.roll61
+ ok(!both61(4)&&!both61(5)&&paths69(-1).includes('switch69(0)'),'route')
+ switch69(0);ok(both61(4)&&both61(5)&&!can61(0)&&!entry61(0,'E5'),'alternate')
+ let before=JSON.stringify([s.seen,s.lastEnd17,s.slot10,s.fin])
+ for(let j=6;j>=0;j--)for(let p of [0,1]){
+ write61(j,p,true);eve69();ok(win.innerHTML.includes(w(aids69[j*3+p])),'offer');help69(j)
+ ok(win.innerHTML.includes(w(aids69[j*3+2]))&&asked69(),'accept')
+ write61(j,1-p,true);ok(!asked69(),'reset');checks69++}
+ ok(available69().length===7&&before===JSON.stringify([s.seen,s.lastEnd17,s.slot10,s.fin]),'preserve');switch69(0);ok(available69().length===5,'remove')
+ }
+ let vol=document.getElementById('vol');vol.value='52';onAir=true;s.room10=true;s.v13place=50;ok(canHear69(),'sound check')
+ let el=document.createElement('button'),status=document.createElement('small'),div=document.createElement('div');div.append(el,status)
+ if(!el.nextElementSibling)el.nextElementSibling=status
+ vol.value='0';listen63(el,1);ok(!player63&&!canHear69(),'zero');vol.value='55';onAir=false;listen63(el,0);ok(!player63&&!canHear69(),'muted')
+ return checks69}
+}))})
+
 ;(async()=>{
  const args=process.argv.slice(2)
  const selected=args.length?args:Object.keys(cases)

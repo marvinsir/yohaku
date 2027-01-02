@@ -917,7 +917,7 @@ home=function(){
  intro9=-1;index8=false;live8=null;test8=false
  let k=s.last9;if(!s.runs[k])k=R.findIndex((r,n)=>s.runs[n])
  let has=k>=0
- set9('<article class="cover9"><div class="hero"></div><div class="time9">12.31　 /　23:47　　 SHINJUKU</div><h1>夜明けの余白</h1><p>'+U('今晚是酒吧最後一晚營業。七卷底片，每卷的最後一張，拍的都是同一把空椅子。','今夜で店を閉める。七本のフィルムの最後に、同じ空っぽの椅子が写っていた。','The bar closes for good tonight. Seven rolls of film, each ending on the same empty chair.')+'</p><div class="start9"><button class="act8" onclick="'+(has?'begin('+k+',true)':'enter9(0)')+'">'+(has?U('繼續　','続きから　','Continue · ')+who7(k):U('開始故事','はじめる','Start story'))+'　▶</button>'+button(U('選擇七人故事','七人から選ぶ','Choose a story'),'rolls9()')+'</div><nav>'+button(U('重讀序幕','プロローグ','Prologue'),'enter9(0)')+button(U('分鏡回想','場面回想','Replay scenes'),'intro9=-1;reel8()')+button(U('手帳與結局','手帳・結末','Journal & endings'),'books9()')+'</nav>'+(done()===7?row(button(U('終章　／　第八把椅子','終章へ','Epilogue'),'mode?lend():last()')):'')+'<details><summary>'+U('玩法、顯示與聲音','遊び方・設定','Controls & settings')+'</summary>'+ps(U('點圖或台詞往下讀。「打量」可以留心她的神情和習慣，相處久了會多看出一些事。出現選項時，選一句想說的話。每卷各有十天可以相約，錯過可回到前一天。讀完七人的故事各一次，開啟終章。','絵か台詞をタップして進めます。「見つめる」で、少しずつ彼女の癖に気づきます。選択肢が出たら、言いたい言葉を選んでください。各人物の十日間は巻き戻せます。七人それぞれの結末を一つずつ読むと終章が開きます。','Choose Observe to notice new details as you grow closer. Tap the picture or dialogue to advance, then choose a reply. You can revisit days on each ten-day calendar. Reach one ending per person to unlock the epilogue.'))+'<nav>'+button(U('關於作品','作品情報','About'),'info10()')+'</nav></details><small class="caption9">'+U('成年角色。涉及脅迫、失蹤與死亡。親密片段可跳過。','登場人物は全員成人。強要、失踪、死の描写あり。親密な場面は選択制。一部抄訳。','Adult cast. Coercion, disappearances and death. Optional intimacy. Some scenes are abridged.')+'</small><small class="caption9">'+(can?U('進度自動保存在此瀏覽器','このブラウザに自動保存','Auto-saves in this browser'):U('此視窗無法存檔，請保持頁面開啟','保存できません。画面を閉じないでください','Session only. Keep this tab open.'))+'　/　1.0 RC68</small></article>')
+ set9('<article class="cover9"><div class="hero"></div><div class="time9">12.31　 /　23:47　　 SHINJUKU</div><h1>夜明けの余白</h1><p>'+U('今晚是酒吧最後一晚營業。七卷底片，每卷的最後一張，拍的都是同一把空椅子。','今夜で店を閉める。七本のフィルムの最後に、同じ空っぽの椅子が写っていた。','The bar closes for good tonight. Seven rolls of film, each ending on the same empty chair.')+'</p><div class="start9"><button class="act8" onclick="'+(has?'begin('+k+',true)':'enter9(0)')+'">'+(has?U('繼續　','続きから　','Continue · ')+who7(k):U('開始故事','はじめる','Start story'))+'　▶</button>'+button(U('選擇七人故事','七人から選ぶ','Choose a story'),'rolls9()')+'</div><nav>'+button(U('重讀序幕','プロローグ','Prologue'),'enter9(0)')+button(U('分鏡回想','場面回想','Replay scenes'),'intro9=-1;reel8()')+button(U('手帳與結局','手帳・結末','Journal & endings'),'books9()')+'</nav>'+(done()===7?row(button(U('終章　／　第八把椅子','終章へ','Epilogue'),'mode?lend():last()')):'')+'<details><summary>'+U('玩法、顯示與聲音','遊び方・設定','Controls & settings')+'</summary>'+ps(U('點圖或台詞往下讀。「打量」可以留心她的神情和習慣，相處久了會多看出一些事。出現選項時，選一句想說的話。每卷各有十天可以相約，錯過可回到前一天。讀完七人的故事各一次，開啟終章。','絵か台詞をタップして進めます。「見つめる」で、少しずつ彼女の癖に気づきます。選択肢が出たら、言いたい言葉を選んでください。各人物の十日間は巻き戻せます。七人それぞれの結末を一つずつ読むと終章が開きます。','Choose Observe to notice new details as you grow closer. Tap the picture or dialogue to advance, then choose a reply. You can revisit days on each ten-day calendar. Reach one ending per person to unlock the epilogue.'))+'<nav>'+button(U('關於作品','作品情報','About'),'info10()')+'</nav></details><small class="caption9">'+U('成年角色。涉及脅迫、失蹤與死亡。親密片段可跳過。','登場人物は全員成人。強要、失踪、死の描写あり。親密な場面は選択制。一部抄訳。','Adult cast. Coercion, disappearances and death. Optional intimacy. Some scenes are abridged.')+'</small><small class="caption9">'+(can?U('進度自動保存在此瀏覽器','このブラウザに自動保存','Auto-saves in this browser'):U('此視窗無法存檔，請保持頁面開啟','保存できません。画面を閉じないでください','Session only. Keep this tab open.'))+'　/　1.0 RC69</small></article>')
 }
 function audio9(){let b=document.getElementById('mix9');b.hidden=!b.hidden;document.getElementById('audition').open=true;window.scrollTo(0,0)}
 function books9(){intro9=-1;mode?lbook():journal();root.insertAdjacentHTML('beforeend',row(button(U('查看已收錄結局','結末を見る','Endings'),'mode?lbook():album()')))}
@@ -1209,7 +1209,7 @@ const basePaintQuiz=paint8,baseEndQuiz=finish8
 paint8=function(){if(!test8.preview){s.quiz10=structuredClone(test8);s.runs[6]=path.slice();save()}basePaintQuiz()}
 finish8=function(){if(!test8.preview)delete s.quiz10;baseEndQuiz()}
 function info10(){
- showDialog10('夜明けの余白　／　1.0 RC68',card10(19)+'<p><a style="color:inherit" href="https://github.com/marvinsir/yohaku/blob/main/CHANGELOG.md" target="_blank" rel="noopener">'+U('版本更新','更新履歴','Release notes')+'</a></p>'+ps(U('故事、美術與程式由 Marvin 與 AI 協作製作。新宿的地名沿用現實，人物、店家情節與通信內容均為虛構。\n每卷都有六種結局。讀完一種後再從初遇開始，有些選項才會出現。\n進度和信件保存在目前的瀏覽器。搬動檔案、清除網站資料或切換瀏覽器可能無法讀回。','企画・制作　Marvin / AI 共同制作。実在の地名を使用していますが、登場人物や店での出来事、メッセージは創作です。\n各話の結末は六つ。一度読み終えると、次の周回で選べる言葉が増えます。\n進行状況や手紙はこのブラウザに保存されます。ファイルの移動、サイトデータの削除、別のブラウザの使用で読み込めなくなる場合があります。','Created by Marvin with AI assistance. The place names are real. The characters, events and messages are fictional.\nEach story has six endings. Read one to unlock additional choices when you start that story again.\nProgress and letters stay in this browser. Moving the file, clearing site data or changing browsers can make saves unavailable.')))
+ showDialog10('夜明けの余白　／　1.0 RC69',card10(19)+'<p><a style="color:inherit" href="https://github.com/marvinsir/yohaku/blob/main/CHANGELOG.md" target="_blank" rel="noopener">'+U('版本更新','更新履歴','Release notes')+'</a></p>'+ps(U('故事、美術與程式由 Marvin 與 AI 協作製作。新宿的地名沿用現實，人物、店家情節與通信內容均為虛構。\n每卷都有六種結局。讀完一種後再從初遇開始，有些選項才會出現。\n進度和信件保存在目前的瀏覽器。搬動檔案、清除網站資料或切換瀏覽器可能無法讀回。','企画・制作　Marvin / AI 共同制作。実在の地名を使用していますが、登場人物や店での出来事、メッセージは創作です。\n各話の結末は六つ。一度読み終えると、次の周回で選べる言葉が増えます。\n進行状況や手紙はこのブラウザに保存されます。ファイルの移動、サイトデータの削除、別のブラウザの使用で読み込めなくなる場合があります。','Created by Marvin with AI assistance. The place names are real. The characters, events and messages are fictional.\nEach story has six endings. Read one to unlock additional choices when you start that story again.\nProgress and letters stay in this browser. Moving the file, clearing site data or changing browsers can make saves unavailable.')))
 }
 const oldRewind10=rewind7
 rewind7=function(j){if(j<=6)delete s.days10[i];oldRewind10(j)}
@@ -5807,7 +5807,7 @@ home=function(){
  c.querySelector('.start9').insertAdjacentHTML('afterend','<div class="access22"><button id="preferences22" onclick="setup22()">'+gear22+settingName22()+'</button></div>')
  const nav=root.querySelector('.top9')
  if(nav){
-   nav.firstElementChild.innerHTML='<span class="edition22">1.0　RC68</span>'
+   nav.firstElementChild.innerHTML='<span class="edition22">1.0　RC69</span>'
    nav.querySelector('#snd')?.setAttribute('title',U('切換遊戲聲音','ゲーム音声の切り替え','Toggle game sound'))
  }
  let old=c.querySelector('details:not(.treat15) summary')
@@ -7738,11 +7738,11 @@ scene(3,'E1',[3,3,3],[
 const style=document.createElement('style')
 style.textContent='.links95{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}.links95 a,.links95 button{flex:1 1 auto;min-height:44px;display:flex;align-items:center;justify-content:center;text-align:center;color:inherit!important;text-decoration:none;border:1px solid #91826996!important;border-radius:5px;font:inherit;font-size:15px!important;letter-spacing:.04em;padding:7px!important}.links95 a:hover,.links95 button:hover,.route95 button:hover{background:#b2966529!important}.route95{display:grid;gap:7px}.route95 button{display:flex;align-items:center;justify-content:space-between;gap:10px;width:100%;padding:12px 6px;border-bottom:1px solid #95846480!important}.route95 span{text-align:right;font-size:14px}.links95 summary{cursor:pointer;padding:10px}.links95 a:focus-visible{outline:2px solid currentColor}'
 document.head.append(style)
-const lang=()=>['zh','ja','en'][mode],guide=(k='')=>'<a target="_blank" rel="noopener" href="guide/index.html?v=68&amp;lang='+lang()+(k!==''?'&amp;route='+k:'')+'">'+U('散步與攻略','散歩の手引き','Walkthrough')+'　↗</a>'
+const lang=()=>['zh','ja','en'][mode],guide=(k='')=>'<a target="_blank" rel="noopener" href="guide/index.html?v=69&amp;lang='+lang()+(k!==''?'&amp;route='+k:'')+'">'+U('散步與攻略','散歩の手引き','Walkthrough')+'　↗</a>'
 const prevHome=home
 home=function(...args){
  const r=prevHome(...args),b=root.querySelector('.cover9 .readNovel23')
- if(b&&!root.querySelector('.links95'))b.insertAdjacentHTML('beforebegin','<div class="links95">'+guide()+'<a href="novel/'+(mode===2?'':lang()+'/')+'index.html?v=68" target="_blank" rel="noopener">'+U('圖文小說 · 九點以前','挿絵入り長編・九時になる前に','Illustrated novel · 日本語 / 繁中')+'　↗</a></div>')
+ if(b&&!root.querySelector('.links95'))b.insertAdjacentHTML('beforebegin','<div class="links95">'+guide()+'<a href="novel/'+(mode===2?'':lang()+'/')+'index.html?v=69" target="_blank" rel="noopener">'+U('圖文小說 · 九點以前','挿絵入り長編・九時になる前に','Illustrated novel · 日本語 / 繁中')+'　↗</a></div>')
  return r
 }
 const oldMap=renderMap15,findLabel=()=>U('想遇見誰？','誰に会いたい？','Find someone')
@@ -7874,7 +7874,7 @@ function run(){
  if(!can)para+='<p class="note24">'+u('瀏覽器未能儲存，進度僅留在本頁。','保存できません。このページを離れると進行状況が失われます。','Storage unavailable. Progress will last only on this page.')+'</p>'
  const prev=y.at?action('back','← '+u('前一頁','前へ','Back')):''
  const more=end?action('again',u('從頭重讀','最初から','Read again'))+action('close',u('收好名片','名刺をしまう','Keep the card'),'act24'):!p.ops.length?action('next',u('下一頁','次へ','Next')+' →','act24'):action('choose',u('選擇回應','返事を選ぶ','See choices')+' ↓','jump24')
- if(end)para+='<p class="yuNovel30"><a target="_blank" rel="noopener" href="novel/'+(mode===2?'index.html?v=68&amp;route=7':(mode===1?'ja':'zh')+'/index.html?v=68&amp;ch=24&amp;p=77')+'">'+u('小說裡的小優','小説の優ちゃん','Yū in the novel · JA / 繁中')+' ↗</a></p>'
+ if(end)para+='<p class="yuNovel30"><a target="_blank" rel="noopener" href="novel/'+(mode===2?'index.html?v=69&amp;route=7':(mode===1?'ja':'zh')+'/index.html?v=69&amp;ch=24&amp;p=77')+'">'+u('小說裡的小優','小説の優ちゃん','Yū in the novel · JA / 繁中')+' ↗</a></p>'
   const count='<small>'+pad(y.at+1)+' / '+pages.length+'</small>'
  mount(txt(p.title),progress+notice+para+stamp+(buttons?'<div class="actlist24">'+buttons+'</div>':''),prev+count+more,name()+'　/　'+p.date+'　'+p.time)
  if(buttons){
@@ -7970,8 +7970,8 @@ function bridge40(k){
 function related30(k){
  if(!Number.isInteger(k)||k<0||k>6)return ''
  const ch=[24,27,20,2,8,17,13][k],lang=['zh','ja','en'][mode]
- const href=mode===2?'novel/index.html?v=68&route='+k:'novel/'+lang+'/index.html?v=68&ch='+ch
- return '<nav class="related30"><a target="_blank" rel="noopener" href="guide/index.html?v=68&amp;lang='+lang+'&amp;route='+k+'">'+U('她的攻略','この人の攻略','Her walkthrough')+' ↗</a><a target="_blank" rel="noopener" href="'+href.replaceAll('&','&amp;')+'">'+U('從小說第 '+ch+' 章讀起','小説の第'+ch+'章から読む','Novel · JA / 繁中')+' ↗</a>'+bridge40(k)+'</nav>'
+ const href=mode===2?'novel/index.html?v=69&route='+k:'novel/'+lang+'/index.html?v=69&ch='+ch
+ return '<nav class="related30"><a target="_blank" rel="noopener" href="guide/index.html?v=69&amp;lang='+lang+'&amp;route='+k+'">'+U('她的攻略','この人の攻略','Her walkthrough')+' ↗</a><a target="_blank" rel="noopener" href="'+href.replaceAll('&','&amp;')+'">'+U('從小說第 '+ch+' 章讀起','小説の第'+ch+'章から読む','Novel · JA / 繁中')+' ↗</a>'+bridge40(k)+'</nav>'
 }
 function step30(f,inner,nav){
  const target=inner.querySelector('.choices,.take')
@@ -8472,8 +8472,9 @@ function can61(k,id='',empty=false){
  return !!a&&seen.includes(a)&&!['0E5','1E4','1E5','2E4','3E4','4E4','6E4'].includes(k+a)
 }
 function both61(j){
+ if(!Number.isInteger(j)||!pairs61[j])return false
  const [a,b]=pairs61[j]
- return !!links61[j]&&can61(a)&&can61(b)
+ return !!links61[j]&&active69(a)&&active69(b)
 }
 function mark61(j){
  const a=ledger61()[j]
@@ -8488,11 +8489,12 @@ function entry61(k=-1,id='',g=-1){
  const choices=pairs61.map((_,j)=>j).filter(j=>(focus<0||pairs61[j].includes(focus))&&both61(j))
  const fresh=choices.find(j=>!mark61(j)?.done)
  const label=U('另一卷底片','もう一本のフィルム','Another roll')
- return '<div class="roll61">'+button((fresh!=null?'●　':'')+label+'　'+(fresh!=null?esc(w(links61[fresh].name)):'')+'　›','open61('+focus+')')+'</div>'
+ return '<div class="roll61" data-focus="'+focus+'">'+button((fresh!=null?'●　':'')+label+'　'+(fresh!=null?esc(w(links61[fresh].name)):'')+'　›','open61('+focus+')')+'</div>'
 }
 function write61(j,pick,done){
  if(!both61(j)||![0,1].includes(pick)||typeof done!=='boolean')return false
  let notes={...ledger61(),[j]:{pick,done}}
+ if(s.ask69?.j===j&&s.ask69.pick!==pick)delete s.ask69
  s.roll61={v:1,notes};save();return true
 }
 function body61(j,phase,tryPick){
@@ -8518,7 +8520,7 @@ function open61(k=-1){
  }
  if(!lines)lines='<p>'+U('相簿裡的底片還沒接上。換一卷看看，或回到手帳重讀另一個結局。','まだ重なるコマがありません。別の物語を読むか、手帳でほかの結末を開いてみてください。','No shared frame yet. Read another story or revisit a different ending.')+'</p>'
  if(!links61.length)lines=paper57(k,-1)||lines
- present61(U('另一卷底片','もう一本のフィルム','Another roll'),'<p>'+intro+'</p>'+lines)
+ present61(U('另一卷底片','もう一本のフィルム','Another roll'),'<p>'+intro+'</p>'+overview69(k)+lines+paths69(k))
 }
 function read61(j,again=false){
  if(!both61(j))return open61(focus61)
@@ -8535,7 +8537,7 @@ const base61=model
 model=function(k,q){
  let m=base61(k,q)
  if(q.p.length===13&&!q.skip){
- for(let j=0;j<pairs61.length;j++)if(pairs61[j][1]===k&&both61(j)&&mark61(j)?.done)m.x+='\n\n'+U('另一卷底片','もう一本のフィルム','Another roll')+'　·　'+w(links61[j].echo[mark61(j).pick])
+ for(let j=0;j<pairs61.length;j++)if(pairs61[j][1]===k&&both61(j)&&mark61(j)?.done)m.x+='\n\n'+U('另一卷底片','もう一本のフィルム','Another roll')+'　·　'+links61[j].year+'　'+w(links61[j].echo[mark61(j).pick])
  }
  return m
 }
@@ -8570,7 +8572,7 @@ function stop63(){
 }
 function listen63(el,p){
  if(player63){stop63();return}
- if(!onAir||!mainLevel41()||!volume13('place')){el.nextElementSibling.textContent=U('目前靜音。可在設定開啟聲音並調高環境音。','消音中です。設定で音声と環境音をご確認ください。','Muted. Check sound and ambience in Settings.');return}
+ if(!canHear69()){el.nextElementSibling.textContent=U('目前靜音。可在設定開啟聲音並調高環境音。','消音中です。設定で音声と環境音をご確認ください。','Muted. Check sound and ambience in Settings.');return}
  let a=player63={el,label:el.textContent}
  try{
  ensureAudio41();buses13()
@@ -8598,6 +8600,51 @@ links61[4]={"year":"2024.11","name":["七件裙子，一張單","七着で一枚
 links61[5]={"year":"2025.02","name":["十一點的窗戶","午前十一時の窓","The window at eleven"],"scene":["仲介說，花店的夜班也可以問，先別付錢。另一條訊息保證，付一筆費用，明天就能有一家白天上班的公司替她接電話。千景把兩個號碼抄開。「這兩家做的生意不一樣。」","花屋の夜勤でも管理会社に聞いてみる、入金はまだ、と仲介から。別の業者は、お金を払えば明日から昼の勤務先として電話に出るという。千景は番号を別々に書いた。「この二軒、商売が違うよ」","One agent will ask management about night shifts at the florist. Another sells a fictitious daytime employer. Chikage writes the numbers separately. “They’re selling different things.”"],"actions":[["「上個月那張薪資單，先問對方收不收？」","「先月の給与明細でいいか、聞いてみる？」","“Ask whether they take last month’s pay slip?”"],["「妳回家睡覺，大概是幾點？」","「帰って寝るの、何時ごろ？」","“When do you actually go to sleep?”"]],"replies":[["なつ自己打電話。對方要看連續三個月。她一共只做了兩個月，問能不能加上雇用合約。千景坐在旁邊，一句也沒替她答。","なつが自分で電話した。直近三か月分と言われた。まだ二か月しかない。雇用契約書も添えたらどうか。千景は横から口を挟まなかった。","Management asks for three months. Natsu has worked two. She asks whether her contract might help. Chikage lets her do the talking."],["上午十一點再去一次。鐵捲門拉起來，正下方的洗衣店開始卸貨。なつ站在房裡，手指跟著地板一下一下打拍子。","午前十一時にもう一度見た。真下のクリーニング店がシャッターを開けて荷を下ろす。なつの指が床の揺れに合わせて拍子を取った。","They return at eleven. The cleaners downstairs raise the shutter and unload. Natsu taps in time with the floor."]],"after":[["第一家沒過。第二家願意連合約一起看。隔週，看房通知寄到她自己的信箱，沒人拿走那筆「上班費」。","一軒目は通らなかった。二軒目は契約書も見てくれる。翌週、内見の案内がなつ宛てに届いた。架空の会社に払うはずだったお金は手元に残った。","The first says no. A second will consider the contract. The viewing notice comes to Natsu. The money for the fake job stays in her account."],["「這間不要。」她第一次先回絕了房子。千景陪她走到另一棟。那裡窗戶朝北。她問，薄荷要擺在哪裡？","「ここ、やめます」初めてなつのほうから断った。千景と歩いて次の部屋へ。北向きの窓。「ミント、どこに置こう」","“I’ll pass.” Her first refusal. She and Chikage walk to the next place. A north window. “Where would I put the mint?”"]],"echo":[["なつ拿出兩張薪資單和一份合約。她說，這回名字全是自己的。","明細が二枚と契約書が一通。「今度は全部、私の名前だよ」","Two pay slips and a contract. “My name on all three.”"],["なつ把下次看房改到上午十一點。那是她睡得最熟的時候。","次の内見は十一時。なつが一番深く眠る時間だ。","The next viewing is at eleven, the hour she normally sleeps deepest."]],"tip":["夜班本身不代表一定符合居住支援資格。先問可接受哪些真實文件、初期費用及保證條件。需要協助時可按所在地、收入與家庭情況查居住支援法人。不同房源要求各異。","夜勤だけで支援対象と決まるわけではない。実際に出せる書類、初期費用、保証の条件を確認する。必要なら地域や世帯状況に合う居住支援法人に相談を。審査条件は物件ごとに異なる。","Night work alone doesn’t determine eligibility. Ask about real documents, upfront costs and guarantees. Local housing support groups have different criteria. The paperwork here is specific to this property."],"pub":"国土交通省","url":"https://www.mlit.go.jp/jutakukentiku/house/jutakukentiku_house_fr7_000026.html"}
 
 links61[6]={"year":"2025.12","name":["最後一名的花","十人目の花","The tenth flower"],"scene":["保齡球館的大堂還有兩座開幕花籃。沙紀說，明天有十個孩子來比賽，經費只夠前三名的花。なつ把剪刀合上。「先等一下。那花是誰的？」","ボウリング場のロビーに、開店祝いのスタンド花が二基残っている。明日の子ども大会は十人。花代は三位までしか出ないと沙紀が言う。なつは鋏を閉じた。「ちょっと待って。あれ、誰のお花？」","Two opening-day flower stands are still in the bowling alley lobby. Ten kids play tomorrow. Saki only has a budget for the top three. Natsu closes her shears. “Wait. Whose flowers are those?”"],"actions":[["請沙紀問館長，なつ問送花的店。","沙紀は支配人に、なつは届けた花屋に聞く。","Have Saki check with the manager and Natsu call the florist."],["把三束的預算攤開，問十枝夠不夠。","花束三つ分の予算で、十本頼めるか聞く。","Ask if the budget for three bouquets covers ten stems."]],"replies":[["館長也想送給孩子。花店明早來收架子，說花可以留下。挑到第九枝，なつ搖搖頭。「剩下的，撐不到明天。」","支配人も賛成だった。花屋は明朝スタンドだけ引き取るという。九本目でなつが首を振った。「あとは明日までもたないね」","The manager agrees. The florist will collect just the stands tomorrow. At nine good stems Natsu shakes her head. “The rest won’t last the night.”"],["「十枝行。要十個蝴蝶結，得算我一個鐘頭。」沙紀把店裡的價目表翻過來，認真地算起自己的時薪。","「十本ならいける。リボンを十個結ぶなら、私の時給も一時間分ね」沙紀は料金表を裏返し、自分の時給を計算し始めた。","“Ten stems, yes. Ten bows, add an hour of my time.” Saki turns over the lane rates and starts working out her own hourly pay."]],"after":[["沙紀照價訂了十枝。九枝舊的放在櫃檯，等家長來接人。なつ量了一遍，十枝都剪得一樣長。","沙紀は十本、ちゃんと値段を聞いて注文した。昨日の九本は迎えに来る家族のために受付へ。なつは十本の丈をきっちり揃えた。","Saki orders ten fresh stems at the quoted price. The nine go on the counter for the families. Natsu measures and trims all ten to the same length."],["沙紀訂了十枝，親手捲十個紙筒。なつ剪得一樣長。第十個孩子走到門口又回來，問能不能把分數也寫在紙上。","沙紀は十本注文し、包み紙を自分で十枚巻いた。なつが丈を揃えた。十番目の子が入口から戻ってくる。「ここに点数も書いていい？」","Saki orders ten and rolls the paper sleeves herself. Natsu cuts the stems even. The last child doubles back at the door. “Can I put my score on here too?”"]],"echo":[["櫃檯上那九枝，是給來接孩子的人的。","受付の九本は、迎えに来た人の分。","The nine on the counter are for the people picking them up."],["第十個孩子把分數寫在花的包裝紙上。","十番目の子は包み紙に点数を書いた。","The tenth child wrote a score on the wrapper."]],"tip":["開幕花能不能分送，先問收花的店。花架、桶子可能約好由花店回收，連同時間一起確認。","祝い花を分けていいかは、まず贈られたお店に。スタンドや桶は花屋が回収することもあるので、時間も確かめておく。","Ask the recipient before sharing opening flowers. Check whether the florist is collecting the stands and buckets, and when."],"pub":"花の部屋","url":"https://hananoheya.com/faqs/haisou8"}
+
+const aids69=[["「把交班表翻過來。今天還剩幾張沒印？」沙紀陪你把件數數了一遍。","「引き継ぎ表、裏返して。今日、あと何枚焼くの？」沙紀と二人で数え直す。","“Turn the handover sheet over. How many prints left?” Saki counts again with you."],["沙紀訂兩張證件照。「明天取。今天別為了我多開一趟機器。」","証明写真を二枚、と沙紀。「明日取りに来る。私のために機械、もう一度動かさないでね」","Saki orders two ID prints. “Tomorrow. Don’t start the machine up again for me.”"],["沙紀念著取件時間，你劃掉了今晚十一點那一欄。","沙紀が受け取りの時刻を読み上げる。夜十一時の欄に線を引いた。","Saki reads out pickup times. You cross out tonight’s eleven o’clock slot."],["すみれ聽見捲簾門又響了。「不是說打烊了？去把門口那盞燈也關上。」","シャッターの音がまたした。「もう閉めたんでしょ。表の電気も消してきて」とすみれ。","Sumire hears the shutter rattle again. “I thought you closed. Turn off that sign too.”"],["「你擱杯子的聲音跟真帆那次一樣。換左手試試？」すみれ聽出來了。","「カップ、真帆さんのときと同じ音がした。左手で持ってみたら？」すみれには分かったらしい。","“Your cup sounds like Maho’s did. Try the other hand?” Sumire heard it."],["你把手機擱在桌上。她聽著你把東西一件件收好，才道晚安。","スマホを机に置いた。すみれは俺が片づける音を最後まで聞いて、おやすみを言った。","You set the phone down. She listens until everything is put away, then says goodnight."],["真帆傳來店門口的相片，圈好快遞員能停車的地方。「下回別自己送了。運費寫進報價。」","店先の写真に、集荷の車が止まれる場所が丸で囲ってある。真帆だ。「今度は自分で届けないの。送料も見積もりに入れて」","Maho circles a spot for courier pickup outside the shop. “Next time, put delivery in the quote. You don’t have to carry everything yourself.”"],["「上次叫律子寫她少賺了多少。你這一趟送貨，店要關多久？」真帆等著你算。","「律子さんには休んだ分も書いてって言ったよね。その配達でお店を何時間閉めるの？」真帆が返事を待っている。","“Remember the time Ritsuko put a cost on a missed shift? How long do you close for one delivery?” Maho waits."],["你把送貨和郵寄分兩行寫好，拍給真帆。她回了一個大圈。","手渡しと郵送、二行に分けて撮って送ると、真帆から花丸が返ってきた。","You send Maho the new quote with pickup and shipping on separate lines. She gives it a gold star."],["「問過才知道啊。」律子把你的催款訊息從頭念了一遍。「念完了。你還沒問他哪天付。」","「聞かないと分かんないよ」律子が俺の催促の文面を読み上げた。「はい、おしまい。で、いつ払うかはどこに書いてあるの？」","Ritsuko reads your reminder aloud. “That’s the whole thing. Where do you ask when they’ll pay?”"],["律子問：「對方說結了，你看過存摺了嗎？」你把手機裡那張截圖關掉。","「振り込んだって、通帳は見た？」律子に言われて、振込画面のスクショを閉じた。","“They said they paid. Did you check your account?” Ritsuko asks. You close the screenshot."],["你向客戶確認了匯款日期。律子在那頭嚼著什麼。「嗯。你吃飯了嗎？」","振込予定日を先方に確かめた。律子が何か食べている。「うん。そっちは、ごはん食べた？」","You confirm the payment date. Ritsuko is chewing something. “Good. Did you eat?”"],["美緒把你的相機背帶放長兩公分。「別人穿什麼鞋你都看，你自己穿了件厚大衣倒不算了。」","美緒がストラップを二センチ伸ばした。「人の靴まで見るくせに、自分が厚いコート着たの、勘定に入れてないでしょ」","Mio lets the strap out two centimetres. “You notice everyone’s shoes but forget your own winter coat.”"],["美緒翻過你的訂單。「改七件裙子，我收七件的錢。你加洗這七張，怎麼沒記？」","美緒が注文票をめくる。「私、七着直したら七着分もらうよ。焼き増し七枚、なんで書かないの？」","Mio flips your order over. “I bill for seven dresses. Where are your seven reprints?”"],["「還有哪裡不舒服？」你剛想說沒有，美緒已經拉開椅子。你坐下來，慢慢揉著肩。","「ほかに、しんどいとこは？」ないよ、と答える前に美緒が椅子を引いた。腰を下ろして、ゆっくり肩を揉んだ。","“Where else does it hurt?” Before you can say nowhere, Mio draws up a chair. You sit down and rub your shoulder."],["千景問你要了正式的報價單。「明天店裡開會。拿張收據去，人家怎麼批？」","千景が見積書を一枚くれと言う。「明日お店で話すの。領収書を持ってってどうするのよ」","Chikage asks for an estimate. “The meeting’s tomorrow. I can hardly get approval with a receipt.”"],["「十一點不行。那是你睡覺的時候。」千景把試拍挪到下午三點。","「十一時はだめ。あんたが寝てる時間じゃない」千景はテスト撮影を午後三時にずらした。","“Eleven? That’s when you sleep.” Chikage moves the test shoot to three."],["你收下拍攝訂金。千景拿回收據，摺好放進店裡的錢包。","撮影の内金を受け取った。千景は領収書を二つに折って店の財布にしまった。","You take the deposit. Chikage folds the receipt into the bar’s wallet."],["なつ在取件單上填了九張。「那天等著接孩子的人，也想要照片。這回你把裁切費算進去。」","なつは注文票に九枚と書いた。「迎えに来た人たちも写真が欲しいって。今度は紙を切る手間も入れてね」","Natsu orders nine prints. “The families want photos too. Charge for trimming this time.”"],["なつ拿出十個紙套的工錢，照著給你算一遍。「你切相紙，一個鐘頭也得算吧。」","十枚分の包み代を例に、なつが計算してみせる。「印画紙を切る一時間だって、入れなきゃ」","Natsu shows you the cost of wrapping ten flowers. “Isn’t an hour trimming prints worth something too?”"],["你把裁切費填進下一張報價單。なつ又幫你數了一遍有幾個零。","次の見積書に裁断料を書いた。なつが桁をもう一度確かめてくれた。","You add trimming to your next estimate. Natsu double-checks the amount."]]
+const canHear69=()=>!!(onAir&&Number(document.getElementById('vol')?.value)>0&&volume13('place')>0)
+function active69(k){return can61(k)||!!s.alt69?.[k]&&can61(k,s.alt69[k])}
+const available69=()=>pairs61.map((p,j)=>j).filter(j=>both61(j)&&mark61(j)?.done)
+const asked69=()=>!!s.ask69&&available69().includes(s.ask69.j)&&mark61(s.ask69.j)?.pick===s.ask69.pick
+function paths69(k){
+ let h=''
+ for(let a=0;a<7;a++){
+  if(can61(a)||k>=0&&!pairs61.some(pair=>pair.includes(a)&&pair.includes(k)))continue
+  let other=(s.seen[a]||[]).find(id=>can61(a,id))
+  if(!other){h+='<p>'+esc(face16(a))+'　·　'+(s.seen[a]?.length?U('還需要一個能繼續聯絡的結局','連絡の続く結末を読む','Read a different ending with contact'):U('還沒讀完她的故事','まだ結末を読んでいません','Finish her story'))+'</p>';continue}
+  let selected=active69(a)
+  h+=button(esc(face16(a))+'　·　'+other+'　'+(selected?U('這卷已接上，按此取消','このフィルムで使用中・解除','In this roll · remove'):U('只在這卷接上讀過的結局','このフィルムだけで使う','Use this ending in this roll')),'switch69('+a+')')
+ }
+ return (k<0?'':button(U('看整卷底片','フィルム全体を見る','See entire roll'),'open61(-1)'))+(h?'<details class="source61" '+(!pairs61.some((p,j)=>(k<0||p.includes(k))&&both61(j))?'open':'')+'><summary>'+U('還能接上誰的故事','つながる人を探す','Find more connections')+'</summary>'+h+'</details>':'')
+}
+function switch69(k){
+ let id=(s.seen[k]||[]).find(x=>can61(k,x))
+ if(!id||can61(k))return
+ s.alt69={...s.alt69,[k]:active69(k)?'':id};save();open61(focus61)
+}
+const name69=()=>U('交件前一夜','納品の前の晩','Delivery Eve')
+function overview69(k){
+ let a=available69()
+ return a.length?button((asked69()?'✓　':'●　')+name69()+'　·　'+a.length+' / 7','eve69()'):''
+}
+function help69(j){
+ if(!available69().includes(j))return
+ s.ask69={j,pick:mark61(j).pick};save();eve69()
+}
+function eve69(){
+ let a=available69();if(!a.length)return open61(focus61)
+ let who=j=>esc(face16(pairs61[j][0])),ask=j=>button(w(aids69[j*3+mark61(j).pick])+'<br><small>↳ '+who(j)+'　'+U('「那，拜託妳了。」','「じゃあ、頼んでもいい？」','“Could you help?”')+'</small>','help69('+j+')')
+ let h='<p>'+U('沖印機修好了。三筆款子還沒回來，零件錢明天就得付。你在手機上打了七次「沒事」。最後一次，沒發出去。','プリンターは直った。入金待ちが三件。部品代の支払いは明日だ。七度目の「大丈夫」は、送らずに消した。','The printer works. Three invoices unpaid. Parts due tomorrow. For the seventh time you type “I’m fine.” This time you delete it.')+'</p>'
+ let j=asked69()?s.ask69.j:-1
+ if(j>=0)h+='<aside><b>'+who(j)+'</b><p>'+w(aids69[j*3+mark61(j).pick])+'</p><p>'+w(aids69[j*3+2])+'</p><p>'+U('你打電話問維修店，能不能分兩次付。對方說得問會計。你在日曆上寫下明早要再打一遍的時間。','修理屋に、二回に分けて払えないか聞いた。経理に聞いてみるという。明日、かけ直す時刻をカレンダーに書いた。','You ask the repair shop about paying in two parts. They need to check with accounts. You write down when to call again tomorrow.')+'</p></aside>'
+ if(j<0)h+='<p>'+U('選一個人回話。稍後可以改。','一人に返事を書く。あとから選び直せます。','Reply to one person. You can change your mind.')+'</p>'
+ let rest=a.filter(i=>i!==j).map(ask).join('')
+ h+=j<0?rest:rest?'<details><summary>'+U('如果回了另一封','別の人に返すなら','What if I asked someone else?')+'</summary>'+rest+'</details>':''
+ present61(name69(),h+button('‹ '+U('底片袋','ネガ袋','Back to roll'),'open61('+focus61+')'))
+}
+document.getElementById('modal10').addEventListener('close',()=>{
+ for(let el of root.querySelectorAll('.roll61[data-focus]'))el.outerHTML=entry61(-1,'',Number(el.dataset.focus))
+})
 
 home()
 open48()
