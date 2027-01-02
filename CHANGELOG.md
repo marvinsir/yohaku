@@ -1,5 +1,11 @@
 # 夜明けの余白　更新履歴
 
+## 1.0 RC39　写真の裏
+
+- 回顧可翻看照片背後的原文、重回段落。校對人物語氣、道具、時間和雙語定位。
+- 写真の裏に、その場面の一節を添えました。呼び方や小道具、時系列を見直し、日中の段落を照合しました。
+- Turn a print over to read its original passage. Checked story continuity and bilingual anchors.
+
 ## 1.0 RC38　行間の景色
 
 - 在原文的轉折處加入場景小圖與聲音變化。可以關閉插圖，安靜地只讀文字。

@@ -22,13 +22,13 @@ for(const type of ['scroll','resize','pageshow'])window.addEventListener(type,wa
 modal.addEventListener('close',watch33)
 document.addEventListener('visibilitychange',watch33)
 function prints33(who){
- return entries33.map((_,id)=>id).filter(id=>st.seen33.includes(id)&&(who===-2||owner33(entries33[id][0])===who))
+ return entries33.map((_,id)=>id).filter(id=>st.seen33.includes(id)&&(who===-2||(entries33[id][0]===23&&entries33[id][1]===84?7:owner33(entries33[id][0]))===who))
  .sort((a,b)=>entries33[a][0]-entries33[b][0]||entries33[a][1]-entries33[b][1])
 }
 function album33(who=-2,from=false,offset=0){
  if(!modal.open)collect33()
  const all=prints33(-2),sel=prints33(who)
- const options=[tr31('全部','すべて'),tr31('街景','街の風景'),...short.slice(0,7)]
+ const options=[tr31('全部','すべて'),tr31('街景','街の風景'),...short]
  const filters=options.map((v,i)=>'<button aria-pressed="'+(who===i-2)+'" onclick="album33('+(i-2)+','+from+')">'+v+'</button>').join('')
  const list=sel.map(id=>'<button onclick="open31('+id+','+who+','+from+',modal.scrollTop)">'+plate31(plates31[id][0],title31(plates31[id]))+'<span>'+pad(entries33[id][0]+1)+'　'+e(title31(plates31[id]))+'</span></button>').join('')
  const hint=tr31('讀到插圖時，就會在這裡留下一張照片。','読み進めると、ここに挿絵が一枚ずつ増えていきます。')

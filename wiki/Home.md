@@ -2,17 +2,17 @@
 
 [線上遊玩 ・ 本編を遊ぶ](https://marvinsir.github.io/yohaku/?v=30)　｜　[Play in your browser](https://marvinsir.github.io/yohaku/?v=30)　｜　[七人側寫 ・ 七人の横顔](https://marvinsir.github.io/yohaku/people/)　｜　[離線版 ZIP](https://github.com/marvinsir/yohaku/archive/refs/heads/main.zip)
 
-**遊戲 1.0 RC30　／　互動小說 RC38「行間の景色」**　｜　[更新履歷 ・ 更新履歴 ・ Release notes](https://github.com/marvinsir/yohaku/blob/main/CHANGELOG.md)
+**遊戲 1.0 RC30　／　互動小說 RC39「写真の裏」**　｜　[更新履歷 ・ 更新履歴 ・ Release notes](https://github.com/marvinsir/yohaku/blob/main/CHANGELOG.md)
 
 <!-- release-summary -->
-在原文的轉折處加入場景小圖與聲音變化。可以關閉插圖，安靜地只讀文字。
+回顧可翻看照片背後的原文、重回段落。校對人物語氣、道具、時間和雙語定位。
 
-物語の節目に挿絵を添え、場所が変わるところで音も切り替えます。本文のみの表示も選べます。
+写真の裏に、その場面の一節を添えました。呼び方や小道具、時系列を見直し、日中の段落を照合しました。
 
-Illustrations and sound transitions at selected passages, plus a text-only mode.
+Turn a print over to read its original passage. Checked story continuity and bilingual anchors.
 <!-- /release-summary -->
 
-[攻略・遊び方・Walkthrough](https://marvinsir.github.io/yohaku/guide/?v=30)　｜　[互動長篇《九點以前》](https://marvinsir.github.io/yohaku/novel/zh/?v=38)　｜　[長編小説『九時になる前に』](https://marvinsir.github.io/yohaku/novel/ja/?v=38)
+[攻略・遊び方・Walkthrough](https://marvinsir.github.io/yohaku/guide/?v=30)　｜　[互動長篇《九點以前》](https://marvinsir.github.io/yohaku/novel/zh/?v=39)　｜　[長編小説『九時になる前に』](https://marvinsir.github.io/yohaku/novel/ja/?v=39)
 
 有一張送貨單，她的簽名一圈兜進了你的經手人欄。千景的故事裡藏著一篇獨立番外。七條主線也添了些下班後的談話。想查原來的報導，到「手帳與結局」打開「沖印店的剪報簿」。其中兩篇涉及死亡的短篇可以略過。
 

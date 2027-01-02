@@ -4,17 +4,17 @@
 
 [繁體中文](#zh-hant)　｜　[日本語](#ja)　｜　[English](#en)　｜　[小說・小説・Stories](#seven-rolls)
 
-**遊戲 1.0 RC30　／　互動小說 RC38「行間の景色」**　｜　[更新履歷 ・ 更新履歴 ・ Release notes](CHANGELOG.md)
+**遊戲 1.0 RC30　／　互動小說 RC39「写真の裏」**　｜　[更新履歷 ・ 更新履歴 ・ Release notes](CHANGELOG.md)
 
 <!-- release-summary -->
-在原文的轉折處加入場景小圖與聲音變化。可以關閉插圖，安靜地只讀文字。
+回顧可翻看照片背後的原文、重回段落。校對人物語氣、道具、時間和雙語定位。
 
-物語の節目に挿絵を添え、場所が変わるところで音も切り替えます。本文のみの表示も選べます。
+写真の裏に、その場面の一節を添えました。呼び方や小道具、時系列を見直し、日中の段落を照合しました。
 
-Illustrations and sound transitions at selected passages, plus a text-only mode.
+Turn a print over to read its original passage. Checked story continuity and bilingual anchors.
 <!-- /release-summary -->
 
-[攻略・遊び方・Walkthrough](https://marvinsir.github.io/yohaku/guide/?v=30)　｜　[互動長篇《九點以前》](https://marvinsir.github.io/yohaku/novel/zh/?v=38)　｜　[長編小説『九時になる前に』](https://marvinsir.github.io/yohaku/novel/ja/?v=38)
+[攻略・遊び方・Walkthrough](https://marvinsir.github.io/yohaku/guide/?v=30)　｜　[互動長篇《九點以前》](https://marvinsir.github.io/yohaku/novel/zh/?v=39)　｜　[長編小説『九時になる前に』](https://marvinsir.github.io/yohaku/novel/ja/?v=39)
 
 **聽聽看看**　送去黃金街的那袋照片，收件人只寫了「星期三」。初次走到一個地方，先讀一段沖印店的往事。再來時，街圖上的紅點會告訴你哪裡有新動靜。
 
