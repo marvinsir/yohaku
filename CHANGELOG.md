@@ -1,5 +1,11 @@
 # 夜明けの余白　更新履歴
 
+## 1.0 RC59　九時前の余白
+
+- 中日互動小說各補七則家庭回憶與第 31 章七張紙條。三語攻略分列無劇透提示和戀人分支，附章節直達。
+- 中日両版に家の話を七つと第31章の紙片を七つ追加。三言語の攻略で、ヒントと結末別の手順を分けました。
+- Both interactive editions add seven family memories and seven pieces in chapter 31. The guide keeps spoilers behind a second fold.
+
 ## 1.0 RC58　半日の値段
 
 - 七次家庭記憶接入第八天，你可以先問一句或等她再說。沖印店臨時出事時，交班、打電話、遲到後怎麼解釋，都會改變男主往後的做法。

@@ -1,27 +1,37 @@
 # 夜明けの余白　｜　遊戲手冊
 
-[線上遊玩 ・ 本編を遊ぶ](https://marvinsir.github.io/yohaku/?v=58)　｜　[Play in your browser](https://marvinsir.github.io/yohaku/?v=58)　｜　[七人側寫 ・ 七人の横顔](https://marvinsir.github.io/yohaku/people/)　｜　[離線版 ZIP](https://github.com/marvinsir/yohaku/archive/refs/heads/main.zip)
+[線上遊玩 ・ 本編を遊ぶ](https://marvinsir.github.io/yohaku/?v=59)　｜　[Play in your browser](https://marvinsir.github.io/yohaku/?v=59)　｜　[七人側寫 ・ 七人の横顔](https://marvinsir.github.io/yohaku/people/)　｜　[離線版 ZIP](https://github.com/marvinsir/yohaku/archive/refs/heads/main.zip)
 
-**1.0 RC58「半日の値段」**　｜　[更新履歷 ・ 更新履歴 ・ Release notes](https://github.com/marvinsir/yohaku/blob/main/CHANGELOG.md)
+**1.0 RC59「九時前の余白」**　｜　[更新履歷 ・ 更新履歴 ・ Release notes](https://github.com/marvinsir/yohaku/blob/main/CHANGELOG.md)
 
 <!-- release-summary -->
-七次家庭記憶接入第八天，你可以先問一句或等她再說。沖印店臨時出事時，交班、打電話、遲到後怎麼解釋，都會改變男主往後的做法。
+中日互動小說各補七則家庭回憶與第 31 章七張紙條。三語攻略分列無劇透提示和戀人分支，附章節直達。
 
-八日目の記憶に、仕事と家族の七つの話を追加。聞き方や店の引き継ぎ、遅れたあとの言葉が、次の行動に残ります。
+中日両版に家の話を七つと第31章の紙片を七つ追加。三言語の攻略で、ヒントと結末別の手順を分けました。
 
-Seven memories of work and family. Asking, waiting, handing off a print job and owning a delay now change how the narrator works.
+Both interactive editions add seven family memories and seven pieces in chapter 31. The guide keeps spoilers behind a second fold.
 <!-- /release-summary -->
+
+### 七封信和兩張房卡　／　七通の便り
+
+[按角色查看攻略](../guide/index.html?v=59)　·　[一月的背面](../novel/zh/index.html?v=59&ch=31)　·　[一月の裏側](../novel/ja/index.html?v=59&ch=31)
+
+第三天赴約後，第五天的訊息會記得那次選擇。第八天家庭對話、第九天交件和第十天的反應彼此相連。結局後從相簿拆信，讀過的才列篇名。攻略各角色頁的「她還有話沒說」內有獨立的劇透開關。
+
+三日目の寄り道が五日目の文面に残ります。結末の後はアルバムへ。ネタバレを含む手順は攻略の「まだ聞いていないこと」にまとめました。
+
+After an ending, open the album for a letter. Each route’s guide has an optional spoiler section under “What she hasn’t said”.
 
 ### 九點以前　／　九時になる前に
 
-[繁體中文・第 5 章](https://marvinsir.github.io/yohaku/novel/zh/?v=58&ch=5)　｜　[日本語・第五章](https://marvinsir.github.io/yohaku/novel/ja/?v=58&ch=5)　｜　[攻略から選ぶ・依人物選讀](https://marvinsir.github.io/yohaku/guide/?v=58)
+[繁體中文・第 5 章](https://marvinsir.github.io/yohaku/novel/zh/?v=59&ch=5)　｜　[日本語・第五章](https://marvinsir.github.io/yohaku/novel/ja/?v=59&ch=5)　｜　[攻略から選ぶ・依人物選讀](https://marvinsir.github.io/yohaku/guide/?v=59)
 
 - 從沖印店的「我」回望這些年。點七人的章首肖像看她換個表情，點右上角放大。回顧相簿會留下讀過的 34 幅章首圖和 22 幅章中插圖。翻到背面，能讀當時的那句話。
 - 七段「兩個人的夜晚」預設收起，跳過也能完整閱讀。私密插圖不收進相簿。Aa 可選純文字，分開調整音效與環境聲。中日文各自記住進度，遊戲存檔維持獨立。
 - 七人の扉絵に触れると表情が変わります。思い出のアルバムには扉絵34点と挿絵22点。裏返せば、その場面の一節を読み返せます。「ふたりの夜」は、開いたときだけ挿絵と文章が現れます。アルバムには残りません。Aa で本文のみの表示や音量の調整ができます。
 - Tap a portrait or turn over a print. The two editions track reading progress separately. All seven private vignettes are optional and stay out of the album. Game saves and endings are independent. For offline reading, extract the full repository and keep the folders together.
 
-[攻略・遊び方・Walkthrough](https://marvinsir.github.io/yohaku/guide/?v=58)　｜　[互動長篇《九點以前》](https://marvinsir.github.io/yohaku/novel/zh/?v=58)　｜　[長編小説『九時になる前に』](https://marvinsir.github.io/yohaku/novel/ja/?v=58)
+[攻略・遊び方・Walkthrough](https://marvinsir.github.io/yohaku/guide/?v=59)　｜　[互動長篇《九點以前》](https://marvinsir.github.io/yohaku/novel/zh/?v=59)　｜　[長編小説『九時になる前に』](https://marvinsir.github.io/yohaku/novel/ja/?v=59)
 
 有一張送貨單，她的簽名一圈兜進了你的經手人欄。千景的故事裡藏著一篇獨立番外。七條主線也添了些下班後的談話。想查原來的報導，到「手帳與結局」打開「沖印店的剪報簿」。其中兩篇涉及死亡的短篇可以略過。
 

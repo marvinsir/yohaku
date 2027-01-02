@@ -400,6 +400,20 @@ cases['58']=async()=>run(async({p,e,click})=>{console.log(await e(()=>{const ok=
 }return n
 }))})
 
+cases['59']=async()=>run(async({p,e})=>{
+ const base=p.url()
+ for(let lang of ['zh','ja']){
+ await p.goto(new URL('novel/'+lang+'/index.html',base).href)
+ console.log(await e(()=>{let count=0;for(let cut of [true,false])for(let h of [...ends59,30]){
+ st.cut=cut;go(h,B[h].p.length-1);let cards=paper.querySelectorAll('.extra59')
+ if(cards.length!==(h===30?7:1))throw Error('chapter '+h)
+ for(let d of cards){if(d.open)throw Error('open');d.querySelector('summary').click();if(!d.open||!d.innerText.trim())throw Error('empty');d.querySelector('button').click();count++}
+ }return count}))
+ }
+ await p.goto(new URL('guide/index.html',base).href)
+ await e(()=>{for(m=0;m<3;m++)for(k=0;k<7;k++){render();if(!document.querySelector('.reader40 a[href*="ch=31"]'))throw Error('link')}})
+})
+
 ;(async()=>{
  const args=process.argv.slice(2)
  const selected=args.length?args:Object.keys(cases)
