@@ -4,17 +4,17 @@
 
 [繁體中文](#zh-hant)　｜　[日本語](#ja)　｜　[English](#en)　｜　[小說・小説・Stories](#seven-rolls)
 
-**遊戲 1.0 RC30　／　互動小說 RC34「灯りを落として」**　｜　[更新履歷 ・ 更新履歴 ・ Release notes](CHANGELOG.md)
+**遊戲 1.0 RC30　／　互動小說 RC35「朝までの話」**　｜　[更新履歷 ・ 更新履歴 ・ Release notes](CHANGELOG.md)
 
 <!-- release-summary -->
-為沙紀、すみれ、真帆和律子補寫兩人獨處的片段。預設收起，展開後才會載入插圖。
+補寫美緒、千景和なつ的三夜。選讀段落各自收起，跳過仍可接續原文，私人畫面不進公開相簿。
 
-沙紀、すみれ、真帆、律子との夜に、任意で読める場面を加筆。挿絵は開いたときだけ読み込みます。
+美緒、千景、なつとの夜を加筆。閉じたままでも話がつながります。ふたりきりの場面はアルバムの一覧には出ません。
 
-Four new optional scenes, closed by default. Their art loads only on request.
+Three more intimate vignettes. Each stays optional, outside the general gallery.
 <!-- /release-summary -->
 
-[攻略・遊び方・Walkthrough](https://marvinsir.github.io/yohaku/guide/?v=30)　｜　[互動長篇《九點以前》](https://marvinsir.github.io/yohaku/novel/zh/?v=34)　｜　[長編小説『九時になる前に』](https://marvinsir.github.io/yohaku/novel/ja/?v=34)
+[攻略・遊び方・Walkthrough](https://marvinsir.github.io/yohaku/guide/?v=30)　｜　[互動長篇《九點以前》](https://marvinsir.github.io/yohaku/novel/zh/?v=35)　｜　[長編小説『九時になる前に』](https://marvinsir.github.io/yohaku/novel/ja/?v=35)
 
 **聽聽看看**　送去黃金街的那袋照片，收件人只寫了「星期三」。初次走到一個地方，先讀一段沖印店的往事。再來時，街圖上的紅點會告訴你哪裡有新動靜。
 
