@@ -1,5 +1,11 @@
 # 夜明けの余白　更新履歴
 
+## 1.0 RC90　七つの灯、朝の電話
+
+- 第八天，她會提起你幾天前回的短訊。兩張照片靠同一個人連起來。到了清晨，輪到你回電話。中日小說各添七則手記、兩幅配圖，三語攻略同步。
+- 八日目、あのとき返したメッセージの続きが届く。二枚の写真をつなぐのは、どちらにも写っている人。明け方、今度はあなたが電話をかける番。小説に七編の手帳と挿絵二点を追加。攻略も三言語で更新。
+- On day eight, she brings up your reply. Two photos share a face. At dawn, it’s your turn to call back. Seven notebook entries and two illustrations in both readers, with an updated guide in three languages.
+
 ## 1.0 RC89　指先でめくる
 
 - 鍵盤操作連結、摘要、表單時，遊戲和小說不再搶走翻頁鍵。加強焦點框、小螢幕點擊範圍與減少動態顯示。

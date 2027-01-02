@@ -2,13 +2,22 @@
 const channels36=[['fx','level36',tr31('翻頁與快門','ページとシャッターの音')]]
 st.level36=st.level36>=0&&st.level36<=100?Number(st.level36):38
 let allowed36=false,paused36=false,bedUpdate36=()=>{}
+let starting90=false,failed90=false
+function warn90(){
+ if(document.hidden||paused36||failed90)return
+ failed90=true;report82();toast(tr31('聲音未啟動，請再點一次。','音が出ないときは、もう一度タップしてください。'))
+}
 function wake36(){
  if(!allowed36||document.hidden||paused36)return false
  try{
   if(!ctx||ctx.state==='closed')ctx=new (window.AudioContext||window.webkitAudioContext)()
-  if(ctx.state!=='running')ctx.resume().catch(()=>{if(!document.hidden&&!paused36){report82();toast(tr31('聲音未啟動，請再點一次。','音が出ないときは、もう一度タップしてください。'))}})
+  if(ctx.state==='running'){failed90=false;return true}
+  if(!starting90){
+   starting90=true
+   ctx.resume().then(()=>{starting90=false;if(ctx.state==='running'){failed90=false;bedUpdate36()}else warn90()},()=>{starting90=false;warn90()})
+  }
   return true
- }catch{return false}
+ }catch{starting90=false;warn90();return false}
 }
 function getSound36(){
  if(document.hidden||paused36)return
@@ -16,7 +25,7 @@ function getSound36(){
  if(st.fx||st.bed37){wake36();bedUpdate36()}
 }
 for(const ev of ['click','keydown','pointerup'])window.addEventListener(ev,evt=>{
- if(!allowed36||ctx?.state==='suspended')getSound36()
+ if(!allowed36||failed90||ctx?.state==='suspended'||ctx?.state==='interrupted')getSound36()
 },{capture:true})
 function pauseSound36(){
  bedUpdate36()

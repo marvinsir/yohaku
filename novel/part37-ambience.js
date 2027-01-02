@@ -27,8 +27,8 @@ function report82(name=''){
  if(node.textContent!==label)node.textContent=label
  node.hidden=!label||reader.hidden
 }
-function stop37(fade){
- report82()
+function stop37(fade,next=''){
+ report82(next)
  if(!live37)return
  const {gain,nodes}=live37,t=ctx.currentTime
  live37=null
@@ -42,12 +42,12 @@ bedUpdate36=function(){
  }
  if(!wake36()){report82();return}
  const name=place37(c,j),now=ctx.currentTime,volume=.62*st.level37/100
- report82(name)
  if(live37?.name===name){
+  report82(name)
   if(live37.volume!==volume){live37.volume=volume;live37.gain.gain.setTargetAtTime(volume,now,.04)}
   return
  }
- stop37(.95);report82(name)
+ stop37(.95,name)
  if(!noise37)noise37=texture36(5.32)
  const gain=ctx.createGain(),nodes=[]
  gain.gain.value=0;gain.gain.setTargetAtTime(volume,now,.24);gain.connect(ctx.destination)
