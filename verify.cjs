@@ -664,6 +664,9 @@ for(mode=0;mode<3;mode++)for(let direction of [1,-1]){
 cases['71']=async()=>run(async({p,e,click})=>{console.log(await e(()=>{const ok=(v,t)=>{if(!v)throw Error(t)};mode=0;home();ok(edition71==='七つの灯'&&root.innerHTML.includes('夜明けの余白'),'cover');return 'cover'
 }))})
 
+cases['72']=async()=>run(async({p,e,click})=>{console.log(await e(()=>{const ok=(v,t)=>{if(!v)throw Error(t)};mode=0;s.seen=R.map(()=>[]);s.runs={};s.history16={};delete s.side16;ok(spare72(),'new');home();let slot=root.querySelector('.treat15');if(slot)ok(slot.querySelector('.link16')&&slot.querySelector('.readNovel23'),'drawer');s.side16={id:1};ok(!spare72(),'side');delete s.side16;s.runs[0]=['start'];ok(!spare72(),'route');s.runs={};s.seen[4]=['E1'];ok(!spare72(),'end');return 4
+}))})
+
 ;(async()=>{
  const args=process.argv.slice(2)
  const selected=args.length?args:Object.keys(cases)

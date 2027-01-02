@@ -1,5 +1,11 @@
 # 夜明けの余白　更新履歴
 
+## 1.0 RC72　扉をひとつ
+
+- 首屏把試讀、分鏡與來電收進同一個附錄。初見時也先收起休假日相簿和約會地圖，留下主線和散步。
+- 初回は本編と街歩きを中心に。試し読みやデート地図は「おまけ」にまとめました。
+- The first visit now prioritizes the story and the walk. Previews and the date map share one spoiler drawer.
+
 ## 1.0 RC71　七つの灯
 
 - 新宿七盞燈的圖標和橫版片名上線，分頁、主畫面、七人側寫與圖標頁統一用圖。
