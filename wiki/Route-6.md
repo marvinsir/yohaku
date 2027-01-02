@@ -1,8 +1,30 @@
 # 田辺真帆　｜　紅燈還有兩分半
 
-[繁中逐步攻略](https://marvinsir.github.io/yohaku/guide/?v=91&lang=zh&route=6)　・　[結末までの道順](https://marvinsir.github.io/yohaku/guide/?v=91&lang=ja&route=6)　・　[Walkthrough](https://marvinsir.github.io/yohaku/guide/?v=91&lang=en&route=6)
+[繁中逐步攻略](https://marvinsir.github.io/yohaku/guide/?v=98&lang=zh&route=6)　・　[結末までの道順](https://marvinsir.github.io/yohaku/guide/?v=98&lang=ja&route=6)　・　[Walkthrough](https://marvinsir.github.io/yohaku/guide/?v=98&lang=en&route=6)
 
 [← Wiki](Home.md)　·　[全支線](Branches.md)
+
+<details>
+<summary>16:12　·　沖印店（劇透）／ 写真店（ネタバレ）／ Photo lab spoilers</summary>
+
+| 第 2–4 天 · LINE | 第 9 天 · 16:12 | 第 10 天 |
+|---|---|---|
+| 先問洗杯子的人？ | 請小林縮印，你去問裝框的人 | 麵吃完了，陪我去跟洗碗的人打聲招呼？ |
+| 那個新人嚇壞了吧。 | 讓新人先走，你量相框，小林印 | 今天輪妳先吃。給我留一口湯。 |
+
+| 二〜四日目・LINE | 九日目・16:12 | 十日目 |
+|---|---|---|
+| 洗い場に聞いた？ | 縮小は小林に頼み、額に入れる人に話を聞く | 食べ終わったら、洗い場の人に挨拶しに行かない？ |
+| その子、びっくりしたろうね。 | 新人を先に帰して、寸法は自分、焼きは小林に | 今日は先に食べてて。つゆ、一口残しといて。 |
+
+| Days 2–4 · LINE | Day 9 · 16:12 | Day 10 |
+|---|---|---|
+| Did you check with the person washing up? | Let Kobayashi reduce the print. Ask who will frame it | After the noodles, shall we say hello to the dishwasher? |
+| She must have had a fright. | Let the trainee go. You measure the frame, Kobayashi prints | Your turn to eat first. Save me a sip of broth. |
+
+[第 16 章・背扣](../novel/zh/index.html?v=98&ch=16) · [第16章・留め金](../novel/ja/index.html?v=98&ch=16)
+
+</details>
 
 <details>
 <summary>兩條絲帶 ・ 二色のリボン ・ The ribbons (spoilers)</summary>
