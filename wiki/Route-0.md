@@ -1,8 +1,30 @@
 # 榎本千景　｜　左邊留白
 
-[繁中逐步攻略](https://marvinsir.github.io/yohaku/guide/?v=91&lang=zh&route=0)　・　[結末までの道順](https://marvinsir.github.io/yohaku/guide/?v=91&lang=ja&route=0)　・　[Walkthrough](https://marvinsir.github.io/yohaku/guide/?v=91&lang=en&route=0)
+[繁中逐步攻略](https://marvinsir.github.io/yohaku/guide/?v=92&lang=zh&route=0)　・　[結末までの道順](https://marvinsir.github.io/yohaku/guide/?v=92&lang=ja&route=0)　・　[Walkthrough](https://marvinsir.github.io/yohaku/guide/?v=92&lang=en&route=0)
 
 [← Wiki](Home.md)　·　[全支線](Branches.md)
+
+<details>
+<summary>16:12　·　沖印店（劇透）／ 写真店（ネタバレ）／ Photo lab spoilers</summary>
+
+| 第 2–4 天 · LINE | 第 9 天 · 16:12 | 第 10 天 |
+|---|---|---|
+| 那杯後來誰喝了？ | 給小林留半份炒麵，兩人分著做 | 昨天多分了兩片肉給小林。 |
+| 你們交班本上怎麼寫？ | 在交班本上畫出門框，請小林照著留邊 | 交班本上多了一個我。 |
+
+| 二〜四日目・LINE | 九日目・16:12 | 十日目 |
+|---|---|---|
+| で、その一杯は誰が飲んだの？ | 小林の分の焼きそばを残して、二人で仕上げる | きのう、小林に肉を二切れおまけしたよ。 |
+| 引き継ぎには何て書いた？ | 引き継ぎノートに戸口を描いて、小林に余白を頼む | 引き継ぎノートに俺がいる。 |
+
+| Days 2–4 · LINE | Day 9 · 16:12 | Day 10 |
+|---|---|---|
+| Who got the drink in the end? | Split the job and save half the noodles for Kobayashi | I gave Kobayashi two extra slices of pork yesterday. |
+| What did you put in the shift book? | Sketch the doorway in the shift book for Kobayashi | I’m in the shift book now. |
+
+[第 26 章・筷子套](../novel/zh/index.html?v=92&ch=26) · [第26章・箸袋](../novel/ja/index.html?v=92&ch=26)
+
+</details>
 
 <details>
 <summary>＋　另有一張紙　·　隱藏番外（劇透） ・ もう一枚の紙　・　隠し番外編（ネタバレ） ・ A loose slip · hidden story spoilers</summary>

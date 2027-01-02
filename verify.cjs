@@ -756,6 +756,38 @@ for(mode=0;mode<3;mode++){
 }return n
 }))})
 
+function checkLab92(k){
+ const ok=(v,t)=>{if(!v)throw Error(k+' '+mode+' '+t)}
+ let count=0
+ for(mode=0;mode<3;mode++)for(let early of [0,1])for(let draft of [0,1]){
+  const q={p:Array(11).fill(0),shift46:early}
+  q.p[6]=draft;q.p[10]=1-draft
+  const show=()=>model(k,JSON.parse(JSON.stringify(q))),[act,hand,send,answer]=order92(k,q).map(w)
+  const old=model(k,{p:q.p})
+  ok(old.opts.length===3&&show().opts[3]===act&&show().opts.slice(0,3).join()===old.opts.join(),'options')
+  ok(!order92(k,{...q,skip:true})&&!order92(k,{...q,shift46:'1'}),'invalid')
+  ok(!model(k,{...q,shift46:1-early}).opts.includes(act),'other answer')
+  for(const first of [0,1,2,3]){
+   q.p.push(first)
+   ok(show().x.includes(hand)===(first===3),'handoff')
+   q.p.push(draft,0)
+   ok(show().opts.length===(first===3?4:3)&&show().opts.includes(send)===(first===3),'follow-up')
+   for(let last=0;last<show().opts.length;last++){
+    q.p.push(last)
+    let m=show(),sent=first===3&&last===3
+    ok(!JSON.stringify(m).includes('undefined')&&m.x.includes(answer)===sent,'end')
+    for(const t of [send,answer])ok(m.r.filter(row=>row[2]===t).length===Number(sent),'history')
+    q.p.pop();count++
+   }
+   q.p.length=11
+   ok(!show().x.includes(hand)&&!show().r.some(row=>row[2]===answer),'undo')
+  }
+ }
+ return count
+}
+
+cases['92']=async()=>run(async({e})=>assert.equal(await e(checkLab92,0),156))
+
 ;(async()=>{
  const args=process.argv.slice(2)
  const selected=args.length?args:Object.keys(cases)
