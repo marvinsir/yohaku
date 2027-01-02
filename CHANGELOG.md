@@ -1,5 +1,11 @@
 # 夜明けの余白　更新履歴
 
+## 1.0 RC81　耳をすます
+
+- 十二秒錄音加入進度、播放失敗及重試提示。擦桌布和關店聲按照字幕分段，關窗、切頁或靜音就收聲。
+- 十二秒の音に残り時間と再試行の案内を追加。グラスや鍵の音に合わせて字幕が変わります。
+- The twelve-second recordings now have timed captions, a countdown, retry messages and interruption handling.
+
 ## 1.0 RC80　八人目の朝
 
 - 小優番外回收了幫忙數錢或陪她們讀信的選擇。名片和席卡的原結尾保留。重讀時也能看出另一句話的來處。
