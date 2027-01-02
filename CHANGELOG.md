@@ -1,5 +1,11 @@
 # 夜明けの余白　更新履歴
 
+## 1.0 RC51　約束の日付
+
+- 校正 22 個約會送達日，逾期的邀請留在手機，未赴約先保留目的地。
+- お誘い22件の届く日を修正。過ぎた日はトークから振り返れます。行き先は会ってからのお楽しみ。
+- Corrected 22 invitation dates. Older messages stay on the phone and new invitations keep their destinations a surprise.
+
 ## 1.0 RC50　いま、どこまで
 
 - RC43–50　走到哪裡、讀到哪一句，回來都找得到。設定裡可查當前畫面的操作。工作短訊可先收起，再從手機接回。七段工作對話、九頁資料和八篇小說掌篇已加入。

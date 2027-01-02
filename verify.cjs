@@ -310,6 +310,22 @@ cases.endings=async()=>run(async({p})=>{
  assert.equal(out.over,0)
 },360,760)
 
+cases['51']=async()=>run(async({p,e,click})=>{const out=await e(()=>{mode=0;const ok=(v,t)=>{if(!v)throw Error(t+' '+root.innerText.slice(-92))};
+let total=0
+for(const t of trips16.filter(x=>/^d\d+$/.test(x.trigger))){
+ let z=+t.trigger.slice(1);ok(t.n===44||cal[t.k].dates[steps[z]]===t.date.slice(5),'day '+t.n)
+ ok(due51(t,'d'+z)&&!due51(t,'rest')&&(!z||!due51(t,'d'+(z-1))),'due')
+ ok(lookup16[t.n].trigger===t.trigger,'lookup');total++
+}
+for(mode=0;mode<3;mode++)for(let k=0;k<7;k++){
+ begin(k,false);let q=s.phone[k]={p:[0,0,1],base:[...path],t:k===2?'bill':k===5?'film':'invite',j:0}
+ daily();let t=lookup16[140+k];ok(q.invites22?.[t.n]==='new'&&!inviteCards22(q).includes(w(t.title)),'reveal '+k)
+ q.p.push(0);delete q.invites22;offer16(q,'d4');ok(q.invites22[t.n]==='later'&&past51(q,t),'migration')
+}return [total,'21 invitations & migrations']
+
+});console.log(out)
+})
+
 ;(async()=>{
  const args=process.argv.slice(2)
  const selected=args.length?args:Object.keys(cases)
