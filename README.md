@@ -4,17 +4,17 @@
 
 [繁體中文](#zh-hant)　｜　[日本語](#ja)　｜　[English](#en)　｜　[小說・小説・Stories](#seven-rolls)
 
-**遊戲 1.0 RC30　／　互動小說 RC36「紙の音」**　｜　[更新履歷 ・ 更新履歴 ・ Release notes](CHANGELOG.md)
+**遊戲 1.0 RC30　／　互動小說 RC37「街の遠音」**　｜　[更新履歷 ・ 更新履歴 ・ Release notes](CHANGELOG.md)
 
 <!-- release-summary -->
-加入翻頁、快門、收起相片等輕聲音效。讀者可隨時開關和調整音量。
+加入按章節切換的環境聲，可與操作音分開調整。切到背景會暫停。
 
-紙をめくる音やシャッター音を加えました。効果音はいつでも切り替えられます。
+章に合わせて環境音が変わります。効果音とは別に調整でき、別のタブへ移ると止まります。
 
-Optional page, shutter and print sounds with volume controls.
+Scene ambience changes by chapter with separate controls and automatic background pause.
 <!-- /release-summary -->
 
-[攻略・遊び方・Walkthrough](https://marvinsir.github.io/yohaku/guide/?v=30)　｜　[互動長篇《九點以前》](https://marvinsir.github.io/yohaku/novel/zh/?v=36)　｜　[長編小説『九時になる前に』](https://marvinsir.github.io/yohaku/novel/ja/?v=36)
+[攻略・遊び方・Walkthrough](https://marvinsir.github.io/yohaku/guide/?v=30)　｜　[互動長篇《九點以前》](https://marvinsir.github.io/yohaku/novel/zh/?v=37)　｜　[長編小説『九時になる前に』](https://marvinsir.github.io/yohaku/novel/ja/?v=37)
 
 **聽聽看看**　送去黃金街的那袋照片，收件人只寫了「星期三」。初次走到一個地方，先讀一段沖印店的往事。再來時，街圖上的紅點會告訴你哪裡有新動靜。
 

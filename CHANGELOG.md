@@ -1,5 +1,11 @@
 # 夜明けの余白　更新履歴
 
+## 1.0 RC37　街の遠音
+
+- 加入按章節切換的環境聲，可與操作音分開調整。切到背景會暫停。
+- 章に合わせて環境音が変わります。効果音とは別に調整でき、別のタブへ移ると止まります。
+- Scene ambience changes by chapter with separate controls and automatic background pause.
+
 ## 1.0 RC36　紙の音
 
 - 加入翻頁、快門、收起相片等輕聲音效。讀者可隨時開關和調整音量。

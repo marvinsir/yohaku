@@ -2,17 +2,17 @@
 
 [線上遊玩 ・ 本編を遊ぶ](https://marvinsir.github.io/yohaku/?v=30)　｜　[Play in your browser](https://marvinsir.github.io/yohaku/?v=30)　｜　[七人側寫 ・ 七人の横顔](https://marvinsir.github.io/yohaku/people/)　｜　[離線版 ZIP](https://github.com/marvinsir/yohaku/archive/refs/heads/main.zip)
 
-**遊戲 1.0 RC30　／　互動小說 RC36「紙の音」**　｜　[更新履歷 ・ 更新履歴 ・ Release notes](https://github.com/marvinsir/yohaku/blob/main/CHANGELOG.md)
+**遊戲 1.0 RC30　／　互動小說 RC37「街の遠音」**　｜　[更新履歷 ・ 更新履歴 ・ Release notes](https://github.com/marvinsir/yohaku/blob/main/CHANGELOG.md)
 
 <!-- release-summary -->
-加入翻頁、快門、收起相片等輕聲音效。讀者可隨時開關和調整音量。
+加入按章節切換的環境聲，可與操作音分開調整。切到背景會暫停。
 
-紙をめくる音やシャッター音を加えました。効果音はいつでも切り替えられます。
+章に合わせて環境音が変わります。効果音とは別に調整でき、別のタブへ移ると止まります。
 
-Optional page, shutter and print sounds with volume controls.
+Scene ambience changes by chapter with separate controls and automatic background pause.
 <!-- /release-summary -->
 
-[攻略・遊び方・Walkthrough](https://marvinsir.github.io/yohaku/guide/?v=30)　｜　[互動長篇《九點以前》](https://marvinsir.github.io/yohaku/novel/zh/?v=36)　｜　[長編小説『九時になる前に』](https://marvinsir.github.io/yohaku/novel/ja/?v=36)
+[攻略・遊び方・Walkthrough](https://marvinsir.github.io/yohaku/guide/?v=30)　｜　[互動長篇《九點以前》](https://marvinsir.github.io/yohaku/novel/zh/?v=37)　｜　[長編小説『九時になる前に』](https://marvinsir.github.io/yohaku/novel/ja/?v=37)
 
 有一張送貨單，她的簽名一圈兜進了你的經手人欄。千景的故事裡藏著一篇獨立番外。七條主線也添了些下班後的談話。想查原來的報導，到「手帳與結局」打開「沖印店的剪報簿」。其中兩篇涉及死亡的短篇可以略過。
 
