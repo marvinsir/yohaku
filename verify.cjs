@@ -685,6 +685,9 @@ cases['77']=async()=>run(async({p,e,click})=>{console.log(await e(()=>{const ok=
 cases['78']=async()=>run(async({p,e,click})=>{console.log(await e(()=>{const ok=(v,t)=>{if(!v)throw Error(t)};mode=0;s.lastEnd17={};s.seen=R.map(()=>['E1']);let hits=0;for(mode=0;mode<3;mode++)for(let j=0;j<7;j++)for(let p=0;p<2;p++)for(let order of [[j,near78[j]],[near78[j],j]]){delete s.roll61;write61(order[0],p,true);ok(!splice78(j),'one');write61(order[1],p,true);let a=splice78(j);ok(a&&body61(j,2).includes(a)&&!body61(j,0).includes(a),'two');write61(j,1-p,true);ok(a!==splice78(j),'change');hits++}return hits
 }))})
 
+cases['79']=async()=>run(async({p,e,click})=>{console.log(await e(()=>{const ok=(v,t)=>{if(!v)throw Error(t)};mode=0;s.seen=R.map(()=>['E1']);s.lastEnd17={};s.print70=false;ok(!receipt79(),'early');for(let j=0;j<7;j++)write61(j,1,true);s.print70=true;let n=0;for(mode=0;mode<3;mode++)for(let j=0;j<7;j++){s.ask69={j,pick:1};for(let v=0;v<2;v++){call79(v);ok(s.call79[j+'-1']===v&&receipt79().includes('✓')&&JSON.parse(localStorage.getItem(key)).call79[j+'-1']===v,'call');n++}}s.ask69.pick=0;ok(!receipt79(),'invalid');return n
+}))})
+
 ;(async()=>{
  const args=process.argv.slice(2)
  const selected=args.length?args:Object.keys(cases)

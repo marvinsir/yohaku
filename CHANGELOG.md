@@ -1,5 +1,11 @@
 # 夜明けの余白　更新履歴
 
+## 1.0 RC79　焼き増し
+
+- 06:05 之後，沖印店有個電話要回。兩種做法，各有一張能翻回來的取件單。換了求助對象，單子分開保存。
+- 六時五分のあと、修理屋に折り返す。どちらを選んだかは相手ごとの伝票に残ります。
+- After 06:05, follow up with the repair shop. Two actions leave different slips, filed by correspondent and reply.
+
 ## 1.0 RC78　渡り歩く
 
 - 「另一卷底片」裡，兩張有關聯的照片都翻過來，第三個人會接著說一句。七組、兩種回聲，隨選擇更新。
