@@ -1,5 +1,11 @@
 # 夜明けの余白　更新履歴
 
+## 1.0 RC42　シャッターを切らずに
+
+- 第一次出門，七個人都能在街上遇見。珍珠耳環滾到腳邊，伸腳擋一下，就有了第一句話。你說過的話會留在便箋裡，日後也可能出現在她傳來的 LINE 裡。拍照隨意，同一時段、同一鏡頭下幾乎相同的取景會沿用相簿裡的照片。
+- 写真を撮らなくても、街で七人全員に会えます。足もとに転がってきた真珠のイヤリングを靴の先で止める。そこから会話が始まります。交わした言葉はメモに残り、後日ふと、彼女からのLINEに顔を出すことも。同じ時間帯に同じレンズでほぼ同じ構図を選ぶと、アルバムの一枚を開きます。
+- All seven stories can begin on a walk, camera put away. Stop a pearl earring with your shoe and a conversation begins. Your words stay in Notes and may come back in a LINE message. Nearly identical shots taken with the same lens at the same time of day reuse the existing print.
+
 ## 1.0 RC41　四十二階の窓
 
 - 點「聽現場聲音」可聽約 12 秒的街景，播放時可隨時停止。愛宕四十二樓另有原創曲〈第四十二層的窗〉，晚餐席聽遠處的鋼琴，走進 The BAR 聽鋼琴三重奏。遊戲靜音時可單次試聽，音量為零時會提示調整。七人的約會場景已校正。公園裡，真帆摘下眼鏡。你是要逗她一句，還是把眼鏡布遞過去？兩個選擇各有一段新分鏡。
