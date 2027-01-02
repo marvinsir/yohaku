@@ -917,7 +917,7 @@ home=function(){
  intro9=-1;index8=false;live8=null;test8=false
  let k=s.last9;if(!s.runs[k])k=R.findIndex((r,n)=>s.runs[n])
  let has=k>=0
- set9('<article class="cover9"><div class="hero"></div><div class="time9">12.31　 /　23:47　　 SHINJUKU</div><h1>夜明けの余白</h1><p>'+U('今晚是酒吧最後一晚營業。七卷底片，每卷的最後一張，拍的都是同一把空椅子。','今夜で店を閉める。七本のフィルムの最後に、同じ空っぽの椅子が写っていた。','The bar closes for good tonight. Seven rolls of film, each ending on the same empty chair.')+'</p><div class="start9"><button class="act8" onclick="'+(has?'begin('+k+',true)':'enter9(0)')+'">'+(has?U('繼續　','続きから　','Continue · ')+who7(k):U('開始故事','はじめる','Start story'))+'　▶</button>'+button(U('選擇七人故事','七人から選ぶ','Choose a story'),'rolls9()')+'</div><nav>'+button(U('重讀序幕','プロローグ','Prologue'),'enter9(0)')+button(U('分鏡回想','場面回想','Replay scenes'),'intro9=-1;reel8()')+button(U('手帳與結局','手帳・結末','Journal & endings'),'books9()')+'</nav>'+(done()===7?row(button(U('終章　／　第八把椅子','終章へ','Epilogue'),'mode?lend():last()')):'')+'<details><summary>'+U('玩法、顯示與聲音','遊び方・設定','Controls & settings')+'</summary>'+ps(U('點圖或台詞往下讀。「打量」可以留心她的神情和習慣，相處久了會多看出一些事。出現選項時，選一句想說的話。每卷各有十天可以相約，錯過可回到前一天。讀完七人的故事各一次，開啟終章。','絵か台詞をタップして進めます。「見つめる」で、少しずつ彼女の癖に気づきます。選択肢が出たら、言いたい言葉を選んでください。各人物の十日間は巻き戻せます。七人それぞれの結末を一つずつ読むと終章が開きます。','Choose Observe to notice new details as you grow closer. Tap the picture or dialogue to advance, then choose a reply. You can revisit days on each ten-day calendar. Reach one ending per person to unlock the epilogue.'))+'<nav>'+button(U('關於作品','作品情報','About'),'info10()')+'</nav></details><small class="caption9">'+U('成年角色。涉及脅迫、失蹤與死亡。親密片段可跳過。','登場人物は全員成人。強要、失踪、死の描写あり。親密な場面は選択制。一部抄訳。','Adult cast. Coercion, disappearances and death. Optional intimacy. Some scenes are abridged.')+'</small><small class="caption9">'+(can?U('進度自動保存在此瀏覽器','このブラウザに自動保存','Auto-saves in this browser'):U('此視窗無法存檔，請保持頁面開啟','保存できません。画面を閉じないでください','Session only. Keep this tab open.'))+'　/　1.0 RC62</small></article>')
+ set9('<article class="cover9"><div class="hero"></div><div class="time9">12.31　 /　23:47　　 SHINJUKU</div><h1>夜明けの余白</h1><p>'+U('今晚是酒吧最後一晚營業。七卷底片，每卷的最後一張，拍的都是同一把空椅子。','今夜で店を閉める。七本のフィルムの最後に、同じ空っぽの椅子が写っていた。','The bar closes for good tonight. Seven rolls of film, each ending on the same empty chair.')+'</p><div class="start9"><button class="act8" onclick="'+(has?'begin('+k+',true)':'enter9(0)')+'">'+(has?U('繼續　','続きから　','Continue · ')+who7(k):U('開始故事','はじめる','Start story'))+'　▶</button>'+button(U('選擇七人故事','七人から選ぶ','Choose a story'),'rolls9()')+'</div><nav>'+button(U('重讀序幕','プロローグ','Prologue'),'enter9(0)')+button(U('分鏡回想','場面回想','Replay scenes'),'intro9=-1;reel8()')+button(U('手帳與結局','手帳・結末','Journal & endings'),'books9()')+'</nav>'+(done()===7?row(button(U('終章　／　第八把椅子','終章へ','Epilogue'),'mode?lend():last()')):'')+'<details><summary>'+U('玩法、顯示與聲音','遊び方・設定','Controls & settings')+'</summary>'+ps(U('點圖或台詞往下讀。「打量」可以留心她的神情和習慣，相處久了會多看出一些事。出現選項時，選一句想說的話。每卷各有十天可以相約，錯過可回到前一天。讀完七人的故事各一次，開啟終章。','絵か台詞をタップして進めます。「見つめる」で、少しずつ彼女の癖に気づきます。選択肢が出たら、言いたい言葉を選んでください。各人物の十日間は巻き戻せます。七人それぞれの結末を一つずつ読むと終章が開きます。','Choose Observe to notice new details as you grow closer. Tap the picture or dialogue to advance, then choose a reply. You can revisit days on each ten-day calendar. Reach one ending per person to unlock the epilogue.'))+'<nav>'+button(U('關於作品','作品情報','About'),'info10()')+'</nav></details><small class="caption9">'+U('成年角色。涉及脅迫、失蹤與死亡。親密片段可跳過。','登場人物は全員成人。強要、失踪、死の描写あり。親密な場面は選択制。一部抄訳。','Adult cast. Coercion, disappearances and death. Optional intimacy. Some scenes are abridged.')+'</small><small class="caption9">'+(can?U('進度自動保存在此瀏覽器','このブラウザに自動保存','Auto-saves in this browser'):U('此視窗無法存檔，請保持頁面開啟','保存できません。画面を閉じないでください','Session only. Keep this tab open.'))+'　/　1.0 RC63</small></article>')
 }
 function audio9(){let b=document.getElementById('mix9');b.hidden=!b.hidden;document.getElementById('audition').open=true;window.scrollTo(0,0)}
 function books9(){intro9=-1;mode?lbook():journal();root.insertAdjacentHTML('beforeend',row(button(U('查看已收錄結局','結末を見る','Endings'),'mode?lbook():album()')))}
@@ -1209,7 +1209,7 @@ const basePaintQuiz=paint8,baseEndQuiz=finish8
 paint8=function(){if(!test8.preview){s.quiz10=structuredClone(test8);s.runs[6]=path.slice();save()}basePaintQuiz()}
 finish8=function(){if(!test8.preview)delete s.quiz10;baseEndQuiz()}
 function info10(){
- showDialog10('夜明けの余白　／　1.0 RC62',card10(19)+'<p><a style="color:inherit" href="https://github.com/marvinsir/yohaku/blob/main/CHANGELOG.md" target="_blank" rel="noopener">'+U('版本更新','更新履歴','Release notes')+'</a></p>'+ps(U('故事、美術與程式由 Marvin 與 AI 協作製作。新宿的地名沿用現實，人物、店家情節與通信內容均為虛構。\n每卷都有六種結局。讀完一種後再從初遇開始，有些選項才會出現。\n進度和信件保存在目前的瀏覽器。搬動檔案、清除網站資料或切換瀏覽器可能無法讀回。','企画・制作　Marvin / AI 共同制作。実在の地名を使用していますが、登場人物や店での出来事、メッセージは創作です。\n各話の結末は六つ。一度読み終えると、次の周回で選べる言葉が増えます。\n進行状況や手紙はこのブラウザに保存されます。ファイルの移動、サイトデータの削除、別のブラウザの使用で読み込めなくなる場合があります。','Created by Marvin with AI assistance. The place names are real. The characters, events and messages are fictional.\nEach story has six endings. Read one to unlock additional choices when you start that story again.\nProgress and letters stay in this browser. Moving the file, clearing site data or changing browsers can make saves unavailable.')))
+ showDialog10('夜明けの余白　／　1.0 RC63',card10(19)+'<p><a style="color:inherit" href="https://github.com/marvinsir/yohaku/blob/main/CHANGELOG.md" target="_blank" rel="noopener">'+U('版本更新','更新履歴','Release notes')+'</a></p>'+ps(U('故事、美術與程式由 Marvin 與 AI 協作製作。新宿的地名沿用現實，人物、店家情節與通信內容均為虛構。\n每卷都有六種結局。讀完一種後再從初遇開始，有些選項才會出現。\n進度和信件保存在目前的瀏覽器。搬動檔案、清除網站資料或切換瀏覽器可能無法讀回。','企画・制作　Marvin / AI 共同制作。実在の地名を使用していますが、登場人物や店での出来事、メッセージは創作です。\n各話の結末は六つ。一度読み終えると、次の周回で選べる言葉が増えます。\n進行状況や手紙はこのブラウザに保存されます。ファイルの移動、サイトデータの削除、別のブラウザの使用で読み込めなくなる場合があります。','Created by Marvin with AI assistance. The place names are real. The characters, events and messages are fictional.\nEach story has six endings. Read one to unlock additional choices when you start that story again.\nProgress and letters stay in this browser. Moving the file, clearing site data or changing browsers can make saves unavailable.')))
 }
 const oldRewind10=rewind7
 rewind7=function(j){if(j<=6)delete s.days10[i];oldRewind10(j)}
@@ -5807,7 +5807,7 @@ home=function(){
  c.querySelector('.start9').insertAdjacentHTML('afterend','<div class="access22"><button id="preferences22" onclick="setup22()">'+gear22+settingName22()+'</button></div>')
  const nav=root.querySelector('.top9')
  if(nav){
-   nav.firstElementChild.innerHTML='<span class="edition22">1.0　RC62</span>'
+   nav.firstElementChild.innerHTML='<span class="edition22">1.0　RC63</span>'
    nav.querySelector('#snd')?.setAttribute('title',U('切換遊戲聲音','ゲーム音声の切り替え','Toggle game sound'))
  }
  let old=c.querySelector('details:not(.treat15) summary')
@@ -7738,11 +7738,11 @@ scene(3,'E1',[3,3,3],[
 const style=document.createElement('style')
 style.textContent='.links95{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}.links95 a,.links95 button{flex:1 1 auto;min-height:44px;display:flex;align-items:center;justify-content:center;text-align:center;color:inherit!important;text-decoration:none;border:1px solid #91826996!important;border-radius:5px;font:inherit;font-size:15px!important;letter-spacing:.04em;padding:7px!important}.links95 a:hover,.links95 button:hover,.route95 button:hover{background:#b2966529!important}.route95{display:grid;gap:7px}.route95 button{display:flex;align-items:center;justify-content:space-between;gap:10px;width:100%;padding:12px 6px;border-bottom:1px solid #95846480!important}.route95 span{text-align:right;font-size:14px}.links95 summary{cursor:pointer;padding:10px}.links95 a:focus-visible{outline:2px solid currentColor}'
 document.head.append(style)
-const lang=()=>['zh','ja','en'][mode],guide=(k='')=>'<a target="_blank" rel="noopener" href="guide/index.html?v=62&amp;lang='+lang()+(k!==''?'&amp;route='+k:'')+'">'+U('散步與攻略','散歩の手引き','Walkthrough')+'　↗</a>'
+const lang=()=>['zh','ja','en'][mode],guide=(k='')=>'<a target="_blank" rel="noopener" href="guide/index.html?v=63&amp;lang='+lang()+(k!==''?'&amp;route='+k:'')+'">'+U('散步與攻略','散歩の手引き','Walkthrough')+'　↗</a>'
 const prevHome=home
 home=function(...args){
  const r=prevHome(...args),b=root.querySelector('.cover9 .readNovel23')
- if(b&&!root.querySelector('.links95'))b.insertAdjacentHTML('beforebegin','<div class="links95">'+guide()+'<a href="novel/'+(mode===2?'':lang()+'/')+'index.html?v=62" target="_blank" rel="noopener">'+U('圖文小說 · 九點以前','挿絵入り長編・九時になる前に','Illustrated novel · 日本語 / 繁中')+'　↗</a></div>')
+ if(b&&!root.querySelector('.links95'))b.insertAdjacentHTML('beforebegin','<div class="links95">'+guide()+'<a href="novel/'+(mode===2?'':lang()+'/')+'index.html?v=63" target="_blank" rel="noopener">'+U('圖文小說 · 九點以前','挿絵入り長編・九時になる前に','Illustrated novel · 日本語 / 繁中')+'　↗</a></div>')
  return r
 }
 const oldMap=renderMap15,findLabel=()=>U('想遇見誰？','誰に会いたい？','Find someone')
@@ -7874,7 +7874,7 @@ function run(){
  if(!can)para+='<p class="note24">'+u('瀏覽器未能儲存，進度僅留在本頁。','保存できません。このページを離れると進行状況が失われます。','Storage unavailable. Progress will last only on this page.')+'</p>'
  const prev=y.at?action('back','← '+u('前一頁','前へ','Back')):''
  const more=end?action('again',u('從頭重讀','最初から','Read again'))+action('close',u('收好名片','名刺をしまう','Keep the card'),'act24'):!p.ops.length?action('next',u('下一頁','次へ','Next')+' →','act24'):action('choose',u('選擇回應','返事を選ぶ','See choices')+' ↓','jump24')
- if(end)para+='<p class="yuNovel30"><a target="_blank" rel="noopener" href="novel/'+(mode===2?'index.html?v=62&amp;route=7':(mode===1?'ja':'zh')+'/index.html?v=62&amp;ch=24&amp;p=77')+'">'+u('小說裡的小優','小説の優ちゃん','Yū in the novel · JA / 繁中')+' ↗</a></p>'
+ if(end)para+='<p class="yuNovel30"><a target="_blank" rel="noopener" href="novel/'+(mode===2?'index.html?v=63&amp;route=7':(mode===1?'ja':'zh')+'/index.html?v=63&amp;ch=24&amp;p=77')+'">'+u('小說裡的小優','小説の優ちゃん','Yū in the novel · JA / 繁中')+' ↗</a></p>'
   const count='<small>'+pad(y.at+1)+' / '+pages.length+'</small>'
  mount(txt(p.title),progress+notice+para+stamp+(buttons?'<div class="actlist24">'+buttons+'</div>':''),prev+count+more,name()+'　/　'+p.date+'　'+p.time)
  if(buttons){
@@ -7970,8 +7970,8 @@ function bridge40(k){
 function related30(k){
  if(!Number.isInteger(k)||k<0||k>6)return ''
  const ch=[24,27,20,2,8,17,13][k],lang=['zh','ja','en'][mode]
- const href=mode===2?'novel/index.html?v=62&route='+k:'novel/'+lang+'/index.html?v=62&ch='+ch
- return '<nav class="related30"><a target="_blank" rel="noopener" href="guide/index.html?v=62&amp;lang='+lang+'&amp;route='+k+'">'+U('她的攻略','この人の攻略','Her walkthrough')+' ↗</a><a target="_blank" rel="noopener" href="'+href.replaceAll('&','&amp;')+'">'+U('從小說第 '+ch+' 章讀起','小説の第'+ch+'章から読む','Novel · JA / 繁中')+' ↗</a>'+bridge40(k)+'</nav>'
+ const href=mode===2?'novel/index.html?v=63&route='+k:'novel/'+lang+'/index.html?v=63&ch='+ch
+ return '<nav class="related30"><a target="_blank" rel="noopener" href="guide/index.html?v=63&amp;lang='+lang+'&amp;route='+k+'">'+U('她的攻略','この人の攻略','Her walkthrough')+' ↗</a><a target="_blank" rel="noopener" href="'+href.replaceAll('&','&amp;')+'">'+U('從小說第 '+ch+' 章讀起','小説の第'+ch+'章から読む','Novel · JA / 繁中')+' ↗</a>'+bridge40(k)+'</nav>'
 }
 function step30(f,inner,nav){
  const target=inner.querySelector('.choices,.take')
@@ -8502,11 +8502,12 @@ function body61(j,phase,tryPick){
  if(phase===0)html+=p(d.scene)+d.actions.map((v,k)=>button(esc(w(v)),'choose61('+j+','+k+')')).join('')
  else if(phase===1)html+=p(d.replies[pick])+button(U('翻到背面','裏を返す','Turn it over')+'　›','finish61('+j+')')
  else html+=p(d.replies[pick])+'<aside>'+p(d.after[pick])+'</aside>'
+ if(phase===2&&j===1)html+=strip63(pick)
  if(phase===2)html+='<details class="source61"><summary>'+U('她工作的那一行','仕事の背景','About the work')+'</summary>'+p(d.tip)+'<a target="_blank" rel="noopener noreferrer" href="'+esc(d.url)+'">'+esc(d.pub)+' ↗</a></details>'
  return html
 }
 let focus61=-1
-function present61(title,body){showDialog10(esc(title),'<div class="roll61">'+body+'</div>')}
+function present61(title,body){stop63();showDialog10(esc(title),'<div class="roll61">'+body+'</div>')}
 function open61(k=-1){
  focus61=k
  let lines='',intro=U('這是另一種可能。重選只改這卷，原來的結局和約會都留著。','もうひとつの可能性です。選び直しても本編の結末やデートの記録は変わりません。','An alternate continuity. Rereading here keeps your original dates and endings.')
@@ -8540,6 +8541,53 @@ model=function(k,q){
 }
 
 links61[0]={"year":"2014 → 2023","name":["履歷書背面","履歴書の裏","On the back"],"scene":["2014 年。沙紀把證件照對準履歷書的方框。「酒吧那幾年，這麼一大塊怎麼填？」她拿出一張過期的班表，一格一格指給你看。","二〇一四年。沙紀は写真を履歴書の枠に合わせた。「バーにいた何年分も、ここ、どうしよう」古いシフト表を出し、指で枠をたどった。","2014. Saki lines up her photo. “What do I put down for all those years at the bar?” Her finger travels across an old roster."],"actions":[["「妳教新人關店，第一件事教什麼？」","「新人に店の閉め方を教えるとき、最初は何から？」","“What’s the first thing you teach a new closer?”"],["先把照片洗好。讓她自己決定要寫多少。","写真を仕上げる。どこまで書くかは沙紀に任せる。","Finish the prints. Leave the wording to her."]],"replies":[["「別急著扔小票。交班兩邊都數完才扔。」說到第三項，沙紀借走了你的筆。她另抄一份空白樣式，說可以給別人用。","「伝票は両方で数えるまで捨てない」三つ目で沙紀はペンを借り、白紙に見出しだけ写した。「こっちは人にあげていいよ」","“Keep the slips until both shifts have counted.” By item three she takes your pen and copies just the headings. “Anyone can have this one.”"],["「再洗兩張。我想投兩個地方。」你把多出來那張試印剪碎。她只拿走自己的那一份。","「二枚足して。二か所、受けてみる」試し焼きは細かく切った。沙紀は自分の分だけ持ち帰った。","“Two more, please. I’ll apply to two places.” You shred the test print. She takes her copies home."]],"after":[["九年後。美緒在那份空表的「交給下一班」底下寫，客人的裙子別在左邊，別扎著手。隔天她帶著這張紙去改衣店試工。","九年後。「次の人に伝えること」に美緒が書いた。〈スカートの左にまち針。手ぇ気ぃつけて〉翌日、その紙を持ってお直しの店の実技試験に出かけた。","Nine years later Mio writes “Pin on the left of the skirt. Mind your fingers” under Handover. She takes the sheet to her alterations trial."],["九年後。美緒也要兩張證件照。取件袋背面是職業介紹所的開門時間。隔天她帶回一張清單，要你替她拍三件自己改過的衣服。","九年後、美緒も写真を二枚頼んだ。袋の裏にハローワークの開庁時間。翌日、相談を済ませた美緒に、直した服を三着撮ってほしいと頼まれた。","Nine years later Mio orders two prints. Hello Work hours go on the envelope. She comes back with a list and asks you to photograph three pieces she altered."]],"echo":[["美緒的交接單，第一行寫的永遠是針在哪裡。","美緒の引き継ぎメモは、いつも針の位置から始まる。","Mio’s handover notes always begin with the pin."],["你替美緒拍過三件改好的衣服。第三件，她堅持把裡子也拍進去。","美緒の直した三着目は、裏地も撮ってくれと言われた。","On the third garment Mio insisted you photograph the lining too."]],"tip":["職務經歷書能按應徵工作整理做過的事。收銀、帶新人、處理退換要寫實例，別編職稱。照片或作品先去掉客人資料。","職務経歴書には応募先に合わせて、レジ締めや新人指導など実際に担った仕事を具体的に。役職は作らず、作例から顧客情報を外す。","Describe actual duties that fit the vacancy. Give examples of cash-up or training, without inventing a title. Strip customer information from work samples."],"pub":"Hello Work","url":"https://www.hellowork.mhlw.go.jp/doc/syokurekisyo_pamphlet.pdf"}
+
+links61[1]={"year":"2016 → 2022","name":["散場以後的十二秒","お開きのあとの十二秒","Twelve seconds after closing"],"scene":["2016 年，すみれ錄過按摩店的門鈴。六年後，銀座有間老店要關了。真帆問，能不能替媽媽桑留個聲音。兩人通話，すみれ先問：「最後一個客人幾點走？」","二〇一六年、すみれが録ったのはマッサージ店のドアベル。六年後、真帆が銀座で店を畳むママに音を贈りたいと言った。電話口ですみれが聞いた。「最後のお客さん、何時に帰ります？」","In 2016 Sumire recorded the bell at the massage shop. Six years later Maho wants a sound for a retiring Ginza hostess. Sumire asks, “When does the last guest leave?”"],"actions":[["閉店後，請媽媽桑親自轉一次鑰匙。","閉店後、ママに鍵を回してもらう。","Ask the owner to turn her key once everyone has gone."],["請真帆重擺最後一桌。","真帆に最後の卓をもう一度作ってもらう。","Ask Maho to lay the last table again."]],"replies":[["各人都同意只留給媽媽桑。錄到一半，走廊有人喊了客人的姓。すみれ停下，把那一遍刪了。第二遍，鑰匙怎麼都插不進去。","ママにだけ渡す約束で録った。廊下でお客の名字を呼ぶ声がして、すみれは録音を止め、その分を消した。二度目は鍵穴がなかなか見つからなかった。","It’s a private gift. Someone calls a customer’s surname in the hall. Sumire deletes that take. On the next, the key misses the lock."],["真帆拿空杯重做一遍。兩個杯底落桌，一前一後。「這麼多年，我以為自己是同時放的。」","真帆は空のグラスでやり直した。底が卓に当たる音が二つ、少しずれる。「ずっと、一緒に置いてるつもりだった」","Maho tries it with empty glasses. Two small, separate knocks. “All those years I thought I put them down together.”"]],"after":[["「就要找半天那個。」媽媽桑在車裡聽完，頭一次問真帆，下禮拜有空吃飯嗎。這回不用替她訂桌。","「手間取ったほう、ちょうだい」車で聞いたママが真帆を食事に誘った。来週。予約はママがすると言った。","“Give me the one where I fumble.” In the taxi the owner invites Maho to dinner next week. For once she’ll make the booking herself."],["媽媽桑把第二聲倒回去聽。「右手腕還痛吧？」真帆本來預備好的道別，一句也沒用上。","ママが二つ目の音まで巻き戻した。「右手、まだ痛むんでしょ」用意していた別れの挨拶はひと言も出てこなかった。","She rewinds to the second tap. “Your right wrist still hurts, doesn’t it?” Maho forgets every line of her farewell."]],"echo":[["真帆收到一張預約單，訂位人寫的是媽媽桑的本名。","真帆に届いた予約の控えには、ママの本名があった。","Maho sees the owner’s real name on the booking."],["真帆把重杯換到左手。有人替她記得哪隻手會痛。","真帆は重いグラスを左に持ち替えた。痛むほうを覚えていた人がいた。","Maho shifts the heavier glass to her left hand. Someone remembered."]],"tip":["先約定用途、誰能聽、保留多久。場地同意不代表客人同意。遊戲裡聽到的是另製的擬音。","録音前に用途、聴く人、保存期間を相談する。店の了承と個人の了承は別。ここで流れるのは再現した効果音です。","Agree on use, audience and retention. Permission from the venue doesn’t speak for individuals. The game uses recreated sound."],"pub":"早稲田大学","url":"https://www.it.mgmt.waseda.ac.jp/mi-tech/Lecture/info-search/field.html"}
+let player63=null
+function plan63(p){
+ const room=[[0,100,880,.078,12,-.1,.1,.05,.92],[.18,260,1850,.045,11.7,.3,-.4,.2,.82],[8.1,95,610,.11,3.9,-.6,.65,.31,.72]]
+ let a=p?[2.2,2.66,6,6.51]:[2.2,2.35,3.1,4.85,5.02,5.3,8.18]
+ return {room,beats:a,glass:p}
+}
+function sound63(d,p){
+ let a=plan63(p)
+ for(let r of a.room)wind13(d,...r)
+ for(let [j,t] of a.beats.entries()){
+  let side=j%2?.32:-.32
+  wind13(d,t,650,6700,.15,.12,side,side,.06,.24)
+  voice13(d,t,239,.1,.18,side,115)
+  if(p){voice13(d,t,1640+j*14,.035,.75,side);voice13(d,t,2510,.018,.39,side)}
+  else wind13(d,t+.02,2200,8600,.092,.22,side,side,.15,.4)
+ }
+ if(p)wind13(d,8,450,3500,.105,1.9,.38,-.2)
+ else wind13(d,6,260,1350,.14,1.4,0,.42)
+}
+function stop63(){
+ if(!player63)return
+ let a=player63;player63=null
+ clearTimeout(a.timer);a.d?.close(.1)
+ if(a.el?.isConnected){a.el.textContent=a.label;a.el.setAttribute('aria-pressed','false')}
+}
+function listen63(el,p){
+ if(player63){stop63();return}
+ if(!onAir||!mainLevel41()||!volume13('place')){el.nextElementSibling.textContent=U('目前靜音。可在設定開啟聲音並調高環境音。','消音中です。設定で音声と環境音をご確認ください。','Muted. Check sound and ambience in Settings.');return}
+ let a=player63={el,label:el.textContent}
+ try{
+ ensureAudio41();buses13()
+ el.nextElementSibling.textContent=''
+ el.textContent=U('停止','停止','Stop');el.setAttribute('aria-pressed','true')
+ ctx.resume().then(()=>{
+  if(a!==player63||!el.isConnected||document.hidden||!onAir){if(a===player63)stop63();return}
+  a.d=deck13('place','room63',.15);sound63(a.d,p);a.timer=setTimeout(()=>{if(a===player63)stop63()},12100)
+ }).catch(()=>{if(a===player63)stop63()})
+ }catch{stop63();el.nextElementSibling.textContent=U('聲音暫時不能播放','再生できません','Audio unavailable')}
+}
+function strip63(p){
+ return '<button aria-pressed="false" onclick="listen63(this,'+p+')">◖ '+U('聽這十二秒','十二秒を聴く','Listen · 12s')+'</button><small role="status"></small><small>'+ (p?U('空店的低鳴。兩隻杯子先後落桌，再來一遍，布巾擦過桌面。','店の低い唸り。グラスを二つ、間を置いてもう一度。布巾が卓を滑る。','Room hum. Two glasses land in succession, twice. A cloth wipes the table.'):U('街聲。鑰匙擦過鎖孔，第二次才轉動。門關了，車聲遠去。','通りの音。鍵先が滑り、二度目で回る。扉が閉まり、車が遠ざかる。','Street noise. A key slips, turns on the second try. Door shuts. Traffic recedes.'))+'</small>'
+}
+document.getElementById('modal10').addEventListener('close',stop63)
+document.addEventListener('visibilitychange',()=>{if(document.hidden)stop63()})
+window.addEventListener('pagehide',stop63)
 
 home()
 open48()

@@ -1,5 +1,11 @@
 # 夜明けの余白　更新履歴
 
+## 1.0 RC63　お開きのあとの十二秒
+
+- すみれ陪真帆替銀座留聲。可選聽兩種十二秒擬音，附聲音文字提示。
+- すみれと真帆が銀座で残す音。字幕付きの十二秒を二通り用意しました。
+- Sumire and Maho record a farewell in Ginza. Two captioned twelve-second soundscapes.
+
 ## 1.0 RC62　履歴書の裏
 
 - 沙紀留下的空表，九年後成了美緒試工時的交接單。另一條路可以替她拍作品。
