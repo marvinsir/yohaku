@@ -794,6 +794,8 @@ cases['94']=async()=>run(async({e})=>assert.equal(await e(checkLab92,2),156))
 
 cases['95']=async()=>run(async({e})=>assert.equal(await e(checkLab92,3),156))
 
+cases['96']=async()=>run(async({e})=>assert.equal(await e(checkLab92,4),156))
+
 ;(async()=>{
  const args=process.argv.slice(2)
  const selected=args.length?args:Object.keys(cases)

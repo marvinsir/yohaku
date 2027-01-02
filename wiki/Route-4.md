@@ -1,8 +1,30 @@
 # 宮原すみれ　｜　請從右邊看我
 
-[繁中逐步攻略](https://marvinsir.github.io/yohaku/guide/?v=91&lang=zh&route=4)　・　[結末までの道順](https://marvinsir.github.io/yohaku/guide/?v=91&lang=ja&route=4)　・　[Walkthrough](https://marvinsir.github.io/yohaku/guide/?v=91&lang=en&route=4)
+[繁中逐步攻略](https://marvinsir.github.io/yohaku/guide/?v=96&lang=zh&route=4)　・　[結末までの道順](https://marvinsir.github.io/yohaku/guide/?v=96&lang=ja&route=4)　・　[Walkthrough](https://marvinsir.github.io/yohaku/guide/?v=96&lang=en&route=4)
 
 [← Wiki](Home.md)　·　[全支線](Branches.md)
+
+<details>
+<summary>16:12　·　沖印店（劇透）／ 写真店（ネタバレ）／ Photo lab spoilers</summary>
+
+| 第 2–4 天 · LINE | 第 9 天 · 16:12 | 第 10 天 |
+|---|---|---|
+| 要不要我替妳試試，幾秒能說完？ | 請小林找灰塵，你替試鏡的人計時重拍一張 | 第九秒，我也跟著吐了口氣。 |
+| 那什麼時候方便找妳？ | 請小林關掉風扇，靜下來找那根毛 | 剛才那九秒，聽得見妳的推車。 |
+
+| 二〜四日目・LINE | 九日目・16:12 | 十日目 |
+|---|---|---|
+| 何秒で話せるか、俺と試す？ | ほこりは小林に任せ、時間を計ってもう一枚撮る | 九秒目、こっちも一緒に息を吐いたよ。 |
+| じゃあ、いつなら電話していい？ | 小林に扇風機を止めてもらって、毛の行方を追う | 今の九秒、台車の音がしたよ。 |
+
+| Days 2–4 · LINE | Day 9 · 16:12 | Day 10 |
+|---|---|---|
+| Want to time a practice call with me? | Let Kobayashi find the dust. Time one more portrait | I breathed out with you at nine seconds. |
+| When’s a good time for me to call? | Have Kobayashi stop the fan and track the stray hair | I heard your trolley in those nine seconds. |
+
+[第 11 章・靜音](../novel/zh/index.html?v=96&ch=11) · [第11章・消音](../novel/ja/index.html?v=96&ch=11)
+
+</details>
 
 **含劇透 ・ ネタバレあり**
 
