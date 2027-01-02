@@ -1,5 +1,11 @@
 # 夜明けの余白　更新履歴
 
+## 1.0 RC53　送信の前に
+
+- 第三天赴約時的十四種回應，會改寫第五天的邀約和她後來的回信。修正千景、なつ第二個選項未被記下的問題。
+- 三日目に交わした言葉が、五日目の誘い方とその返事に残ります。千景となつの二つ目の選択が記録されない不具合も修正。
+- Fourteen date choices now change the next invitation and its reply. Fixed the second choice for Chikage and Natsu.
+
 ## 1.0 RC52　袖を引く
 
 - 七個人的第三天和第五天多了十四個可以回應的小動作。暫時不接話，訊息還在。

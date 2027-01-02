@@ -339,6 +339,15 @@ for(mode=0;mode<3;mode++)for(let k=0;k<7;k++)for(let z of [3,6]){
 }return hits
 }))})
 
+cases['53']=async()=>run(async({p,e,click})=>{console.log(await e(()=>{const ok=(v,t)=>{if(!v)throw Error(t)};mode=0;let n=0;for(mode=0;mode<3;mode++)for(let k=0;k<7;k++)for(let j of [0,1]){
+ i=k;let id=140+k,q=s.phone[k]={p:Array(6).fill(0),base:['invite'],t:k===2?'bill':k===5?'film':'invite',j:0,done16:{[id]:1},notes19:{[id]:j}}
+ let [x,y]=close53[2*k+j].map(v=>w(v));ok(model(k,q).x.includes(x),'draft')
+ q.p.push(0);ok(model(k,q).x.includes(y)&&model(k,q).r.some(a=>a[2]===y),'sent')
+ q.p[6]=1;ok(!model(k,q).r.some(a=>a[2]===y),'unsent')
+ rewindDate21(3);ok(q.notes19[id]==null&&!model(k,q).x.includes(x),'rewind');n++
+}return n
+}))})
+
 ;(async()=>{
  const args=process.argv.slice(2)
  const selected=args.length?args:Object.keys(cases)
