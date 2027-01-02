@@ -1,5 +1,11 @@
 # 夜明けの余白　更新履歴
 
+## 1.0 RC48　彼女のページから
+
+- 攻略的人物頁能帶你回遊戲。先看這次會從哪裡接起，再按下入場。已有進度優先續讀，初遇提示和工作解說可以分開展開。
+- 攻略の人物メモから本編へ。再開地点を確かめてから進めます。進行中の物語を優先し、出会いのヒントと仕事の解説は別々に開けます。
+- Each guide entry links back to the game with a preview of where you’ll start. Existing stories take priority. Hints and work notes open separately.
+
 ## 1.0 RC47　十五階のドア
 
 - 剪報簿添了七頁工作筆記和兩則有日期的簡報。從 LINE 也能翻看她的工作，分清店裡的做法、報導和虛構對話。
