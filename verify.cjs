@@ -383,6 +383,15 @@ for(mode=0;mode<3;mode++)for(let k=0;k<7;k++){
 }return n
 }))})
 
+cases['57']=async()=>run(async({p,e,click})=>{console.log(await e(()=>{const ok=(v,t)=>{if(!v)throw Error(t)};mode=0;let count=0
+for(mode=0;mode<3;mode++)for(let j=0;j<7;j++){
+ s.seen=R.map(()=>[]);let [a,b]=scraps57[j],prev=scraps57[(j+6)%7];ok(prev[1]===a&&b!==a,'pair')
+ ok(!paper57(-1,-1),'blank');s.seen[a]=['E3'];let single=paper57(-1,-1)
+ ok(single.includes(w(scraps57[j].slice(5)))&&!paper57(b,-1),'single')
+ s.seen[prev[0]]=['E1'];ok(paper57(a,-1).includes(w(prev.slice(2,5))),'link');count++
+}return count
+}))})
+
 ;(async()=>{
  const args=process.argv.slice(2)
  const selected=args.length?args:Object.keys(cases)

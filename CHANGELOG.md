@@ -1,5 +1,11 @@
 # 夜明けの余白　更新履歴
 
+## 1.0 RC57　一月の裏側
+
+- 七人接力的七則掌篇。翻到任一人的結局後，相簿會留下她這一邊的紙條。另一人的故事讀過後，才看得見紙張的來路。
+- 七人をつなぐ七つの掌編。結末を迎えると一枚の紙片が届き、相手の物語を読むと紙の来た道がわかります。
+- Seven interlocking stories from a misprinted calendar. Each ending reveals one slip, and another route reveals its provenance.
+
 ## 1.0 RC56　カードキーは二枚
 
 - 七段飯店夜話可分別展開。闔上這一夜也讀得到隔天早晨，重讀從收起狀態開始。另保留原有的兩晚故事。
