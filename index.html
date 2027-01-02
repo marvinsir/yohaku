@@ -889,7 +889,7 @@ home=function(){
  intro9=-1;index8=false;live8=null;test8=false
  let k=s.last9;if(!s.runs[k])k=R.findIndex((r,n)=>s.runs[n])
  let has=k>=0
- set9('<article class="cover9"><div class="hero"></div><div class="time9">12.31　 /　23:47　　 SHINJUKU</div><h1>夜明けの余白</h1><p>'+U('今晚是酒吧最後一晚營業。七卷底片，每卷的最後一張，拍的都是同一把空椅子。','今夜で店を閉める。七本のフィルムの最後に、同じ空っぽの椅子が写っていた。','The bar closes for good tonight. Seven rolls of film, each ending on the same empty chair.')+'</p><div class="start9"><button class="act8" onclick="'+(has?'begin('+k+',true)':'enter9(0)')+'">'+(has?U('繼續　','続きから　','Continue · ')+who7(k):U('開始故事','はじめる','Start story'))+'　▶</button>'+button(U('選擇七人故事','七人から選ぶ','Choose a story'),'rolls9()')+'</div><nav>'+button(U('重讀序幕','プロローグ','Prologue'),'enter9(0)')+button(U('分鏡回想','場面回想','Replay scenes'),'intro9=-1;reel8()')+button(U('手帳與結局','手帳・結末','Journal & endings'),'books9()')+'</nav>'+(done()===7?row(button(U('終章　／　第八把椅子','終章へ','Epilogue'),'mode?lend():last()')):'')+'<details><summary>'+U('玩法、顯示與聲音','遊び方・設定','Controls & settings')+'</summary>'+ps(U('點圖或台詞往下讀。「打量」可以留心她的神情和習慣，相處久了會多看出一些事。出現選項時，選一句想說的話。每卷各有十天可以相約，錯過可回到前一天。讀完七人的故事各一次，開啟終章。','絵か台詞をタップして進めます。「見つめる」で、少しずつ彼女の癖に気づきます。選択肢が出たら、言いたい言葉を選んでください。各人物の十日間は巻き戻せます。七人それぞれの結末を一つずつ読むと終章が開きます。','Choose Observe to notice new details as you grow closer. Tap the picture or dialogue to advance, then choose a reply. You can revisit days on each ten-day calendar. Reach one ending per person to unlock the epilogue.'))+'<nav><button id="tone8" onclick="s.color=!s.color;tone8()">'+(s.color?U('切換雙色','二色','Two inks'):U('切換原色','原色','Full color'))+'</button>'+button(U('調整與試聽','音量・試聴','Volume & sound check'),'audio9()')+button(U('關於作品','作品情報','About'),'info10()')+'</nav></details><small class="caption9">'+U('成年角色。涉及脅迫、失蹤與死亡。親密片段可跳過。','登場人物は全員成人。強要、失踪、死の描写あり。親密な場面は選択制。一部抄訳。','Adult cast. Coercion, disappearances and death. Optional intimacy. Some scenes are abridged.')+'</small><small class="caption9">'+(can?U('進度自動保存在此瀏覽器','このブラウザに自動保存','Auto-saves in this browser'):U('此視窗無法存檔，請保持頁面開啟','保存できません。画面を閉じないでください','Session only. Keep this tab open.'))+'　/　1.0 RC44</small></article>')
+ set9('<article class="cover9"><div class="hero"></div><div class="time9">12.31　 /　23:47　　 SHINJUKU</div><h1>夜明けの余白</h1><p>'+U('今晚是酒吧最後一晚營業。七卷底片，每卷的最後一張，拍的都是同一把空椅子。','今夜で店を閉める。七本のフィルムの最後に、同じ空っぽの椅子が写っていた。','The bar closes for good tonight. Seven rolls of film, each ending on the same empty chair.')+'</p><div class="start9"><button class="act8" onclick="'+(has?'begin('+k+',true)':'enter9(0)')+'">'+(has?U('繼續　','続きから　','Continue · ')+who7(k):U('開始故事','はじめる','Start story'))+'　▶</button>'+button(U('選擇七人故事','七人から選ぶ','Choose a story'),'rolls9()')+'</div><nav>'+button(U('重讀序幕','プロローグ','Prologue'),'enter9(0)')+button(U('分鏡回想','場面回想','Replay scenes'),'intro9=-1;reel8()')+button(U('手帳與結局','手帳・結末','Journal & endings'),'books9()')+'</nav>'+(done()===7?row(button(U('終章　／　第八把椅子','終章へ','Epilogue'),'mode?lend():last()')):'')+'<details><summary>'+U('玩法、顯示與聲音','遊び方・設定','Controls & settings')+'</summary>'+ps(U('點圖或台詞往下讀。「打量」可以留心她的神情和習慣，相處久了會多看出一些事。出現選項時，選一句想說的話。每卷各有十天可以相約，錯過可回到前一天。讀完七人的故事各一次，開啟終章。','絵か台詞をタップして進めます。「見つめる」で、少しずつ彼女の癖に気づきます。選択肢が出たら、言いたい言葉を選んでください。各人物の十日間は巻き戻せます。七人それぞれの結末を一つずつ読むと終章が開きます。','Choose Observe to notice new details as you grow closer. Tap the picture or dialogue to advance, then choose a reply. You can revisit days on each ten-day calendar. Reach one ending per person to unlock the epilogue.'))+'<nav><button id="tone8" onclick="s.color=!s.color;tone8()">'+(s.color?U('切換雙色','二色','Two inks'):U('切換原色','原色','Full color'))+'</button>'+button(U('調整與試聽','音量・試聴','Volume & sound check'),'audio9()')+button(U('關於作品','作品情報','About'),'info10()')+'</nav></details><small class="caption9">'+U('成年角色。涉及脅迫、失蹤與死亡。親密片段可跳過。','登場人物は全員成人。強要、失踪、死の描写あり。親密な場面は選択制。一部抄訳。','Adult cast. Coercion, disappearances and death. Optional intimacy. Some scenes are abridged.')+'</small><small class="caption9">'+(can?U('進度自動保存在此瀏覽器','このブラウザに自動保存','Auto-saves in this browser'):U('此視窗無法存檔，請保持頁面開啟','保存できません。画面を閉じないでください','Session only. Keep this tab open.'))+'　/　1.0 RC45</small></article>')
 }
 function audio9(){let b=document.getElementById('mix9');b.hidden=!b.hidden;document.getElementById('audition').open=true;window.scrollTo(0,0)}
 function books9(){intro9=-1;mode?lbook():journal();root.insertAdjacentHTML('beforeend',row(button(U('查看已收錄結局','結末を見る','Endings'),'mode?lbook():album()')))}
@@ -1030,6 +1030,9 @@ function openMessages10(){showDialog10(contact7(),phonePanel(i).replace('<detail
 function trans10(){if(read10)showDialog10(label10(i,read10.id),related30(i)+ps(read10.seq.slice(0,read10.at+1).join('\n')))}
 function position29(a){
  let q=a.phone,x=a.line,k=a.i,last=a.path.at(-1)
+ const t=lookup16[q?.trip16?.id]
+ if(t&&t.k===k&&q.trip16.source==='main')return w(t.title)+'　'+pad(q.trip16.at+1)+'/'+pad(t.rows.length)
+ if(q?.print15&&q.print15.step<3&&!q.closed)return who7(k)+'　·　'+U('交換 LINE','LINEを交換','Exchanging LINE IDs')
  if(q?.ring14?.open)return (q.ring14.call?'☎　':'LINE　')+stamp14[k]
  if(q&&!q.closed&&Array.isArray(q.p)&&q.base?.join('/')===a.path.join('/')&&steps[q.p.length]!=null){
   let z=q.p.length,day=steps[z]
@@ -1178,7 +1181,7 @@ const basePaintQuiz=paint8,baseEndQuiz=finish8
 paint8=function(){if(!test8.preview){s.quiz10=structuredClone(test8);s.runs[6]=path.slice();save()}basePaintQuiz()}
 finish8=function(){if(!test8.preview)delete s.quiz10;baseEndQuiz()}
 function info10(){
- showDialog10('夜明けの余白　／　1.0 RC44',card10(19)+'<p><a style="color:inherit" href="https://github.com/marvinsir/yohaku/blob/main/CHANGELOG.md" target="_blank" rel="noopener">'+U('版本更新','更新履歴','Release notes')+'</a></p>'+ps(U('故事、美術與程式由 Marvin 與 AI 協作製作。新宿的地名沿用現實，人物、店家情節與通信內容均為虛構。\n每卷都有六種結局。讀完一種後再從初遇開始，有些選項才會出現。\n進度和信件保存在目前的瀏覽器。搬動檔案、清除網站資料或切換瀏覽器可能無法讀回。','企画・制作　Marvin / AI 共同制作。実在の地名を使用していますが、登場人物や店での出来事、メッセージは創作です。\n各話の結末は六つ。一度読み終えると、次の周回で選べる言葉が増えます。\n進行状況や手紙はこのブラウザに保存されます。ファイルの移動、サイトデータの削除、別のブラウザの使用で読み込めなくなる場合があります。','Created by Marvin with AI assistance. The place names are real. The characters, events and messages are fictional.\nEach story has six endings. Read one to unlock additional choices when you start that story again.\nProgress and letters stay in this browser. Moving the file, clearing site data or changing browsers can make saves unavailable.')))
+ showDialog10('夜明けの余白　／　1.0 RC45',card10(19)+'<p><a style="color:inherit" href="https://github.com/marvinsir/yohaku/blob/main/CHANGELOG.md" target="_blank" rel="noopener">'+U('版本更新','更新履歴','Release notes')+'</a></p>'+ps(U('故事、美術與程式由 Marvin 與 AI 協作製作。新宿的地名沿用現實，人物、店家情節與通信內容均為虛構。\n每卷都有六種結局。讀完一種後再從初遇開始，有些選項才會出現。\n進度和信件保存在目前的瀏覽器。搬動檔案、清除網站資料或切換瀏覽器可能無法讀回。','企画・制作　Marvin / AI 共同制作。実在の地名を使用していますが、登場人物や店での出来事、メッセージは創作です。\n各話の結末は六つ。一度読み終えると、次の周回で選べる言葉が増えます。\n進行状況や手紙はこのブラウザに保存されます。ファイルの移動、サイトデータの削除、別のブラウザの使用で読み込めなくなる場合があります。','Created by Marvin with AI assistance. The place names are real. The characters, events and messages are fictional.\nEach story has six endings. Read one to unlock additional choices when you start that story again.\nProgress and letters stay in this browser. Moving the file, clearing site data or changing browsers can make saves unavailable.')))
 }
 const oldRewind10=rewind7
 rewind7=function(j){if(j<=6)delete s.days10[i];oldRewind10(j)}
@@ -3499,7 +3502,13 @@ function jump16(id,source='preview',from=null){
  if(!t||id>=80&&id<=86&&!prior||source==='album'&&from?.[0]>=0&&!valid16(t,from[0],from[1]))return
  let frame=frame17(t,source,from);if(id>=80&&id<=86){prior=priorNight17(id,source,frame.ending);if(!prior)return}
  live16={...frame,id,at:0,hist:[],source,from,prior:id>=80&&id<=86&&prior?{hist:prior.hist,secret:prior.secret}:null}
- if(source==='main')s.phone[i].trip16=live16
+ if(source==='main'){
+  const a=s.phone[i],bookmark=a.paused45?.[id]
+  if(bookmark?.id===id&&bookmark.source==='main'&&lookup16[id]?.k===i&&t.rows[bookmark.at]){
+   live16=bookmark;delete a.paused45[id]
+  }
+  a.trip16=live16
+ }
  else s.side16=live16
  draw16()
 }
@@ -3510,6 +3519,7 @@ function draw16(){
  save()
  let act=game?'':opt.length?opt.map((v,j)=>button('<small>0'+(j+1)+'</small>'+v,'step16('+j+')')).join(''):button(last?U('收好這張照片','アルバムにしまう','Keep this print'):U('往下讀','つづき','Next')+'　›','step16()')
  let tap=game||opt.length?'':' onclick="step16()"',back=q.at>0?button('‹　'+U('上一句','ひとつ戻る','Back'),'back16()'):''
+ if(main)back+=button(U('先回主線','本編に戻る','Pause date'),'pause45()')+button(U('存讀檔','セーブ','Save / load'),'slots10()')
  let close=main?U('略過這次邀約','今回は見送る','Pass this time'):q.source==='civic'?U('回到街上','街へ','Walk'):U('回相簿','アルバムへ','Album')
  let hot=t.hot&&q.at===0
  if(hot)tap=''
@@ -3523,7 +3533,18 @@ function draw16(){
  if(q.at===0&&!q.peek&&!q.inbar&&q.maySwap)back+=button(q.friend?U('讀戀人篇','恋人の話へ','As lovers'):U('讀朋友篇','友人の話へ','As friends'),'swap17()')
  let side=(q.source==='preview'?U('試讀·','試読·','Preview · '):'')+face16(t.k)+badge17(q,t)
  let body=game?match16(q,text):'<section class="words16" aria-live="polite"'+tap+'>'+text+'</section><div class="opts16">'+act+'</div>'
- set9('<article class="trip16"><header><span>'+side+'　 /　'+stamp16(t)+'</span><span>'+pad(q.at+1)+'　/　'+pad(t.rows.length)+'</span></header><h2>'+w(t.title)+'</h2>'+(game?'':face)+body+'<footer>'+back+button(close,'exit16(false)')+'</footer></article>')
+ set9('<article class="trip16"><header><span>'+side+'　 /　'+stamp16(t)+'</span><span>'+pad(q.at+1)+'　/　'+pad(t.rows.length)+'</span></header><h2>'+w(t.title)+'</h2>'+(game?'':face)+body+'<footer>'+back+button(close,main?'skip45()':'exit16(false)')+'</footer></article>')
+}
+function pause45(){
+ const q=s.phone[i],trip=q?.trip16
+ if(!trip||trip!==live16||trip.source!=='main')return
+ q.paused45??={};q.paused45[trip.id]=structuredClone(trip)
+ q.invites22??={};q.invites22[trip.id]='later'
+ live16=null;delete q.trip16;save();show()
+}
+function skip45(){
+ if(!live16||live16.source!=='main')return
+ showDialog10(w(lookup16[live16.id].title),'<p>'+U('略過後，這一輪不會再收到這封邀約。想稍後再讀，請選「先回主線」。','見送ると、今回のプレイではこのお誘いは届きません。あとで読むなら「本編に戻る」を選んでください。','Passing removes this invitation for this run. Choose Pause date to save your place.')+'</p>'+row(button(U('繼續約會','デートを続ける','Keep reading'),'document.getElementById(\'modal10\').close()')+button(U('先回主線','本編に戻る','Pause date'),'document.getElementById(\'modal10\').close();pause45()')+button(U('確認略過','今回は見送る','Confirm pass'),'document.getElementById(\'modal10\').close();exit16(false)')))
 }
 function special16(){live16.peek=true;live16.found=true;draw16()}
 function step16(j){
@@ -3557,7 +3578,7 @@ function exit16(keep){
  bank[t.n].bars=(seen?.bars||0)|(n===1?2:1)
  }
  }
- if(main){let a=s.phone[i];a.done16??={};a.done16[q.id]=keep?1:2;delete a.trip16;if(a.invites22)delete a.invites22[q.id];save();return show()}
+ if(main){let a=s.phone[i];a.done16??={};a.done16[q.id]=keep?1:2;delete a.trip16;if(a.invites22)delete a.invites22[q.id];if(a.paused45)delete a.paused45[q.id];save();return show()}
  delete s.side16;save()
  if(q.source==='civic')return street15('wait')
  showBook16(...(from||[]))
@@ -3611,7 +3632,7 @@ function inviteCards22(q){
   const reply=(a,label)=>button(label,'replyInvite22('+t.n+',\''+a+'\')')
   const line=t.rows[0][mode+1].split('~')[0]
   return '<article><small>'+esc(stamp16(t))+(later?'　·　'+U('已留在手機','保留中','Saved for later'):'')+'</small><h3>'+esc(w(t.title))+'</h3><p>'+esc(line)+'</p><div>'+
-   reply('go',U('現在赴約','会いに行く','Go now'))+
+   reply('go',q.paused45?.[t.n]?U('繼續約會','続きから','Resume date')+'　'+pad(q.paused45[t.n].at+1)+'/'+pad(t.rows.length):U('現在赴約','会いに行く','Go now'))+
    (later?'':reply('later',U('改天再約','あとで返事する','Save for later')))+
    reply('pass',U('這次婉拒','今回は見送る','Decline'))+'</div></article>'
  }).join('')
@@ -3624,7 +3645,7 @@ function replyInvite22(id,answer){
  if(answer==='go')return jump16(id,'main')
  if(answer==='later')q.invites22[id]='later'
  else if(answer==='pass'){
-  q.done16??={};q.done16[id]=2;delete q.invites22[id]
+  q.done16??={};q.done16[id]=2;delete q.invites22[id];if(q.paused45)delete q.paused45[id]
  }else return
  save()
  // Keep the current text, scroll offset and playback position untouched.
@@ -5750,7 +5771,7 @@ home=function(){
  c.querySelector('.start9').insertAdjacentHTML('afterend','<div class="access22"><button id="playRoom22" onclick="player22()">'+musicIcon22+playerName22()+'</button><button id="preferences22" onclick="setup22()">'+gear22+settingName22()+'</button></div>')
  const nav=root.querySelector('.top9')
  if(nav){
-   nav.firstElementChild.innerHTML='<span class="edition22">1.0　RC44</span>'
+   nav.firstElementChild.innerHTML='<span class="edition22">1.0　RC45</span>'
    nav.querySelector('#snd')?.setAttribute('title',U('切換遊戲聲音','ゲーム音声の切り替え','Toggle game sound'))
  }
  let old=c.querySelector('details:not(.treat15) summary')
@@ -7671,7 +7692,7 @@ scene(3,'E1',[3,3,3],[
 const style=document.createElement('style')
 style.textContent='.links95{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}.links95 a,.links95 button{flex:1 1 auto;min-height:44px;display:flex;align-items:center;justify-content:center;text-align:center;color:inherit!important;text-decoration:none;border:1px solid #91826996!important;border-radius:5px;font:inherit;font-size:15px!important;letter-spacing:.04em;padding:7px!important}.links95 a:hover,.links95 button:hover,.route95 button:hover{background:#b2966529!important}.route95{display:grid;gap:7px}.route95 button{display:flex;align-items:center;justify-content:space-between;gap:10px;width:100%;padding:12px 6px;border-bottom:1px solid #95846480!important}.route95 span{text-align:right;font-size:14px}.links95 summary{cursor:pointer;padding:10px}.links95 a:focus-visible{outline:2px solid currentColor}'
 document.head.append(style)
-const lang=()=>['zh','ja','en'][mode],guide=(k='')=>'<a target="_blank" rel="noopener" href="guide/index.html?v=44&amp;lang='+lang()+(k!==''?'&amp;route='+k:'')+'">'+U('散步與攻略','散歩の手引き','Walkthrough')+'　↗</a>'
+const lang=()=>['zh','ja','en'][mode],guide=(k='')=>'<a target="_blank" rel="noopener" href="guide/index.html?v=45&amp;lang='+lang()+(k!==''?'&amp;route='+k:'')+'">'+U('散步與攻略','散歩の手引き','Walkthrough')+'　↗</a>'
 const prevHome=home
 home=function(...args){
  const r=prevHome(...args),b=root.querySelector('.cover9 .readNovel23')
@@ -7896,7 +7917,7 @@ function related30(k){
  if(!Number.isInteger(k)||k<0||k>6)return ''
  const ch=[24,27,20,2,8,17,13][k],lang=['zh','ja','en'][mode]
  const href=mode===2?'novel/index.html?v=40&route='+k:'novel/'+lang+'/index.html?v=40&ch='+ch
- return '<nav class="related30"><a target="_blank" rel="noopener" href="guide/index.html?v=44&amp;lang='+lang+'&amp;route='+k+'">'+U('她的攻略','この人の攻略','Her walkthrough')+' ↗</a><a target="_blank" rel="noopener" href="'+href.replaceAll('&','&amp;')+'">'+U('從小說第 '+ch+' 章讀起','小説の第'+ch+'章から読む','Novel · JA / 繁中')+' ↗</a>'+bridge40(k)+'</nav>'
+ return '<nav class="related30"><a target="_blank" rel="noopener" href="guide/index.html?v=45&amp;lang='+lang+'&amp;route='+k+'">'+U('她的攻略','この人の攻略','Her walkthrough')+' ↗</a><a target="_blank" rel="noopener" href="'+href.replaceAll('&','&amp;')+'">'+U('從小說第 '+ch+' 章讀起','小説の第'+ch+'章から読む','Novel · JA / 繁中')+' ↗</a>'+bridge40(k)+'</nav>'
 }
 function step30(f,inner,nav){
  const target=inner.querySelector('.choices,.take')
@@ -7936,7 +7957,7 @@ function step30(f,inner,nav){
  function previous(k){
   const a=walk15,q=s.phone[k]
   if(a.last!=='street'&&s.runs[k]){
-   if(q?.night15&&!q.night15.done&&q.p?.length===8&&q.stroll12===5)return U('散步的下半場','寄り道の続き','After the walk')+'　·　'+who7(k)
+   if(!q?.trip16&&q?.night15&&!q.night15.done&&q.p?.length===8&&q.stroll12===5)return U('散步的下半場','寄り道の続き','After the walk')+'　·　'+who7(k)
    return position29({i:k,path:s.runs[k],line:s.cursor10[k],phone:q})
   }
   if(!a.started)return ''

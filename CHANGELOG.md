@@ -1,5 +1,11 @@
 # 夜明けの余白　更新履歴
 
+## 1.0 RC45　待ち合わせの栞
+
+- 主線約會中途可選「先回主線」，再從 LINE 按原句續讀。另有四格手動存檔。首頁和書籤顯示約會篇名與頁次，放棄邀約前會再次確認。
+- デートの途中で本編に戻り、LINEから同じ台詞のところへ戻れます。セーブ欄とタイトル画面にもデートの題名とページを表示。見送る前には確認が入ります。
+- Pause a date to return to the story and pick it up in LINE. Manual saves and the cover now show the date title and page. Passing on an open date asks for confirmation.
+
 ## 1.0 RC44　角を曲がれば
 
 - 街圖的線索、亮起的地點與按鈕指向同一處。沒碰到人時，畫面會告訴你往哪走，跨時段會先寫明時間。也能繼續逛。
