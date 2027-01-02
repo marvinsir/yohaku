@@ -1,5 +1,11 @@
 # 夜明けの余白　更新履歴
 
+## 1.0 RC46　仕事の合間に
+
+- 十日篇第二天，七人各有一則工作中的短訊，想回再回。第五天起，她會接著你當時那句話往下說。十四種回音可在手機裡重讀，不影響結局。
+- 十日間の二日目、仕事の合間に届く七人の短い便り。返事は自由。五日目から、その言葉を拾った続きが届きます。全十四通。結末には影響しません。
+- On day two, each woman shares a moment from work. Answer if you like. From day five your reply comes back in one of fourteen follow-ups. These exchanges never gate an ending.
+
 ## 1.0 RC45　待ち合わせの栞
 
 - 主線約會中途可選「先回主線」，再從 LINE 按原句續讀。另有四格手動存檔。首頁和書籤顯示約會篇名與頁次，放棄邀約前會再次確認。
