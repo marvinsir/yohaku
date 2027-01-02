@@ -4,17 +4,17 @@
 
 [繁體中文](#zh-hant)　｜　[日本語](#ja)　｜　[English](#en)　｜　[小說・小説・Stories](#seven-rolls)
 
-**遊戲 1.0 RC30　／　互動小說 RC32「目が合ったら」**　｜　[更新履歷 ・ 更新履歴 ・ Release notes](CHANGELOG.md)
+**遊戲 1.0 RC30　／　互動小說 RC33「焼き増し」**　｜　[更新履歷 ・ 更新履歴 ・ Release notes](CHANGELOG.md)
 
 <!-- release-summary -->
-七人的肖像都能點按。表情依各自的動作變化，附中日雙語圖說，保留靜態閱讀。
+「回顧相簿」收錄讀到的章首圖，按人物翻找，可從圖回到原文。
 
-七人の肖像に触れると表情が変わります。動きを抑える設定にも対応しました。
+「思い出のアルバム」には読んだ扉絵が残ります。人物ごとに探して、その章へ戻れます。
 
-Touch each of the seven portraits to change her expression. Reduced motion is supported.
+A spoiler-aware album of seen plates, with character filters and a way back to the page.
 <!-- /release-summary -->
 
-[攻略・遊び方・Walkthrough](https://marvinsir.github.io/yohaku/guide/?v=30)　｜　[互動長篇《九點以前》](https://marvinsir.github.io/yohaku/novel/zh/?v=32)　｜　[長編小説『九時になる前に』](https://marvinsir.github.io/yohaku/novel/ja/?v=32)
+[攻略・遊び方・Walkthrough](https://marvinsir.github.io/yohaku/guide/?v=30)　｜　[互動長篇《九點以前》](https://marvinsir.github.io/yohaku/novel/zh/?v=33)　｜　[長編小説『九時になる前に』](https://marvinsir.github.io/yohaku/novel/ja/?v=33)
 
 **聽聽看看**　送去黃金街的那袋照片，收件人只寫了「星期三」。初次走到一個地方，先讀一段沖印店的往事。再來時，街圖上的紅點會告訴你哪裡有新動靜。
 

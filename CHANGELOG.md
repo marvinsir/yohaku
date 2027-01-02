@@ -1,5 +1,11 @@
 # 夜明けの余白　更新履歴
 
+## 1.0 RC33　焼き増し
+
+- 「回顧相簿」收錄讀到的章首圖，按人物翻找，可從圖回到原文。
+- 「思い出のアルバム」には読んだ扉絵が残ります。人物ごとに探して、その章へ戻れます。
+- A spoiler-aware album of seen plates, with character filters and a way back to the page.
+
 ## 1.0 RC32　目が合ったら
 
 - 七人的肖像都能點按。表情依各自的動作變化，附中日雙語圖說，保留靜態閱讀。
