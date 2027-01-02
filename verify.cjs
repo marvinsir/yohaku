@@ -697,6 +697,9 @@ cases['81']=async()=>run(async({p,e,click})=>{console.log(await e(()=>{const ok=
 cases['82']=async()=>run(async({p,e,click})=>{console.log(await e(()=>{const ok=(v,t)=>{if(!v)throw Error(t)};mode=0;for(let p=0;p<2;p++){let a=plan63(p);ok(a.room.some(r=>r[0]+r[4]>=12)&&a.beats.length>=4,'ambience')}return 2
 }))})
 
+cases['83']=async()=>run(async({p,e,click})=>{console.log(await e(()=>{const ok=(v,t)=>{if(!v)throw Error(t)};mode=0;s.seen=R.map(()=>[]);ok(!ready70()&&bookmarks73()==='','new');return 1
+}))})
+
 ;(async()=>{
  const args=process.argv.slice(2)
  const selected=args.length?args:Object.keys(cases)

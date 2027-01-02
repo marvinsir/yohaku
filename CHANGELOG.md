@@ -1,5 +1,11 @@
 # 夜明けの余白　更新履歴
 
+## 1.0 RC83　最後の一脚
+
+- 第一章增加最後一把椅子的原畫。相簿舊編號不動，修正環境音換場時文字過早清空。
+- 第一章に七脚目の椅子の描き下ろしを追加。アルバムの番号はそのままに、音の表示が消える不具合を修正。
+- A new plate of the last chair in chapter one. Album IDs stay stable and ambience labels survive transitions.
+
 ## 1.0 RC82　音の境目
 
 - 小說開啟環境聲後顯示當前聲場，關閉大圖或改變視窗後重新對齊段落。音量為零及播放失敗時有提示。

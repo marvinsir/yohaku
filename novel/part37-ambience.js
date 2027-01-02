@@ -47,7 +47,7 @@ bedUpdate36=function(){
   if(live37.volume!==volume){live37.volume=volume;live37.gain.gain.setTargetAtTime(volume,now,.04)}
   return
  }
- stop37(.95)
+ stop37(.95);report82(name)
  if(!noise37)noise37=texture36(5.32)
  const gain=ctx.createGain(),nodes=[]
  gain.gain.value=0;gain.gain.setTargetAtTime(volume,now,.24);gain.connect(ctx.destination)

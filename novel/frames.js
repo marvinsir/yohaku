@@ -41,7 +41,7 @@ function plate31(src,alt,extra=''){
  const trim=grid===1?0:0.027,denom=grid-1+trim
  const at=x=>denom?100*(x+trim/2)/denom:50
  const scale=100*grid/(1-trim)
- const url='../../art/'+file+'.webp'
+ const url='../../art/'+file+(/\.png$/.test(file)?'':'.webp')
  return '<span class="frame31 '+extra+'" role="img" aria-label="'+e(alt)+'"><span class="art31" style="background-image:url('+url+');--sz31:'+scale+'% '+scale+'%;--pos31:'+at(cell%grid)+'% '+at(Math.floor(cell/grid))+'%"></span></span>'
 }
 const title31=t=>tr31(t[1],t[2])
