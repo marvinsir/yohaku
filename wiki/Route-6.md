@@ -1,6 +1,6 @@
 # 田辺真帆　｜　紅燈還有兩分半
 
-[繁中逐步攻略](https://marvinsir.github.io/yohaku/guide/?v=98&lang=zh&route=6)　・　[結末までの道順](https://marvinsir.github.io/yohaku/guide/?v=98&lang=ja&route=6)　・　[Walkthrough](https://marvinsir.github.io/yohaku/guide/?v=98&lang=en&route=6)
+[繁中逐步攻略](https://marvinsir.github.io/yohaku/guide/?v=100&lang=zh&route=6)　・　[結末までの道順](https://marvinsir.github.io/yohaku/guide/?v=100&lang=ja&route=6)　・　[Walkthrough](https://marvinsir.github.io/yohaku/guide/?v=100&lang=en&route=6)
 
 [← Wiki](Home.md)　·　[全支線](Branches.md)
 
@@ -22,7 +22,7 @@
 | Did you check with the person washing up? | Let Kobayashi reduce the print. Ask who will frame it | After the noodles, shall we say hello to the dishwasher? |
 | She must have had a fright. | Let the trainee go. You measure the frame, Kobayashi prints | Your turn to eat first. Save me a sip of broth. |
 
-[第 16 章・背扣](../novel/zh/index.html?v=98&ch=16) · [第16章・留め金](../novel/ja/index.html?v=98&ch=16)
+[第 16 章・背扣](https://marvinsir.github.io/yohaku/novel/zh/?v=100&lab=6) · [第16章・留め金](https://marvinsir.github.io/yohaku/novel/ja/?v=100&lab=6)
 
 </details>
 

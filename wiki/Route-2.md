@@ -1,6 +1,6 @@
 # 岸本美緒　｜　開張照，天亮以前取
 
-[繁中逐步攻略](https://marvinsir.github.io/yohaku/guide/?v=94&lang=zh&route=2)　・　[結末までの道順](https://marvinsir.github.io/yohaku/guide/?v=94&lang=ja&route=2)　・　[Walkthrough](https://marvinsir.github.io/yohaku/guide/?v=94&lang=en&route=2)
+[繁中逐步攻略](https://marvinsir.github.io/yohaku/guide/?v=100&lang=zh&route=2)　・　[結末までの道順](https://marvinsir.github.io/yohaku/guide/?v=100&lang=ja&route=2)　・　[Walkthrough](https://marvinsir.github.io/yohaku/guide/?v=100&lang=en&route=2)
 
 [← Wiki](Home.md)　·　[全支線](Branches.md)
 
@@ -22,7 +22,7 @@
 | What did she write? | Draw the way to the window on a card. Ask Kobayashi to check the colour there | I made a map for an eight-step walk. |
 | The one that leaks? | Borrow Kobayashi’s pen. Ask her to name the shade on the back of the proof | What do you call the colour of those sleeves? |
 
-[第 22 章・寫得出來](../novel/zh/index.html?v=94&ch=22) · [第22章・書けるほう](../novel/ja/index.html?v=94&ch=22)
+[第 22 章・寫得出來](https://marvinsir.github.io/yohaku/novel/zh/?v=100&lab=2) · [第22章・書けるほう](https://marvinsir.github.io/yohaku/novel/ja/?v=100&lab=2)
 
 </details>
 

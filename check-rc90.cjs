@@ -1,4 +1,4 @@
-// RC91 · Local regression checks. Run with Node 20+ on the trusted checkout.
+// RC100 · Local regression checks. Run with Node 20+ on the trusted checkout.
 // No HTTP, disk writes, browser, external packages or user save data.
 const fs = require('node:fs'), path90 = require('node:path')
 const read90 = p => fs.readFileSync(path90.join(__dirname,p),'utf8')
@@ -84,7 +84,7 @@ const reader=(F,l,body)=>{let h=F['novel/'+l+'/index.html'];let src=[...h.matchA
 let fn=load('sim').replace("let src=H.split('<script>')[2].split('</script>')[0].replace(/\\nhome\\(\\)\\nopen48\\(\\)\\s*$/,'');",'let src=H;').replace("mode=0;","").replace("try{return eval", "let cancelAnimationFrame=noop,getSelection=()=>'',lock90={};window.scrollTo=noop;window.scrollY=0;let el90=()=>({...el(),matches:()=>false,getBoundingClientRect:()=>({top:0,bottom:40,height:40}),querySelector:()=>el90(),before:noop,after:noop,cloneNode:el90,parentElement:el(),textContent:'',appendChild:noop});document.querySelector=el90;document.getElementById=k=>els[k]??=el90();document.createElement=el90;document.documentElement.lang='"+l+"';document.getElementById('payload').textContent="+JSON.stringify(h.split('id=\"payload\" type=\"application/json\">')[1].split('</script>')[0])+";try{return eval")
  return eval(fn)(body,src)
 }
-const readTest="let total90=0,slips=0;for(let cut of [false,true])for(let plain of [false,true])for(let x=0;x<34;x++){\n st.cut=cut;st.plain38=plain\n for(let pos of [0,B[x].p.length-1]){go(x,pos);let txt=paper.innerHTML;if(plain&&txt.includes('class=\"last70\"'))throw Error('plain mode');if(!txt.includes('id=\"p'+pos+'\"')||txt.includes('undefined')||txt.includes('[object Object]'))throw Error([cut,plain,x,pos]);if(pos!==0&&[5,10,15,18,21,25,28].includes(x)){if(!txt.includes(\"slip85\")||!txt.includes(\"meet=\"))throw Error('missing slip'+x);slips++}total90++}\n}return [total90,slips,plates31.length]"
+const readTest="let total90=0,slips=0;for(let cut of [false,true])for(let plain of [false,true])for(let x=0;x<34;x++){\n st.cut=cut;st.plain38=plain\n for(let pos of [0,B[x].p.length-1]){go(x,pos);let txt=paper.innerHTML;if(plain&&txt.includes('class=\"last70\"'))throw Error('plain mode');if(!txt.includes('id=\"p'+pos+'\"')||txt.includes('undefined')||txt.includes('[object Object]'))throw Error([cut,plain,x,pos]);if(pos!==0&&[5,10,15,18,21,25,28].includes(x)){if(!txt.includes(\"slip85\")||!txt.includes(\"extra49 lab92\")||!txt.includes(\"meet=\"))throw Error('missing slip'+x);slips++}total90++}\n}return [total90,slips,plates31.length]"
 for(const lang of ['zh','ja']){
  const p='novel/'+lang+'/index.html', h=read90(p), f={[p]:h}
  check(reader(f,lang,"allowed36=true;st.bed37=true;reader.hidden=false;ctx=null;window.AudioContext=function(){throw Error('unavailable')};let attempts=0;toast=()=>attempts++;let unavailable=wake36();wake36();if(unavailable||!failed90||attempts!==1)return false\nctx={state:'suspended',resume:()=>({then:(_,bad)=>bad()})};wake36();if(starting90||!failed90)return false\nctx={state:'running'};if(!wake36()||failed90)return false\nst.level37=0;bedUpdate36();if(!document.getElementById('place82').textContent)return false\nreturn true"),'reader audio '+lang)
@@ -97,5 +97,7 @@ for(const lang of ['zh','ja']){
 }
 const edits99=execute("let n=0;for(mode=0;mode<3;mode++)for(i=0;i<7;i++)for(let a of [0,1])for(let step=2;step<7;step++){let q=s.phone[i]={p:Array(step).fill(0),shift46:a};if(canEdit99(i,q)!==(step<6)||canEdit99(i,{...q,closed:true})||canEdit99(i,{...q,skip:true}))throw Error('edit');n++}return n")
 check(edits99===210,'reply timing')
-text('Reply timing, lab paths',edits99,7*156)
-text('RC99 checks passed. Layout, audio output and device behavior need a real browser.')
+const filed100=execute("let n=0;for(mode=0;mode<3;mode++)for(i=0;i<7;i++)for(let a of [0,1]){let q={p:Array(15).fill(0),shift46:a};if(onFile100(i,q))throw Error('not taken');q.p[11]=3;let line=esc(w(order92(i,q)[3]));if(onFile100(i,q).includes(line))throw Error('not sent');q.p[14]=3;if(!onFile100(i,q).includes(line))throw Error('missing');n++}return n")
+check(filed100===42,'lab record')
+text('Reply timing, lab paths, filed exchanges',edits99,7*156,filed100)
+text('RC100 checks passed. Layout, audio output and device behavior need a real browser.')

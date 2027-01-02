@@ -1,6 +1,6 @@
 # 片桐律子　｜　中間的座位
 
-[繁中逐步攻略](https://marvinsir.github.io/yohaku/guide/?v=97&lang=zh&route=5)　・　[結末までの道順](https://marvinsir.github.io/yohaku/guide/?v=97&lang=ja&route=5)　・　[Walkthrough](https://marvinsir.github.io/yohaku/guide/?v=97&lang=en&route=5)
+[繁中逐步攻略](https://marvinsir.github.io/yohaku/guide/?v=100&lang=zh&route=5)　・　[結末までの道順](https://marvinsir.github.io/yohaku/guide/?v=100&lang=ja&route=5)　・　[Walkthrough](https://marvinsir.github.io/yohaku/guide/?v=100&lang=en&route=5)
 
 [← Wiki](Home.md)　·　[全支線](Branches.md)
 
@@ -22,7 +22,7 @@
 | Just don’t give away the ending. | Mark the break. Read in from both ends with Kobayashi | Page 116. Let’s pause at the question mark. |
 | I’m here if you want to complain afterward. | Ask him not to spoil the ending. Match the last two pages first | Do I get two guesses at that question mark? |
 
-[第 19 章・四十七分零七秒](../novel/zh/index.html?v=97&ch=19) · [第19章・四十七分七秒](../novel/ja/index.html?v=97&ch=19)
+[第 19 章・四十七分零七秒](https://marvinsir.github.io/yohaku/novel/zh/?v=100&lab=5) · [第19章・四十七分七秒](https://marvinsir.github.io/yohaku/novel/ja/?v=100&lab=5)
 
 </details>
 

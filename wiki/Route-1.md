@@ -1,6 +1,6 @@
 # 水野なつ　｜　裁到第九張
 
-[繁中逐步攻略](https://marvinsir.github.io/yohaku/guide/?v=93&lang=zh&route=1)　・　[結末までの道順](https://marvinsir.github.io/yohaku/guide/?v=93&lang=ja&route=1)　・　[Walkthrough](https://marvinsir.github.io/yohaku/guide/?v=93&lang=en&route=1)
+[繁中逐步攻略](https://marvinsir.github.io/yohaku/guide/?v=100&lang=zh&route=1)　・　[結末までの道順](https://marvinsir.github.io/yohaku/guide/?v=100&lang=ja&route=1)　・　[Walkthrough](https://marvinsir.github.io/yohaku/guide/?v=100&lang=en&route=1)
 
 [← Wiki](Home.md)　·　[全支線](Branches.md)
 
@@ -22,7 +22,7 @@
 | Names underneath? | Mark the lily in yellow on the back for Kobayashi to burn in | Yellow dot under the pot too. Coming to collect it? |
 | Did you lie down too? | Ask Kobayashi for two proofs and let the trainee choose one for the bride | Boss, I let the trainee pick yesterday. |
 
-[第 29 章・黃漆](../novel/zh/index.html?v=93&ch=29) · [第29章・黄色いペンキ](../novel/ja/index.html?v=93&ch=29)
+[第 29 章・黃漆](https://marvinsir.github.io/yohaku/novel/zh/?v=100&lab=1) · [第29章・黄色いペンキ](https://marvinsir.github.io/yohaku/novel/ja/?v=100&lab=1)
 
 </details>
 

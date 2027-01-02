@@ -1,8 +1,10 @@
 # 134　｜　支線速查 ・ 寄り道ガイド
 
-[← Wiki](Home.md)　・　[攻略・遊び方・Walkthrough](https://marvinsir.github.io/yohaku/guide/?v=91)　｜　[互動長篇《九點以前》](https://marvinsir.github.io/yohaku/novel/zh/)　｜　[長編小説『九時になる前に』](https://marvinsir.github.io/yohaku/novel/ja/)
+[← Wiki](Home.md)　・　[攻略・遊び方・Walkthrough](https://marvinsir.github.io/yohaku/guide/?v=100)　｜　[互動長篇《九點以前》](https://marvinsir.github.io/yohaku/novel/zh/)　｜　[長編小説『九時になる前に』](https://marvinsir.github.io/yohaku/novel/ja/)
 
 **＋**　[千景線另藏一篇番外。開啟提示已折疊。 ・ 千景の隠し番外編（ヒントは折り畳み） ・ Hidden story hints](Route-0.md)
+
+十日篇第 2–4 天的工作回覆會改變第 9 天 16:12 的選項。七人各兩種，請在人物攻略展開「16:12」。二〜四日目の返事で写真店の選択肢が変わります。詳しくは各人物の「16:12」へ。For day 9 choices, open the 16:12 section in each route guide.
 
 想看約會就別跳過十日篇。點 LINE 的「現在赴約」或「改天再約」。保留的邀約這一輪仍可再開。「這次婉拒」會先詢問，確認後這一輪便不再出現。
 

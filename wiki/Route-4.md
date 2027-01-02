@@ -1,6 +1,6 @@
 # 宮原すみれ　｜　請從右邊看我
 
-[繁中逐步攻略](https://marvinsir.github.io/yohaku/guide/?v=96&lang=zh&route=4)　・　[結末までの道順](https://marvinsir.github.io/yohaku/guide/?v=96&lang=ja&route=4)　・　[Walkthrough](https://marvinsir.github.io/yohaku/guide/?v=96&lang=en&route=4)
+[繁中逐步攻略](https://marvinsir.github.io/yohaku/guide/?v=100&lang=zh&route=4)　・　[結末までの道順](https://marvinsir.github.io/yohaku/guide/?v=100&lang=ja&route=4)　・　[Walkthrough](https://marvinsir.github.io/yohaku/guide/?v=100&lang=en&route=4)
 
 [← Wiki](Home.md)　·　[全支線](Branches.md)
 
@@ -22,7 +22,7 @@
 | Want to time a practice call with me? | Let Kobayashi find the dust. Time one more portrait | I breathed out with you at nine seconds. |
 | When’s a good time for me to call? | Have Kobayashi stop the fan and track the stray hair | I heard your trolley in those nine seconds. |
 
-[第 11 章・靜音](../novel/zh/index.html?v=96&ch=11) · [第11章・消音](../novel/ja/index.html?v=96&ch=11)
+[第 11 章・靜音](https://marvinsir.github.io/yohaku/novel/zh/?v=100&lab=4) · [第11章・消音](https://marvinsir.github.io/yohaku/novel/ja/?v=100&lab=4)
 
 </details>
 

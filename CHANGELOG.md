@@ -1,5 +1,21 @@
 # 夜明けの余白　更新履歴
 
+## 1.0 RC100　十六時十二分
+
+第九天，下午四點十二分。來拿球隊合照的孩子數到十二，停了。替補的三個也付了錢。你想起沙紀和紗織下班前，一支紅筆、一支藍筆，怎麼把小票對完。這回讓孩子也拿一支吧。
+
+九日目、午後四時十二分。集合写真を取りに来た子が、十二枚まで数えて手を止めた。控えの三人もお金を払ったのに。沙紀と紗織が店を上がる前、赤と青のペンで伝票を照らし合わせていたっけ。一本、この子に渡してみようか。
+
+Day nine, 4:12 p.m. The boy picking up the team photos stops counting at twelve. The three substitutes paid too. You remember how Saki and Saori checked their slips before clocking out. One red pen, one blue. Maybe the boy could use one.
+
+[七人與沖印店 ・ 七人と写真店 ・ RC100](https://github.com/marvinsir/yohaku/blob/main/RC100.md)　·　[沙紀攻略 ・ 沙紀のヒント ・ Saki](https://marvinsir.github.io/yohaku/guide/?v=100&lang=zh&route=3)　·　[〈十五張〉](https://marvinsir.github.io/yohaku/novel/zh/?v=100&lab=3)　·　[「十五枚」](https://marvinsir.github.io/yohaku/novel/ja/?v=100&lab=3)
+
+- 七條十日篇各有兩種沖印店做法與後續回覆。第 2–4 天可改答，回看「工作間隙」可讀相關短篇。
+- 七人それぞれに、写真店での二通りの選択と十日目の返事を追加。「焼き増し」七編をウェブ版と電子書籍に収録。
+- Fourteen ways to handle the print job lead to fourteen new exchanges. All seven stories are available in both web and EPUB editions.
+
+[RC92–100 逐版紀錄](RC92-100.md) · [測試](TESTING.md)
+
 ## 1.0 RC91　今夜、何食べる？
 
 - 「獎金發了。今晚陪我去新宿吃燒肉好不好？」七個人的邀約先說想做的事。相簿可以按去處挑信，到了現場再打開「聽聽看看 · 背景」。沙紀約你去吃檸檬牛舌和壽司，真帆請你聽聽銀座兩間酒吧的不同。

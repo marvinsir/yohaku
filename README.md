@@ -1,28 +1,28 @@
 # 夜明けの余白　｜　Yohaku
 
-**[線上遊玩 ・ ブラウザで遊ぶ ・ Play](https://marvinsir.github.io/yohaku/?v=91)**　｜　[人物介紹書 ・ 七人の横顔](https://marvinsir.github.io/yohaku/people/)　｜　[攻略手冊・遊び方](wiki/Home.md)　｜　[下載離線版 ・ オフライン版 ・ Offline ZIP](https://github.com/marvinsir/yohaku/archive/refs/heads/main.zip)
+**[線上遊玩 ・ ブラウザで遊ぶ ・ Play](https://marvinsir.github.io/yohaku/?v=100)**　｜　[人物介紹書 ・ 七人の横顔](https://marvinsir.github.io/yohaku/people/)　｜　[攻略手冊・遊び方](wiki/Home.md)　｜　[下載離線版 ・ オフライン版 ・ Offline ZIP](https://github.com/marvinsir/yohaku/archive/refs/heads/main.zip)
 
 [繁體中文](#zh-hant)　｜　[日本語](#ja)　｜　[English](#en)　｜　[小說・小説・Stories](#seven-rolls)
 
-**1.0 RC91「今夜、何食べる？」**　｜　[更新履歷 ・ 更新履歴 ・ Release notes](CHANGELOG.md)
+**1.0 RC100「十六時十二分」**　｜　[更新履歷 ・ 更新履歴 ・ Release notes](CHANGELOG.md)
 
 <!-- release-summary -->
-「獎金發了。今晚陪我去新宿吃燒肉好不好？」七個人的邀約先說想做的事。相簿可以按去處挑信，到了現場再打開「聽聽看看 · 背景」。沙紀約你去吃檸檬牛舌和壽司，真帆請你聽聽銀座兩間酒吧的不同。
+第九天，下午四點十二分。來拿球隊合照的孩子數到十二，停了。替補的三個也付了錢。你想起沙紀和紗織下班前，一支紅筆、一支藍筆，怎麼把小票對完。這回讓孩子也拿一支吧。
 
-「ボーナス出たよ。今夜、新宿で焼肉どう？」便りに誘った訳がひとこと。アルバムでは行き先から選べます。着いたら「あたりの様子・背景」を開いてみてください。沙紀とタン塩やお鮨を食べに。真帆とは銀座の二軒の音を聴き比べに。
+九日目、午後四時十二分。集合写真を取りに来た子が、十二枚まで数えて手を止めた。控えの三人もお金を払ったのに。沙紀と紗織が店を上がる前、赤と青のペンで伝票を照らし合わせていたっけ。一本、この子に渡してみようか。
 
-“My bonus came through. Yakiniku in Shinjuku tonight?” Her note tells you why she’s asking. Choose by place in Days Off, then open Look & listen · Setting. Join Saki for beef tongue with lemon or sushi, and Maho to hear the difference between two Ginza bars.
+Day nine, 4:12 p.m. The boy picking up the team photos stops counting at twelve. The three substitutes paid too. You remember how Saki and Saori checked their slips before clocking out. One red pen, one blue. Maybe the boy could use one.
 
-[RC91 更新與考證 ・ 更新と参考資料 ・ Notes](https://github.com/marvinsir/yohaku/blob/main/RC91.md)　·　[沙紀的邀約 ・ 沙紀の便り ・ Saki](https://marvinsir.github.io/yohaku/guide/?v=91&lang=zh&route=3)
+[七人與沖印店 ・ 七人と写真店 ・ RC100](https://github.com/marvinsir/yohaku/blob/main/RC100.md)　·　[沙紀攻略 ・ 沙紀のヒント ・ Saki](https://marvinsir.github.io/yohaku/guide/?v=100&lang=zh&route=3)　·　[〈十五張〉](https://marvinsir.github.io/yohaku/novel/zh/?v=100&lab=3)　·　[「十五枚」](https://marvinsir.github.io/yohaku/novel/ja/?v=100&lab=3)
 <!-- /release-summary -->
 
-**長篇小說插圖版 ・ 長編小説 挿絵版**　[繁中 EPUB](https://marvinsir.github.io/yohaku/book/Yohaku-RC90-ZH.epub)　·　[日本語 EPUB](https://marvinsir.github.io/yohaku/book/Yohaku-RC90-JA.epub)　·　[互動版 ・ ウェブ版](https://marvinsir.github.io/yohaku/novel/?v=90)
+**長篇小說插圖版 ・ 長編小説 挿絵版**　[繁中 EPUB](https://marvinsir.github.io/yohaku/book/Yohaku-RC100-ZH.epub)　·　[日本語 EPUB](https://marvinsir.github.io/yohaku/book/Yohaku-RC100-JA.epub)　·　[互動版 ・ ウェブ版](https://marvinsir.github.io/yohaku/novel/?v=100)
 
-《九點以前》全 34 章與七則「沖印店手記」，另附兩幅章中插圖。『九時になる前に』全三十四章と「写真屋の手帳」七編、挿絵二点。相簿、選讀段落與聲音請用互動版。アルバム、選択式の掌編、音はウェブ版で楽しめます。
+《九點以前》全 34 章、七則「沖印店手記」、七篇「加洗」和兩幅章中插圖。『九時になる前に』全三十四章と「写真屋の手帳」七編、「焼き増し」七編、挿絵二点。相簿、選讀段落與聲音請用互動版。アルバム、選択式の掌編、音はウェブ版で楽しめます。
 
-[RC90 製作報告 ・ 制作レポート ・ Report](https://github.com/marvinsir/yohaku/blob/main/RC90.md)　·　[20 次更新紀錄 ・ 制作ノート ・ Iterations](https://github.com/marvinsir/yohaku/blob/main/RC71-90.md)　·　[三語攻略 ・ 攻略ガイド ・ Walkthrough](https://marvinsir.github.io/yohaku/guide/?v=91)
+[RC100 製作報告 ・ 制作レポート ・ Report](https://github.com/marvinsir/yohaku/blob/main/RC100.md)　·　[九版複核 ・ 制作ノート ・ Iterations](https://github.com/marvinsir/yohaku/blob/main/RC92-100.md)　·　[三語攻略 ・ 攻略ガイド ・ Walkthrough](https://marvinsir.github.io/yohaku/guide/?v=100)
 
-[<img src="https://marvinsir.github.io/yohaku/art/yohaku-title.png" alt="夜明けの余白　新宿のカウンター" width="640">](https://marvinsir.github.io/yohaku/?v=91)
+[<img src="https://marvinsir.github.io/yohaku/art/yohaku-title.png" alt="夜明けの余白　新宿のカウンター" width="640">](https://marvinsir.github.io/yohaku/?v=100)
 
 **另一卷底片　／　もう一本のフィルム　／　Another roll**
 
@@ -32,30 +32,30 @@
 
 Open Another roll from the album or journal after finishing two connected routes with contact intact. Either order works. Turn each frame over to keep its follow-up. Revisiting a choice leaves all 42 original endings intact.
 
-[遊戲攻略・Hints](https://marvinsir.github.io/yohaku/guide/?v=91)　·　[繁中小說](https://marvinsir.github.io/yohaku/novel/zh/?v=90)　·　[日本語小説](https://marvinsir.github.io/yohaku/novel/ja/?v=90)　·　[圖標尺寸對照・Icons](https://marvinsir.github.io/yohaku/icons.html?v=90)
+[遊戲攻略・Hints](https://marvinsir.github.io/yohaku/guide/?v=100)　·　[繁中小說](https://marvinsir.github.io/yohaku/novel/zh/?v=100)　·　[日本語小説](https://marvinsir.github.io/yohaku/novel/ja/?v=100)　·　[圖標尺寸對照・Icons](https://marvinsir.github.io/yohaku/icons.html?v=100)
 
 章末掌篇「另一卷底片」在第 14、18、20、21、25、28、32、33、34 章。中日互動版各九篇，各自獨立閱讀。章末の掌編はゲームのセーブデータがなくても開けます。
 
 **設定　／　設定　／　Settings**　畫面選「原色」或「雙色」。音樂鑑賞與環境音試聽也在這裡。色調、音楽鑑賞、試聴は設定へ。The quick mute switch stays on the top bar.
 
-[第 31 章　三毫米](https://marvinsir.github.io/yohaku/novel/zh/?v=90&ch=31)　·　[第31章　三ミリ](https://marvinsir.github.io/yohaku/novel/ja/?v=90&ch=31)　·　[攻略・Hints](https://marvinsir.github.io/yohaku/guide/?v=91)
+[第 31 章　三毫米](https://marvinsir.github.io/yohaku/novel/zh/?v=100&ch=31)　·　[第31章　三ミリ](https://marvinsir.github.io/yohaku/novel/ja/?v=100&ch=31)　·　[攻略・Hints](https://marvinsir.github.io/yohaku/guide/?v=100)
 
 中日版小說的七人資料頁各有一篇選讀的「兩張房卡」。它們是遊戲戀人線的另一種可能，並不改寫本篇年表。選擇完全隱藏後，入口也會收起。各人物のページで「カードキーは二枚」を読めます。本編とは別の、もしもの一夜です。
 
-[RC43–91 驗收紀錄・テスト記録・Regression checks](TESTING.md)
+[RC43–100 驗收紀錄・テスト記録・Regression checks](TESTING.md)
 
 ### 九點以前　／　九時になる前に
 
 **下班以後　／　仕事のあとで**　七人與小優的八篇掌篇，在人物頁及第 2、8、13、17、20、24、27、30 章末。點開閱讀不會改變原來的選擇。各章末の掌編は、物語の選択とは別に読めます。Eight optional pieces are included in both editions.
 
-[繁體中文・第 5 章](https://marvinsir.github.io/yohaku/novel/zh/?v=90&ch=5)　｜　[日本語・第五章](https://marvinsir.github.io/yohaku/novel/ja/?v=90&ch=5)　｜　[攻略から選ぶ・依人物選讀](https://marvinsir.github.io/yohaku/guide/?v=91)
+[繁體中文・第 5 章](https://marvinsir.github.io/yohaku/novel/zh/?v=100&ch=5)　｜　[日本語・第五章](https://marvinsir.github.io/yohaku/novel/ja/?v=100&ch=5)　｜　[攻略から選ぶ・依人物選讀](https://marvinsir.github.io/yohaku/guide/?v=100)
 
 - 從沖印店的「我」回望這些年。點七人的章首肖像看她換個表情，點右上角放大。回顧相簿會留下讀過的 34 幅章首圖和 24 幅章中插圖。翻到背面，能讀當時的那句話。
 - 七段「兩個人的夜晚」預設收起，跳過也能完整閱讀。私密插圖不收進相簿。Aa 可選純文字，分開調整音效與環境聲。中日文各自記住進度，遊戲存檔維持獨立。
 - 七人の扉絵に触れると表情が変わります。思い出のアルバムには扉絵34点と挿絵24点。裏返せば、その場面の一節を読み返せます。「ふたりの夜」は、開いたときだけ挿絵と文章が現れます。アルバムには残りません。Aa で本文のみの表示や音量の調整ができます。
 - Tap a portrait or turn over a print. The two editions track reading progress separately. All seven private vignettes are optional and stay out of the album. Game saves and endings are independent. For offline reading, extract the full repository and keep the folders together.
 
-[攻略・遊び方・Walkthrough](https://marvinsir.github.io/yohaku/guide/?v=91)　｜　[互動長篇《九點以前》](https://marvinsir.github.io/yohaku/novel/zh/?v=90)　｜　[長編小説『九時になる前に』](https://marvinsir.github.io/yohaku/novel/ja/?v=90)
+[攻略・遊び方・Walkthrough](https://marvinsir.github.io/yohaku/guide/?v=100)　｜　[互動長篇《九點以前》](https://marvinsir.github.io/yohaku/novel/zh/?v=100)　｜　[長編小説『九時になる前に』](https://marvinsir.github.io/yohaku/novel/ja/?v=100)
 
 **聽聽看看**　送去黃金街的那袋照片，收件人只寫了「星期三」。初次走到一個地方，先讀一段沖印店的往事。再來時，街圖上的紅點會告訴你哪裡有新動靜。
 
@@ -95,7 +95,7 @@ https://github.com/user-attachments/assets/1603d666-91f9-4dcb-9da4-975e4f709a30
 
 ---
 
-[![夜明けの余白　七人群像](press/Yohaku-Ensemble.png)](https://marvinsir.github.io/yohaku/?v=91)
+[![夜明けの余白　七人群像](press/Yohaku-Ensemble.png)](https://marvinsir.github.io/yohaku/?v=100)
 
 <a name="zh-hant"></a>
 

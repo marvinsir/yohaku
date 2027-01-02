@@ -147,11 +147,11 @@ for(let lang of ['zh','ja']){
  const saved=JSON.stringify([st.sel,st.marks])
  for(let cut of [true,false]){
  st.cut=cut;go(h,B[h].p.length-1)
- let d=paper.querySelector('.extra49');if(!d||d.open)throw Error('scene '+h)
+ let d=paper.querySelector('[data-piece49]');if(!d||d.open)throw Error('scene '+h)
  d.querySelector('summary').click()
  if(!d.open||!d.innerText.includes(pieces49[i][1])||c!==h||document.documentElement.scrollWidth>innerWidth+1)throw Error('wrong chapter '+h)
  d.querySelector('button').click();if(d.open)throw Error('close')
- profile(i);let x=modal.querySelector('.extra49');x.querySelector('summary').click()
+ profile(i);let x=modal.querySelector('[data-piece49]');x.querySelector('summary').click()
  if(!x.innerText.includes(pieces49[i].at(-1)))throw Error('profile');dismiss();total+=2
  }
  if(saved!==JSON.stringify([st.sel,st.marks]))throw Error('changed progress')
@@ -642,7 +642,7 @@ cases['69']=async()=>run(async({p,e,click})=>{console.log(await e(()=>{const ok=
 }))})
 
 cases['70']=async()=>run(async({p,e,click})=>{console.log(await e(()=>{const ok=(v,t)=>{if(!v)throw Error(t)};mode=0;{let count70=0,d=document.getElementById('modal10')
-for(mode=0;mode<3;mode++)for(let direction of [1,-1]){
+for(const language of [0,1,2])for(let direction of [1,-1]){mode=language;
  s.seen=R.map(()=>['E1']);s.lastEnd17={};delete s.ask69;delete s.roll61;delete s.print70
  let old=JSON.stringify([s.seen,s.slot10,s.fin,s.letters])
  for(let i=0;i<7;i++){
@@ -859,6 +859,62 @@ cases['labUI']=async()=>run(async ({p,e})=>{
  assert.equal(stats,42)
  console.log('Touch layout · lab, history, undo, missed appointments',stats)
 })
+
+cases['100']=async()=>run(async({p,e})=>{
+ const base=p.url()
+ const links=await e(()=>{
+  let visits=[]
+  for(mode=0;mode<3;mode++)for(i=0;i<7;i++)for(let a of [0,1]){
+   const q=s.phone[i]={p:Array(15).fill(0),shift46:a,base:['start'],t:'invite'}
+   if(onFile100(i,q))throw Error('ordinary path')
+   q.p[11]=3
+   const [act,hand,sent,reply]=order92(i,q).map(w)
+   if(onFile100(i,q).includes(esc(reply)))throw Error('did not send')
+   q.p[14]=3;showWork46(true)
+   const dlg=document.getElementById('modal10'),ln=dlg.querySelector('details.lab100')
+   ln.querySelector('summary').click()
+   if(!ln.open||![act,hand,sent,reply].every(x=>ln.textContent.includes(x)))throw Error('file '+i)
+   visits.push(ln.querySelector('a').href);dlg.close()
+   q.closed=true;path=['start',q.t]
+   if(!keepsake().includes(esc(reply)))throw Error('back of photo')
+   q.skip=true
+   if(onFile100(i,q)||keepsake())throw Error('skipped')
+  }
+  return [...new Set(visits)]
+ })
+ assert.equal(links.length,21)
+ const labels=await e(()=>Object.values(lab92).map((rows,k)=>rows.map((a,j)=>[shift46[k][j+3],a[0],a[2]])))
+ await p.goto(new URL('guide/index.html',base).href)
+ assert.deepEqual(await e(()=>Object.values(labGuide92)),labels)
+ for(let m=0;m<3;m++)for(let k=0;k<7;k++){
+  await p.goto(links[m*7+k])
+  if(m===2){
+   assert.ok(await e(v=>['ja30','zh30'].every(id=>new URL(document.getElementById(id).href).searchParams.get('lab')===String(v)),k))
+   continue
+  }
+  const value=await e(k=>{
+   const id=[5,6,4,0,1,3,2][k],ch=[26,29,22,6,11,19,16][k]-1
+   const card=modal.querySelector('[data-lab="'+k+'"]'),before=JSON.stringify(st)
+   if(!modal.open||!card||!prints92[id].every(x=>card.textContent.includes(x)))throw Error('story '+k)
+   if(modal.scrollWidth>modal.clientWidth+1)throw Error('overflow '+k)
+   const addr=new URL(card.querySelector('a').href)
+   if(addr.searchParams.get('lab')!==String(k))throw Error('swap')
+   list100()
+   if(JSON.stringify(st)!==before||modal.querySelectorAll('.choice').length!==7)throw Error('bookmark')
+   profile(id)
+   if(!modal.querySelector('details.lab92')?.textContent.includes(prints92[id][0]))throw Error('portrait')
+   dismiss()
+   for(const cut of [false,true]){
+    st.cut=cut;go(ch,B[ch].p.length-1)
+    const leaf=paper.querySelector('.lab92')
+    if(!leaf||leaf.open||!prints92[id].every(x=>leaf.textContent.includes(x)))throw Error('chapter '+ch)
+   }
+   return true
+  },k)
+  assert.ok(value)
+ }
+ console.log('Lab links, translations and reader cards',links.length)
+},360,740)
 
 ;(async()=>{
  const args=process.argv.slice(2)

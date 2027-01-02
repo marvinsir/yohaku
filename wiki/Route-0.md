@@ -1,6 +1,6 @@
 # 榎本千景　｜　左邊留白
 
-[繁中逐步攻略](https://marvinsir.github.io/yohaku/guide/?v=92&lang=zh&route=0)　・　[結末までの道順](https://marvinsir.github.io/yohaku/guide/?v=92&lang=ja&route=0)　・　[Walkthrough](https://marvinsir.github.io/yohaku/guide/?v=92&lang=en&route=0)
+[繁中逐步攻略](https://marvinsir.github.io/yohaku/guide/?v=100&lang=zh&route=0)　・　[結末までの道順](https://marvinsir.github.io/yohaku/guide/?v=100&lang=ja&route=0)　・　[Walkthrough](https://marvinsir.github.io/yohaku/guide/?v=100&lang=en&route=0)
 
 [← Wiki](Home.md)　·　[全支線](Branches.md)
 
@@ -22,7 +22,7 @@
 | Who got the drink in the end? | Split the job and save half the noodles for Kobayashi | I gave Kobayashi two extra slices of pork yesterday. |
 | What did you put in the shift book? | Sketch the doorway in the shift book for Kobayashi | I’m in the shift book now. |
 
-[第 26 章・筷子套](../novel/zh/index.html?v=92&ch=26) · [第26章・箸袋](../novel/ja/index.html?v=92&ch=26)
+[第 26 章・筷子套](https://marvinsir.github.io/yohaku/novel/zh/?v=100&lab=0) · [第26章・箸袋](https://marvinsir.github.io/yohaku/novel/ja/?v=100&lab=0)
 
 </details>
 

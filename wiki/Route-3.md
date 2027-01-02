@@ -1,6 +1,6 @@
 # 藤井沙紀　｜　請把腳往裡收一點
 
-[繁中逐步攻略](https://marvinsir.github.io/yohaku/guide/?v=95&lang=zh&route=3)　・　[結末までの道順](https://marvinsir.github.io/yohaku/guide/?v=95&lang=ja&route=3)　・　[Walkthrough](https://marvinsir.github.io/yohaku/guide/?v=95&lang=en&route=3)
+[繁中逐步攻略](https://marvinsir.github.io/yohaku/guide/?v=100&lang=zh&route=3)　・　[結末までの道順](https://marvinsir.github.io/yohaku/guide/?v=100&lang=ja&route=3)　・　[Walkthrough](https://marvinsir.github.io/yohaku/guide/?v=100&lang=en&route=3)
 
 [← Wiki](Home.md)　·　[全支線](Branches.md)
 
@@ -22,7 +22,7 @@
 | What was in that glass? | Pin the payment and pickup lists under two teacups. Count with the boy | If my folks come to watch me bowl, where will you sit? |
 | Could you still read it? | Hand out two pens. Red for the boy to tick names, blue for Kobayashi to count prints | That box on the score sheet. Shall I sign in red or blue? |
 
-[第 6 章・十五張](../novel/zh/index.html?v=95&ch=6) · [第6章・十五枚](../novel/ja/index.html?v=95&ch=6)
+[第 6 章・十五張](https://marvinsir.github.io/yohaku/novel/zh/?v=100&lab=3) · [第6章・十五枚](https://marvinsir.github.io/yohaku/novel/ja/?v=100&lab=3)
 
 </details>
 
