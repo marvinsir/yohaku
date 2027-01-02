@@ -673,6 +673,9 @@ cases['73']=async()=>run(async({p,e,click})=>{console.log(await e(()=>{const ok=
 cases['74']=async()=>run(async({p,e,click})=>{console.log(await e(()=>{const ok=(v,t)=>{if(!v)throw Error(t)};mode=0;let a=walk15,n=0;a.started=true;for(mode=0;mode<3;mode++){a.contacts={0:{order42:1}};ok(!list74(),'single');for(let k=1;k<7;k++)a.contacts[k]={order42:k+1};ok(pending74()[0]===6&&list74().includes('meet74(0)'),'sort');for(let k of pending74()){meet74(k);ok(a.stage==='site'&&a.p===returnSpots15[k][0]&&a.band===returnSpots15[k][1]&&next15(a.p,a.band)[0]===k&&!a.contacts[k].entered,'meet');a.contacts[k].entered=true;n++}ok(!list74(),'clear')}return n
 }))})
 
+cases['75']=async()=>run(async({p,e,click})=>{console.log(await e(()=>{const ok=(v,t)=>{if(!v)throw Error(t)};mode=0;let n=0,a=walk15;for(let p=0;p<8;p++)for(let band=0;band<4;band++){let t={p,band,id:7,x:.2,y:.5,lens:1};Object.assign(a,t,{shots:[t,{...t,roof:true},{...t,band:(band+1)%4},{...t,ring:true}]});let j=JSON.stringify(a);ok(prints75().length===1&&previous75().includes('50 mm')&&JSON.stringify(a)===j,'frames');ok(matching42(a)===t,'dupe');n++}return n
+}))})
+
 ;(async()=>{
  const args=process.argv.slice(2)
  const selected=args.length?args:Object.keys(cases)

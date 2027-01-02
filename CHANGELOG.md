@@ -1,5 +1,11 @@
 # 夜明けの余白　更新履歴
 
+## 1.0 RC75　同じ路地
+
+- 到過的街角會先亮出同時段的舊照片。能在原地翻看，再決定是否拍新的一張，人物相遇不受影響。
+- 同じ通り、同じ時間の写真をその場で見返せます。カメラを出さなくても出会いは続きます。
+- Look at earlier prints on the spot before taking another. Encounters remain independent of the shutter.
+
 ## 1.0 RC74　待ち合わせ
 
 - 有兩個以上未赴的約定時，街圖可一次查看全部。依新舊排列，選定後到約好的地點，不自動替你回話。
