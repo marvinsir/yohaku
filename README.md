@@ -4,17 +4,17 @@
 
 [繁體中文](#zh-hant)　｜　[日本語](#ja)　｜　[English](#en)　｜　[小說・小説・Stories](#seven-rolls)
 
-**遊戲 1.0 RC30　／　互動小說 RC31「三十四の窓」**　｜　[更新履歷 ・ 更新履歴 ・ Release notes](CHANGELOG.md)
+**遊戲 1.0 RC30　／　互動小說 RC32「目が合ったら」**　｜　[更新履歷 ・ 更新履歴 ・ Release notes](CHANGELOG.md)
 
 <!-- release-summary -->
-中日互動小說 34 章各有一幅章首圖。分鏡翻頁只在章首出圖，點圖能看大圖。
+七人的肖像都能點按。表情依各自的動作變化，附中日雙語圖說，保留靜態閱讀。
 
-日中の長編全34章に扉絵を選びました。ページめくりでは章の最初だけに表示。タップで拡大できます。
+七人の肖像に触れると表情が変わります。動きを抑える設定にも対応しました。
 
-Distinct opening plates for all 34 chapters in both editions. Tap to enlarge. Page mode shows the plate only once per chapter.
+Touch each of the seven portraits to change her expression. Reduced motion is supported.
 <!-- /release-summary -->
 
-[攻略・遊び方・Walkthrough](https://marvinsir.github.io/yohaku/guide/?v=30)　｜　[互動長篇《九點以前》](https://marvinsir.github.io/yohaku/novel/zh/?v=31)　｜　[長編小説『九時になる前に』](https://marvinsir.github.io/yohaku/novel/ja/?v=31)
+[攻略・遊び方・Walkthrough](https://marvinsir.github.io/yohaku/guide/?v=30)　｜　[互動長篇《九點以前》](https://marvinsir.github.io/yohaku/novel/zh/?v=32)　｜　[長編小説『九時になる前に』](https://marvinsir.github.io/yohaku/novel/ja/?v=32)
 
 **聽聽看看**　送去黃金街的那袋照片，收件人只寫了「星期三」。初次走到一個地方，先讀一段沖印店的往事。再來時，街圖上的紅點會告訴你哪裡有新動靜。
 

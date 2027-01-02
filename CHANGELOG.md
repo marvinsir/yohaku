@@ -1,5 +1,11 @@
 # 夜明けの余白　更新履歴
 
+## 1.0 RC32　目が合ったら
+
+- 七人的肖像都能點按。表情依各自的動作變化，附中日雙語圖說，保留靜態閱讀。
+- 七人の肖像に触れると表情が変わります。動きを抑える設定にも対応しました。
+- Touch each of the seven portraits to change her expression. Reduced motion is supported.
+
 ## 1.0 RC31　三十四の窓
 
 - 中日互動小說 34 章各有一幅章首圖。分鏡翻頁只在章首出圖，點圖能看大圖。
