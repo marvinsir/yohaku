@@ -1,29 +1,31 @@
 # 夜明けの余白　｜　Yohaku
 
-**[線上遊玩 ・ ブラウザで遊ぶ ・ Play](https://marvinsir.github.io/yohaku/?v=48)**　｜　[人物介紹書 ・ 七人の横顔](https://marvinsir.github.io/yohaku/people/)　｜　[攻略手冊・遊び方](wiki/Home.md)　｜　[下載離線版 ・ オフライン版 ・ Offline ZIP](https://github.com/marvinsir/yohaku/archive/refs/heads/main.zip)
+**[線上遊玩 ・ ブラウザで遊ぶ ・ Play](https://marvinsir.github.io/yohaku/?v=49)**　｜　[人物介紹書 ・ 七人の横顔](https://marvinsir.github.io/yohaku/people/)　｜　[攻略手冊・遊び方](wiki/Home.md)　｜　[下載離線版 ・ オフライン版 ・ Offline ZIP](https://github.com/marvinsir/yohaku/archive/refs/heads/main.zip)
 
 [繁體中文](#zh-hant)　｜　[日本語](#ja)　｜　[English](#en)　｜　[小說・小説・Stories](#seven-rolls)
 
-**1.0 RC48「彼女のページから」**　｜　[更新履歷 ・ 更新履歴 ・ Release notes](CHANGELOG.md)
+**1.0 RC49「閉店後の八編」**　｜　[更新履歷 ・ 更新履歴 ・ Release notes](CHANGELOG.md)
 
 <!-- release-summary -->
-攻略的人物頁能帶你回遊戲。先看這次會從哪裡接起，再按下入場。已有進度優先續讀，初遇提示和工作解說可以分開展開。
+繁中與日文互動小說各添八篇第一人稱掌篇。從人物頁或章末選讀，小優的番外在第三十章末。原有書籤、段落及八次選擇保留。
 
-攻略の人物メモから本編へ。再開地点を確かめてから進めます。進行中の物語を優先し、出会いのヒントと仕事の解説は別々に開けます。
+繁体字版・日本語版の長編に、七人と優ちゃんを描いた掌編を八本追加。人物紹介と章末から読めます。優ちゃんの一編は第三十章末に。しおりや選択はそのままです。
 
-Each guide entry links back to the game with a preview of where you’ll start. Existing stories take priority. Hints and work notes open separately.
+Eight optional first-person pieces in both novel editions, including Yū at the end of chapter 30. Open from character profiles or chapter ends. Existing choices and paragraph bookmarks are unchanged.
 <!-- /release-summary -->
 
 ### 九點以前　／　九時になる前に
 
-[繁體中文・第 5 章](https://marvinsir.github.io/yohaku/novel/zh/?v=40&ch=5)　｜　[日本語・第五章](https://marvinsir.github.io/yohaku/novel/ja/?v=40&ch=5)　｜　[攻略から選ぶ・依人物選讀](https://marvinsir.github.io/yohaku/guide/?v=48)
+**下班以後　／　仕事のあとで**　七人與小優的八篇掌篇，在人物頁及第 2、8、13、17、20、24、27、30 章末。點開閱讀不會改變原來的選擇。各章末の掌編は、物語の選択とは別に読めます。Eight optional pieces are included in both editions.
+
+[繁體中文・第 5 章](https://marvinsir.github.io/yohaku/novel/zh/?v=49&ch=5)　｜　[日本語・第五章](https://marvinsir.github.io/yohaku/novel/ja/?v=49&ch=5)　｜　[攻略から選ぶ・依人物選讀](https://marvinsir.github.io/yohaku/guide/?v=49)
 
 - 從沖印店的「我」回望這些年。點七人的章首肖像看她換個表情，點右上角放大。回顧相簿會留下讀過的 34 幅章首圖和 22 幅章中插圖。翻到背面，能讀當時的那句話。
 - 七段「兩個人的夜晚」預設收起，跳過也能完整閱讀。私密插圖不收進相簿。Aa 可選純文字，分開調整音效與環境聲。中日文各自記住進度，遊戲存檔維持獨立。
 - 七人の扉絵に触れると表情が変わります。思い出のアルバムには扉絵34点と挿絵22点。裏返せば、その場面の一節を読み返せます。「ふたりの夜」は、開いたときだけ挿絵と文章が現れます。アルバムには残りません。Aa で本文のみの表示や音量の調整ができます。
 - Tap a portrait or turn over a print. The two editions track reading progress separately. All seven private vignettes are optional and stay out of the album. Game saves and endings are independent. For offline reading, extract the full repository and keep the folders together.
 
-[攻略・遊び方・Walkthrough](https://marvinsir.github.io/yohaku/guide/?v=48)　｜　[互動長篇《九點以前》](https://marvinsir.github.io/yohaku/novel/zh/?v=40)　｜　[長編小説『九時になる前に』](https://marvinsir.github.io/yohaku/novel/ja/?v=40)
+[攻略・遊び方・Walkthrough](https://marvinsir.github.io/yohaku/guide/?v=49)　｜　[互動長篇《九點以前》](https://marvinsir.github.io/yohaku/novel/zh/?v=49)　｜　[長編小説『九時になる前に』](https://marvinsir.github.io/yohaku/novel/ja/?v=49)
 
 **聽聽看看**　送去黃金街的那袋照片，收件人只寫了「星期三」。初次走到一個地方，先讀一段沖印店的往事。再來時，街圖上的紅點會告訴你哪裡有新動靜。
 
@@ -63,7 +65,7 @@ https://github.com/user-attachments/assets/1603d666-91f9-4dcb-9da4-975e4f709a30
 
 ---
 
-[![夜明けの余白　七人群像](press/Yohaku-Ensemble.png)](https://marvinsir.github.io/yohaku/?v=48)
+[![夜明けの余白　七人群像](press/Yohaku-Ensemble.png)](https://marvinsir.github.io/yohaku/?v=49)
 
 <a name="zh-hant"></a>
 

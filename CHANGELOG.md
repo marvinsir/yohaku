@@ -1,5 +1,11 @@
 # 夜明けの余白　更新履歴
 
+## 1.0 RC49　閉店後の八編
+
+- 繁中與日文互動小說各添八篇第一人稱掌篇。從人物頁或章末選讀，小優的番外在第三十章末。原有書籤、段落及八次選擇保留。
+- 繁体字版・日本語版の長編に、七人と優ちゃんを描いた掌編を八本追加。人物紹介と章末から読めます。優ちゃんの一編は第三十章末に。しおりや選択はそのままです。
+- Eight optional first-person pieces in both novel editions, including Yū at the end of chapter 30. Open from character profiles or chapter ends. Existing choices and paragraph bookmarks are unchanged.
+
 ## 1.0 RC48　彼女のページから
 
 - 攻略的人物頁能帶你回遊戲。先看這次會從哪裡接起，再按下入場。已有進度優先續讀，初遇提示和工作解說可以分開展開。
