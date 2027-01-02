@@ -1,6 +1,6 @@
 # 榎本千景　｜　左邊留白
 
-[繁中逐步攻略](https://marvinsir.github.io/yohaku/guide/?lang=zh&route=0)　・　[結末までの道順](https://marvinsir.github.io/yohaku/guide/?lang=ja&route=0)　・　[Walkthrough](https://marvinsir.github.io/yohaku/guide/?lang=en&route=0)
+[繁中逐步攻略](https://marvinsir.github.io/yohaku/guide/?v=91&lang=zh&route=0)　・　[結末までの道順](https://marvinsir.github.io/yohaku/guide/?v=91&lang=ja&route=0)　・　[Walkthrough](https://marvinsir.github.io/yohaku/guide/?v=91&lang=en&route=0)
 
 [← Wiki](Home.md)　·　[全支線](Branches.md)
 
@@ -55,7 +55,7 @@ Yū’s business card has 18 pages. Card layout changes the closing invitation. 
 
 雨停了。沖印店快打烊，千景捏著取件袋，站在門外把傘帶扣了三遍。
 
-十日篇・第4天
+十日篇・第3天
 
 ### 西新宿・都廳的兩頓飯
 
@@ -65,7 +65,7 @@ Yū’s business card has 18 pages. Card layout changes the closing invitation. 
 
 西口地下道裡，午休的人正迎面湧來。你一路逆著走，等電梯時才從肩頭拂下一片黃銀杏。
 
-十日篇・第5天
+十日篇・第4天
 
 ### 西口・月亮要洗幾張
 
@@ -89,7 +89,7 @@ Yū’s business card has 18 pages. Card layout changes the closing invitation. 
 
 「昨晚沒睡好。今天去個不用說話的地方。體驗課我約了兩個人。」
 
-十日篇・第9天
+十日篇・第8天
 
 ### 花園神社・二之酉
 
@@ -339,7 +339,7 @@ Yū’s business card has 18 pages. Card layout changes the closing invitation. 
 
 雨は上がった。閉店間際の写真屋の前で、千景が受け取り袋を抱えたまま、傘のベルトを三度留め直した。
 
-十日間・4日目
+十日間・3日目
 
 ### 西新宿・都庁で二食
 
@@ -349,7 +349,7 @@ Yū’s business card has 18 pages. Card layout changes the closing invitation. 
 
 西口の地下道を、昼休みの人の流れに逆らって急いだ。エレベーターを待つ間に、肩から黄色いイチョウの葉を一枚払った。
 
-十日間・5日目
+十日間・4日目
 
 ### 西口・月は何枚
 
@@ -373,7 +373,7 @@ Yū’s business card has 18 pages. Card layout changes the closing invitation. 
 
 「昨日あんまり眠れなかった。今日はしゃべらなくていいとこ行こ。体験、二人で申し込んだ」
 
-十日間・9日目
+十日間・8日目
 
 ### 花園神社・二の酉
 

@@ -1,5 +1,14 @@
 # 夜明けの余白　更新履歴
 
+## 1.0 RC91　今夜、何食べる？
+
+- 「獎金發了。今晚陪我去新宿吃燒肉好不好？」七個人的邀約先說想做的事。相簿可以按去處挑信，到了現場再打開「聽聽看看 · 背景」。沙紀約你去吃檸檬牛舌和壽司，真帆請你聽聽銀座兩間酒吧的不同。
+- 「ボーナス出たよ。今夜、新宿で焼肉どう？」便りに誘った訳がひとこと。アルバムでは行き先から選べます。着いたら「あたりの様子・背景」を開いてみてください。沙紀とタン塩やお鮨を食べに。真帆とは銀座の二軒の音を聴き比べに。
+- “My bonus came through. Yakiniku in Shinjuku tonight?” Her note tells you why she’s asking. Choose by place in Days Off, then open Look & listen · Setting. Join Saki for beef tongue with lemon or sushi, and Maho to hear the difference between two Ginza bars.
+
+- 134 篇均有三語開場背景。相簿只列本結局已解鎖的其他未讀信件。七人中日文攻略校正 23 個支線日次，存檔和結局條件沿用。
+- [RC91 場景、資料來源與測試](RC91.md) · [遊玩](https://marvinsir.github.io/yohaku/?v=91) · [攻略](https://marvinsir.github.io/yohaku/guide/?v=91)
+
 ## 1.0 RC90　七つの灯、朝の電話
 
 - 第八天，她會提起你幾天前回的短訊。兩張照片靠同一個人連起來。到了清晨，輪到你回電話。中日小說各添七則手記、兩幅配圖，三語攻略同步。

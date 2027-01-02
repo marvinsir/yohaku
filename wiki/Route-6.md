@@ -1,6 +1,6 @@
 # 田辺真帆　｜　紅燈還有兩分半
 
-[繁中逐步攻略](https://marvinsir.github.io/yohaku/guide/?lang=zh&route=6)　・　[結末までの道順](https://marvinsir.github.io/yohaku/guide/?lang=ja&route=6)　・　[Walkthrough](https://marvinsir.github.io/yohaku/guide/?lang=en&route=6)
+[繁中逐步攻略](https://marvinsir.github.io/yohaku/guide/?v=91&lang=zh&route=6)　・　[結末までの道順](https://marvinsir.github.io/yohaku/guide/?v=91&lang=ja&route=6)　・　[Walkthrough](https://marvinsir.github.io/yohaku/guide/?v=91&lang=en&route=6)
 
 [← Wiki](Home.md)　·　[全支線](Branches.md)
 
@@ -39,19 +39,19 @@ Three women, three experiences. Red is denied entry, Blue gets only a settlement
 
 真帆傳來一張拇指大的照片。半截白裙子，右下角有條魚。「找唱片。母親只記得封套這麼一小塊。」
 
-十日篇・第2天
+十日篇・第1天
 
 ### 銀座・毛利 BAR
 
 角色專屬
 
-「陪我去趟毛利先生的店。今晚我坐客人那邊。你點你愛喝的，千萬別看我。」
+銀座，毛利 BAR。真帆先把吧椅拉開，請你坐。「今晚我也坐客人這邊。你點你愛喝的，別看我。」
 
-銀座のショーウインドーが一軒ずつ暗くなる。店の下に着くまで、ガラスの中の二人はずいぶん長いこと肩を並べて歩いた。
+銀座的毛利 BAR。毛利隆雄做馬天尼，先把琴酒凍到比攪拌用的冰還冷。吧匙一轉，酒溫反而往上走。
 
 銀座的店一家家熄了櫥窗。走到樓下時，兩個人已經在同一塊玻璃裡並肩走了好一陣子。
 
-十日篇・第4天
+十日篇・第3天
 
 ### 西口・打烊的聲音
 
@@ -59,7 +59,7 @@ Three women, three experiences. Red is denied entry, Blue gets only a settlement
 
 回到西口，真帆從你手裡接過抹布。你又拿了一條。兩個人把同一張桌子擦了兩次。
 
-十日篇・第4天
+十日篇・第3天
 
 ### 灣岸線・大黑 PA
 
@@ -67,7 +67,7 @@ Three women, three experiences. Red is denied entry, Blue gets only a settlement
 
 「今晚沒喝。你要是也沒喝，開車帶我去聽一種聲音好嗎？」她發來一張舊相片。母親坐在一輛銀色雙門車的引擎蓋上。
 
-十日篇・第5天
+十日篇・第4天
 
 ### 西口・一口的工夫
 
@@ -83,7 +83,9 @@ Three women, three experiences. Red is denied entry, Blue gets only a settlement
 
 角色專屬
 
-「你說上田和男先生的硬式搖盪，聽得出跟別人的差別？今晚蒙眼考你。」
+銀座，BAR TENDER。「都叫它硬搖，你猜我喜歡上田和男先生哪一手？」真帆朝旁邊那杯指了指。「看那層小泡泡。碰到嘴唇，可輕了。」
+
+銀座 BAR TENDER。上田和男的硬搖，看手腕轉折，也看酒面。搖進去的細小氣泡，讓白色佳人入口時格外輕柔。
 
 十日篇・第6天
 
@@ -101,7 +103,7 @@ Three women, three experiences. Red is denied entry, Blue gets only a settlement
 
 「有人送了兩張演唱會票。我的那張上面居然沒寫陪誰。你要來嗎？」
 
-十日篇・第9天
+十日篇・第8天
 
 ### 專屬｜後日談與留宿　·　4
 
@@ -338,15 +340,19 @@ Three women, three experiences. Red is denied entry, Blue gets only a settlement
 
 白いスカートの裾。右下に魚。親指ほどの写真が届いた。「レコード探してるの。母がジャケットのここしか覚えてなくて」
 
-十日間・2日目
+十日間・1日目
 
 ### 銀座・毛利 BAR
 
 個別
 
-「毛利さんのお店、付き合って。今夜は私もお客。こっちの顔色見ないで、好きなもの頼んで」
+銀座、毛利バー。真帆が先に椅子を引いた。「今夜は私もお客さん。お好きなものをどうぞ。私の顔は見なくていいから」
 
-十日間・4日目
+銀座の毛利バー。毛利隆雄さんのマティーニは、ステアに使う氷よりジンのほうが冷たい。バースプーンが回ると、酒の温度はむしろ上がっていく。
+
+銀座のショーウインドーが一軒ずつ暗くなる。店の下に着くまで、ガラスの中の二人はずいぶん長いこと肩を並べて歩いた。
+
+十日間・3日目
 
 ### 西口・店じまい
 
@@ -354,7 +360,7 @@ Three women, three experiences. Red is denied entry, Blue gets only a settlement
 
 西口に戻ると、真帆がふきんを取った。もう一枚出した。二人で同じテーブルを二度拭いた。
 
-十日間・4日目
+十日間・3日目
 
 ### 湾岸線・大黒PA
 
@@ -362,7 +368,7 @@ Three women, three experiences. Red is denied entry, Blue gets only a settlement
 
 「今夜は飲んでないよ。そっちもなら、車である音、聴きに行かない？」お母さんが銀のクーペに腰掛けた古い写真が届いた。
 
-十日間・5日目
+十日間・4日目
 
 ### 西口・ひと口ぶん
 
@@ -378,7 +384,9 @@ Three women, three experiences. Red is denied entry, Blue gets only a settlement
 
 個別
 
-「上田和男さんのハードシェーク、音でわかるんでしょ？　今夜は目隠しで試験ね」
+銀座のバー・テンダー。「上田和男さんのハードシェーク、私がどこを好きだと思う？」真帆が隣のグラスを指す。「あの細かい泡。唇に当たると、ふわっとするの」
+
+銀座のバー・テンダー。上田和男さんのハードシェークは、手首の返しと、注いだあとの表面に注目。細かな気泡がホワイトレディの口当たりをやわらげる。
 
 十日間・6日目
 
@@ -396,7 +404,7 @@ Three women, three experiences. Red is denied entry, Blue gets only a settlement
 
 「ライブの券、二枚もらった。私のほうに、誰のお供か書いてないの。来る？」
 
-十日間・9日目
+十日間・8日目
 
 ### 個別｜後日談とお泊まり　·　4
 

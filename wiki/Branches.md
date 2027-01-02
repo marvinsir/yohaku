@@ -1,12 +1,30 @@
 # 134　｜　支線速查 ・ 寄り道ガイド
 
-[← Wiki](Home.md)　・　[攻略・遊び方・Walkthrough](https://marvinsir.github.io/yohaku/guide/)　｜　[互動長篇《九點以前》](https://marvinsir.github.io/yohaku/novel/zh/)　｜　[長編小説『九時になる前に』](https://marvinsir.github.io/yohaku/novel/ja/)
+[← Wiki](Home.md)　・　[攻略・遊び方・Walkthrough](https://marvinsir.github.io/yohaku/guide/?v=91)　｜　[互動長篇《九點以前》](https://marvinsir.github.io/yohaku/novel/zh/)　｜　[長編小説『九時になる前に』](https://marvinsir.github.io/yohaku/novel/ja/)
 
 **＋**　[千景線另藏一篇番外。開啟提示已折疊。 ・ 千景の隠し番外編（ヒントは折り畳み） ・ Hidden story hints](Route-0.md)
 
 想看約會就別跳過十日篇。點 LINE 的「現在赴約」或「改天再約」。保留的邀約這一輪仍可再開。「這次婉拒」會先詢問，確認後這一輪便不再出現。
 
 寄り道を楽しむなら、十日間を飛ばさずに。LINEで「会いに行く」か「あとで返事する」を選べます。保留は今回のプレイ中だけ。「今回は見送る」は確認後に一覧から消えます。
+
+### RC91　按去處挑信 ・ 行き先から選ぶ ・ Choose by place
+
+「休假日的底片」先顯示一封信。展開「按去處挑信」，只列眼前這位、這個結局的其他未讀邀約。選好再按「拆開看」。讀過的約會在下面的分類裡。進入第一頁展開「聽聽看看 · 背景」。
+
+「休みの日のネガ」で「行き先から選ぶ」を開くと、同じ人・同じ結末のほかの未読の便りだけが並びます。「開けてみる」で出発。既読の話は下の分類に残ります。最初の場面で「あたりの様子・背景」を開いてみてください。
+
+In Days Off, Choose by place lists the other unread invitations from the same person for this ending. Select one, then choose Open. Read outings stay in the categories below. Expand Look & listen · Setting on arrival.
+
+<details>
+<summary>沙紀的兩頓飯與銀座兩間酒吧 ・ 沙紀と真帆のヒント ・ Saki and Maho</summary>
+
+- [沙紀](Route-3.md) E1、E2、E3、E5、E6 都能約「新宿的檸檬牛舌」和「銀座與六本木的壽司」。E6 走朋友篇。讀過後請到「城市與小旅行」找「新宿・敘敘苑」「銀座與六本木・十五分鐘」。
+- [真帆](Route-6.md) 十日篇第 3 天有毛利 BAR，第 6 天有 BAR TENDER。兩封都可留到稍後。七人的銀座酒吧後日談和[美緒](Route-2.md)的新橋支線也能選這兩家。
+- 沙紀の E1・E2・E3・E5・E6 で「新宿でタン塩」「銀座と六本木のお鮨」が届きます。真帆は三日目に毛利バー、六日目にテンダー。銀座の後日談と美緒の新橋の話でも二軒から選べます。
+- Saki’s E1, E2, E3, E5 and E6 include the Shinjuku grill and both sushi counters. On Maho’s route, check LINE on day 3 for Mori and day 6 for Tender. Both bars are choices in the Ginza epilogues and Mio’s Shinbashi story.
+
+</details>
 
 含劇透　／　按遊戲實際收錄的篇目分類
 

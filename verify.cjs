@@ -721,6 +721,41 @@ cases['89']=async()=>run(async({p,e,click})=>{console.log(await e(()=>{const ok=
 cases['90']=async()=>run(async({p,e,click})=>{console.log(await e(()=>{const ok=(v,t)=>{if(!v)throw Error(t)};mode=0;let n=0;for(let j=0;j<7;j++){let a=pairs61[j],b=pairs61[near78[j]];ok(new Set([...a,...b]).size===3,'shared');n++}ok(!valid88({seen:R.map(()=>[]),runs:{0:[]}})&&!valid88({seen:R.map(()=>[]),runs:{0:['bad']}}),'invalid run');ok(valid88({seen:R.map(()=>[]),runs:{0:['start']}}),'valid run');return n
 }))})
 
+cases['91']=async()=>run(async({p,e,click})=>{console.log(await e(()=>{const ok=(v,t)=>{if(!v)throw Error(t)};let n=0
+for(mode=0;mode<3;mode++){
+ const lines=new Set()
+ for(const t of trips16){
+  const msg=invite91(t),bg=about91({id:t.n,at:0})
+  ok(msg&&bg?.text&&!lines.has(msg)&&!/[~^|]/.test(msg+bg.text),'mail/background '+mode+' '+t.n)
+  lines.add(msg);n++
+  if(t.trigger.startsWith('x'))ok(w(dest91[t.n]),'destination '+t.n)
+ }
+ ok(lines.size===134,'coverage')
+ for(const id of [45,130,131,132,133,134,135,136])for(const j of [0,1]){
+  const at=id===45?8:2
+  ok(about91({id,at,hist:[{at:at-1,j}]}).text===w(places91[13+j]),'bar '+id)
+ }
+ ok(about91({id:103,at:3}).text===w(places91.roppongi)&&!about91({id:103,at:6}),'new location')
+ ok(about91({id:31,at:8}).text===w(places91.boxes),'afterword')
+ s.history16={};s.letters54={};s.mail54={};s.seen[3]=['E6'];s.doors60={};delete s.door55
+ showBook16(3,'E6')
+ ok(letter54(3,'E6',-1).includes('chooseLetter91(3,6,103)'),'find sushi')
+ const original=letter54(3,'E6',-1)
+ chooseLetter91(3,6,73);chooseLetter91(3,1,103);chooseLetter91(4,6,103)
+ ok(letter54(3,'E6',-1)===original,'ineligible')
+ chooseLetter91(3,6,103)
+ ok(letter54(3,'E6',-1).includes('open54(3,6,103)')&&!read54(lookup16[103],'E6'),'preview only')
+ ok(invite91(lookup16[103],'E1')!==invite91(lookup16[103],'E6'),'relationship')
+ for(let j=0;j<2;j++)for(const id of [31,103]){
+  s.letters54={};s.history16={};showBook16(3,'E6');chooseLetter91(3,6,id);open54(3,6,id)
+  ok(live16?.friend&&live16.ending==='E6','friend')
+  let count=0
+  while(live16&&count++<15){let r=detail16();ok(r.text&&!r.text.includes('undefined')&&!r.text.includes('~'),'branch '+id);step16(r.opt.length?j:undefined)}
+  ok(count===9&&!live16&&read54(lookup16[id],'E6')&&!read54(lookup16[id],'E1'),'finish '+id)
+ }
+}return n
+}))})
+
 ;(async()=>{
  const args=process.argv.slice(2)
  const selected=args.length?args:Object.keys(cases)

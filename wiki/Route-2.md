@@ -1,6 +1,6 @@
 # 岸本美緒　｜　開張照，天亮以前取
 
-[繁中逐步攻略](https://marvinsir.github.io/yohaku/guide/?lang=zh&route=2)　・　[結末までの道順](https://marvinsir.github.io/yohaku/guide/?lang=ja&route=2)　・　[Walkthrough](https://marvinsir.github.io/yohaku/guide/?lang=en&route=2)
+[繁中逐步攻略](https://marvinsir.github.io/yohaku/guide/?v=91&lang=zh&route=2)　・　[結末までの道順](https://marvinsir.github.io/yohaku/guide/?v=91&lang=ja&route=2)　・　[Walkthrough](https://marvinsir.github.io/yohaku/guide/?v=91&lang=en&route=2)
 
 [← Wiki](Home.md)　·　[全支線](Branches.md)
 
@@ -28,7 +28,7 @@
 
 美緒對著兩碗烏龍麵發愁。「平時跟妹妹來，點兩碗，三個人分。」
 
-十日篇・第4天
+十日篇・第3天
 
 ### 三丁目・試衣間外
 
@@ -338,7 +338,7 @@
 
 うどんを二杯前に、美緒が困っている。「いつも妹らと来るから、二杯を三人で分けんねん」
 
-十日間・4日目
+十日間・3日目
 
 ### 三丁目・カーテンの外
 

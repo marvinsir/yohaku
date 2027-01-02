@@ -1,6 +1,6 @@
 # 片桐律子　｜　中間的座位
 
-[繁中逐步攻略](https://marvinsir.github.io/yohaku/guide/?lang=zh&route=5)　・　[結末までの道順](https://marvinsir.github.io/yohaku/guide/?lang=ja&route=5)　・　[Walkthrough](https://marvinsir.github.io/yohaku/guide/?lang=en&route=5)
+[繁中逐步攻略](https://marvinsir.github.io/yohaku/guide/?v=91&lang=zh&route=5)　・　[結末までの道順](https://marvinsir.github.io/yohaku/guide/?v=91&lang=ja&route=5)　・　[Walkthrough](https://marvinsir.github.io/yohaku/guide/?v=91&lang=en&route=5)
 
 [← Wiki](Home.md)　·　[全支線](Branches.md)
 
@@ -28,7 +28,7 @@
 
 咖啡喝完，律子帶你去看電影海報。靠牆排了兩張椅子。她把包放在地上。
 
-十日篇・第4天
+十日篇・第3天
 
 ### 三丁目・空著的座位
 
@@ -46,7 +46,7 @@
 
 九段下往神保町走，店家開始往回收書。涼風把一疊腰封吹開，律子幫忙按住，低頭讀完了最上頭那一條。
 
-十日篇・第6天
+十日篇・第5天
 
 ### 三丁目・右頁
 
@@ -336,7 +336,7 @@ RC20 補充。聊到那句還不知道怎麼接的台詞時，可以請律子再
 
 コーヒーのあと、律子と映画館のポスターを見に行った。壁際に椅子が二つ。彼女は鞄を床に置いた。
 
-十日間・4日目
+十日間・3日目
 
 ### 三丁目・ひとつ空けて
 
@@ -354,7 +354,7 @@ RC20 補充。聊到那句還不知道怎麼接的台詞時，可以請律子再
 
 九段下から神保町へ。店先の本を引っ込める頃、風が帯の束をめくった。律子は手で押さえたついでに、一番上の惹句を読み切った。
 
-十日間・6日目
+十日間・5日目
 
 ### 三丁目・右のページ
 
