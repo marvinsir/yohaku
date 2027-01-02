@@ -4,17 +4,17 @@
 
 [繁體中文](#zh-hant)　｜　[日本語](#ja)　｜　[English](#en)　｜　[小說・小説・Stories](#seven-rolls)
 
-**1.0 RC30「あの日の続き」**　｜　[更新履歷 ・ 更新履歴 ・ Release notes](CHANGELOG.md)
+**遊戲 1.0 RC30　／　互動小說 RC31「三十四の窓」**　｜　[更新履歷 ・ 更新履歴 ・ Release notes](CHANGELOG.md)
 
 <!-- release-summary -->
-首頁標明上次停在街頭、約會或故事的哪一頁。初訪介紹可直接收起，選項藏在下方時才顯示「看選項」。從「回讀本幕」或「約會日曆」翻到她的攻略和小說。小優的名片讀到最後，也能翻到她在小說裡的那一頁。
+中日互動小說 34 章各有一幅章首圖。分鏡翻頁只在章首出圖，點圖能看大圖。
 
-タイトルに前回の場所や日付を表示。初めての街の説明は閉じられます。選択肢が画面の下に隠れたときは「選択肢へ」で移動。「読み返す」と「日付」から、その人の攻略と小説へ。優ちゃんの名刺の最後にも小説への入口があります。
+日中の長編全34章に扉絵を選びました。ページめくりでは章の最初だけに表示。タップで拡大できます。
 
-Resume from a place, date or page. Close first-visit notes or jump to choices below the fold. Transcript (Log on small screens) and Dates now link to her guide and novel. The last page of Yū’s hidden story also leads to her passage.
+Distinct opening plates for all 34 chapters in both editions. Tap to enlarge. Page mode shows the plate only once per chapter.
 <!-- /release-summary -->
 
-[攻略・遊び方・Walkthrough](https://marvinsir.github.io/yohaku/guide/?v=30)　｜　[互動長篇《九點以前》](https://marvinsir.github.io/yohaku/novel/zh/?v=30)　｜　[長編小説『九時になる前に』](https://marvinsir.github.io/yohaku/novel/ja/?v=30)
+[攻略・遊び方・Walkthrough](https://marvinsir.github.io/yohaku/guide/?v=30)　｜　[互動長篇《九點以前》](https://marvinsir.github.io/yohaku/novel/zh/?v=31)　｜　[長編小説『九時になる前に』](https://marvinsir.github.io/yohaku/novel/ja/?v=31)
 
 **聽聽看看**　送去黃金街的那袋照片，收件人只寫了「星期三」。初次走到一個地方，先讀一段沖印店的往事。再來時，街圖上的紅點會告訴你哪裡有新動靜。
 

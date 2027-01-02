@@ -1,5 +1,11 @@
 # 夜明けの余白　更新履歴
 
+## 1.0 RC31　三十四の窓
+
+- 中日互動小說 34 章各有一幅章首圖。分鏡翻頁只在章首出圖，點圖能看大圖。
+- 日中の長編全34章に扉絵を選びました。ページめくりでは章の最初だけに表示。タップで拡大できます。
+- Distinct opening plates for all 34 chapters in both editions. Tap to enlarge. Page mode shows the plate only once per chapter.
+
 ## 1.0 RC30　あの日の続き
 
 [Play](https://marvinsir.github.io/yohaku/?v=30)　｜　[攻略・遊び方・Walkthrough](https://marvinsir.github.io/yohaku/guide/?v=30)
